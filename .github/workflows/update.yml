@@ -1,0 +1,30 @@
+name: Update DNS lists
+on:
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: publish-dns-lists
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -m unittest -v
+      - run: python3 build.py
+      - run: python3 verify.py
+      - name: Publish both validated lists together
+        run: |
+          git add -- filters/ads.txt filters/adult.txt
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update DNS subscriptions'
+            git push origin HEAD:main
+          fi

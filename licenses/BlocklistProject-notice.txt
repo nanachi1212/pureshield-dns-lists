@@ -1,0 +1,17 @@
+# Ads Blocklist
+# Updated by upstream monitoring
+# Date: 2026-07-20T05:54:06.086176
+
+# Title: Porn Block List
+# Description: Adult content domains
+# Homepage: https://github.com/blocklistproject/Lists
+# License: MIT
+# Last modified: 2026-07-18 01:36:50 UTC
+# Format: hosts
+# Entries: 953,393
+# URL:
+#
+# This list is maintained by The Block List Project
+# https://github.com/blocklistproject/Lists
+#
+
