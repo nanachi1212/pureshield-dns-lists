@@ -1,9 +1,9 @@
 ! Title: PureShield 淨盾 · 成人內容與情趣用品
 ! Expires: 1 day
-! Last modified: 2026-12-17 01:27 UTC
+! Last modified: 2026-12-17 23:41 UTC
 ! Homepage: https://github.com/nanachi1212/pureshield-dns-lists
-! Count: 1115217
-! SHA256 (rules): b027dc03fc82c3377303a994b200f92198403aeb89691e1edbd3d83db608d387
+! Count: 1115533
+! SHA256 (rules): 835c41199318838bea5557ba111cdf6815111f002ddafef4e31e003ce682747a
 ! Rules begin
 0.0.0.0 0----q.tumblr.com
 0.0.0.0 0--liamariejohnson--0.nedrobin.net
@@ -84,7 +84,7 @@
 0.0.0.0 000111casino.com
 ||000140.com^
 ||000150.com^
-0.0.0.0 0001888.com
+||0001888.com^
 0.0.0.0 0001casino.com
 0.0.0.0 0001p.com
 ||0001u.com^
@@ -321,7 +321,7 @@
 0.0.0.0 007teen.com
 ||007teens.free.fr^
 0.0.0.0 007teens.hypermart.net
-||007xf.com^
+0.0.0.0 007xf.com
 0.0.0.0 007xxxadultvideos.com
 ||007zeed.com^
 ||008.com^
@@ -7188,6 +7188,7 @@
 ||1813tg.blogspot.com^
 0.0.0.0 1814.ru
 0.0.0.0 181773.com
+||181818sexy.dpdns.org^
 ||181818sexy.pages.dev^
 ||181818sexy.shop^
 ||1818ii.com^
@@ -10869,6 +10870,7 @@
 0.0.0.0 1storalsex.com
 ||1stporn.com^
 0.0.0.0 1stpornblog.com
+||1stpornohub.info^
 0.0.0.0 1stpornstreet.com
 ||1stporntube.com^
 0.0.0.0 1stpornvids.com
@@ -15236,7 +15238,7 @@
 0.0.0.0 2fuckingbad.tumblr.com
 0.0.0.0 2fuckinghot.tumblr.com
 0.0.0.0 2fucksluts.tumblr.com
-0.0.0.0 2fucktube.com
+||2fucktube.com^
 0.0.0.0 2fun4you.com
 0.0.0.0 2funny4u.de
 0.0.0.0 2g1reviews.com
@@ -26818,6 +26820,7 @@
 ||550w.cn^
 ||550z.cc^
 ||55100006.cc^
+||5510022.vip^
 ||5510077.vip^
 ||5510088.vip^
 ||5510099.vip^
@@ -27934,6 +27937,7 @@
 0.0.0.0 5iel7-di5rz-mmilfg.xyz
 0.0.0.0 5if.net
 0.0.0.0 5ih.top
+||5ihui.cn^
 ||5iiw.com^
 ||5iixuv.garden^
 ||5ijyh.com^
@@ -30358,7 +30362,7 @@
 ||69divas.com^
 ||69douyin.com^
 0.0.0.0 69dream.com
-||69dreamsofsex.com^
+0.0.0.0 69dreamsofsex.com
 ||69dubai.com^
 ||69dv.com^
 0.0.0.0 69eastwest69.tumblr.com
@@ -30516,7 +30520,7 @@
 0.0.0.0 69me2.tumblr.com
 ||69mms.com^
 0.0.0.0 69momfuckboys.com
-||69momporn.com^
+0.0.0.0 69momporn.com
 ||69money69.blogspot.com^
 ||69movie69.blogspot.com^
 ||69movie96.blogspot.com^
@@ -39851,6 +39855,7 @@
 0.0.0.0 944tt.com
 0.0.0.0 944tu.com
 0.0.0.0 944xu.com
+||9453.baby^
 0.0.0.0 9453.me
 ||9453bb.com^
 ||9453dx.com^
@@ -42332,7 +42337,6 @@
 0.0.0.0 a.sexogirls.ru
 ||a.sirvin.free.fr^
 ||a.tp-lp5.com^
-||a.wkvip.net^
 ||a.xd-cdn.com^
 ||a002.com^
 0.0.0.0 a01sexsite.startspot.nl
@@ -45535,6 +45539,7 @@
 ||abxnzcc.cn^
 ||abxo.top^
 ||abxx2.blogspot.com^
+||abxxx-france.com^
 ||abxxx.com^
 ||abxxx.live^
 ||abxxx.me^
@@ -47076,7 +47081,6 @@
 ||accutestdirect.com^
 ||accutesttx.com^
 ||accutexhealth.com^
-||accutexhealth.online^
 ||accxxx.atspace.com^
 ||acdev.org^
 0.0.0.0 acdickens13.tumblr.com
@@ -47463,6 +47467,7 @@
 0.0.0.0 acid-kitty-things.tumblr.com
 0.0.0.0 acid-kitty.com
 0.0.0.0 acid-trooper.com
+||acid.cykccqfnz.cc^
 ||acid.hmyhpkkj.cc^
 ||acid2day.blogspot.com^
 ||acidademente.blogspot.com^
@@ -50675,6 +50680,7 @@
 0.0.0.0 adult-kontakt.de
 ||adult-kontakter.com^
 0.0.0.0 adult-kottonblog.com
+||adult-kvideo.qt11.dpdns.org^
 0.0.0.0 adult-la.com
 ||adult-lab.info^
 ||adult-laboratory.com^
@@ -53071,6 +53077,7 @@
 0.0.0.0 adultcamzone.com
 0.0.0.0 adultcandy.kr
 0.0.0.0 adultcandystore.com
+||adultcanvas.com^
 0.0.0.0 adultcaps.com
 0.0.0.0 adultcaption.com
 ||adultcaptions.com^
@@ -57643,7 +57650,7 @@
 0.0.0.0 adultrader.com
 0.0.0.0 adultradio.startspot.nl
 0.0.0.0 adultrakuen.com
-0.0.0.0 adultranch.com
+||adultranch.com^
 ||adultrandomchat.com^
 ||adultrandomchat.pages.dev^
 0.0.0.0 adultranked.com
@@ -60748,7 +60755,6 @@
 0.0.0.0 advitasorg.com
 ||advizortoall.blogspot.com^
 ||advmediasolution.com^
-||advncpeptidestrips.com^
 ||advncstrips.com^
 ||advnsex.blogspot.com^
 0.0.0.0 advo-help.ru
@@ -63418,7 +63424,7 @@
 ||ahotspotcasino.com^
 0.0.0.0 ahottestporn.com
 ||ahottie.net^
-||ahottie.top^
+0.0.0.0 ahottie.top
 0.0.0.0 ahottxxxmess.tumblr.com
 0.0.0.0 ahotwifehotlife.tumblr.com
 0.0.0.0 ahoy-matey.sex
@@ -64369,7 +64375,7 @@
 ||aigfs.net^
 0.0.0.0 aigfsex.com
 ||aigirl-storage.b-cdn.net^
-0.0.0.0 aigirl.b-cdn.net
+||aigirl.b-cdn.net^
 ||aigirl.best^
 ||aigirl.jp^
 ||aigirl.one^
@@ -64510,7 +64516,6 @@
 0.0.0.0 aiindianporn.site
 ||aiistanbul.art^
 ||aiistanbul.solutions^
-||aiisthenewsexy.com^
 0.0.0.0 aij-av.com
 0.0.0.0 aijaku.over-blog.com
 0.0.0.0 aijalanrusti.fi
@@ -67275,7 +67280,6 @@
 0.0.0.0 alalbaserrallo.es
 0.0.0.0 alalunga.com
 0.0.0.0 alalunga.net
-||alamaisonbeauty.com^
 ||alamalporn.cc^
 ||alamalporn.com^
 ||alamalporn.net^
@@ -67993,7 +67997,7 @@
 0.0.0.0 alexander4890.tumblr.com
 0.0.0.0 alexander6821.tumblr.com
 ||alexanderbrothersextorted.com^
-0.0.0.0 alexanderfedorov.com
+||alexanderfedorov.com^
 0.0.0.0 alexandergrinn.com
 0.0.0.0 alexanderherman.com
 0.0.0.0 alexanderholt.tumblr.com
@@ -69011,7 +69015,7 @@
 ||alisachopra.in^
 ||alisaddiction.com^
 0.0.0.0 alisaescort.net
-||alisakiss.com^
+0.0.0.0 alisakiss.com
 ||alisalovely.com^
 ||alisalovepage.com^
 0.0.0.0 alisanudeblog.tumblr.com
@@ -73334,7 +73338,6 @@
 0.0.0.0 alongporn.com
 ||alongside.garden^
 ||alongt.unblog.fr^
-||alongthecanal.online^
 ||alonka.psend.com^
 0.0.0.0 alonon.org
 0.0.0.0 alonso962.tumblr.com
@@ -74132,6 +74135,7 @@
 ||altonfireplace.net^
 ||altonfoley.com^
 ||altoporn.mobi^
+||altosandherdone.com^
 ||altosdemoca.com^
 0.0.0.0 altosex.com
 0.0.0.0 altosex.com.ar
@@ -75767,7 +75771,6 @@
 ||amandamanara-diariodeunaswinger.blogspot.com^
 0.0.0.0 amandamanhattan.com
 ||amandamedlin.com^
-||amandamichellebeauty.com^
 0.0.0.0 amandamilf01.cam
 0.0.0.0 amandamirelli.com
 0.0.0.0 amandamm419.tumblr.com
@@ -79513,7 +79516,7 @@
 0.0.0.0 amateursburg.com
 0.0.0.0 amateurscalientes.vze.com
 0.0.0.0 amateurscam.club
-||amateurscat.com^
+0.0.0.0 amateurscat.com
 ||amateurscatosexe.blogspot.com^
 ||amateurscatporn.com^
 0.0.0.0 amateurscaughtoncam.com
@@ -82036,7 +82039,6 @@
 ||americancamgirl.com^
 ||americancamgirls.com^
 0.0.0.0 americancatfighting.com
-||americancelebrityconnection.info^
 ||americanchatrooms.co.uk^
 0.0.0.0 americanclit.com
 ||americancollegesex.co^
@@ -82937,7 +82939,6 @@
 0.0.0.0 amourautelephonecoquin.unblog.fr
 0.0.0.0 amouravie.com
 ||amourbabes.com^
-||amourbeautyco.com^
 ||amourbi.free.fr^
 0.0.0.0 amourblancheblack.centerblog.net
 0.0.0.0 amourche.hit.bg
@@ -89605,6 +89606,7 @@
 0.0.0.0 animebreastsofbeauty.nedrobin.net
 ||animebusty.com^
 ||animecafe.host^
+||animecafeclub.com^
 ||animecamgirls.com^
 0.0.0.0 animecards.tk
 0.0.0.0 animecchis.tumblr.com
@@ -91310,7 +91312,7 @@
 ||annasmoking.com^
 ||annasong.de^
 0.0.0.0 annasophiahelps.tumblr.com
-0.0.0.0 annaspansdiary.com
+||annaspansdiary.com^
 0.0.0.0 annaspics.com
 0.0.0.0 annaspornblog.tumblr.com
 0.0.0.0 annasporno.com
@@ -93552,7 +93554,6 @@
 0.0.0.0 anyfootfetish.org
 0.0.0.0 anyfoxy.com
 0.0.0.0 anyfreeporn.com
-||anyfuck.top^
 0.0.0.0 anyfun.net
 0.0.0.0 anygalleries.com
 0.0.0.0 anygay.click
@@ -93933,7 +93934,6 @@
 0.0.0.0 aocaiporn.pw
 0.0.0.0 aocams.com
 0.0.0.0 aoceanxxx.tumblr.com
-||aocelatherapeutics.com^
 ||aocppv.com^
 ||aocr.imgxxx.net^
 0.0.0.0 aocwind.net
@@ -94675,6 +94675,7 @@
 0.0.0.0 apocalyptic-bliss.tumblr.com
 0.0.0.0 apocalyptic-genderpunk.tumblr.com
 ||apocrife.blogspot.com^
+||apocrypha.cn^
 ||apocww.garden^
 0.0.0.0 apodia4u.tk
 0.0.0.0 apogeephoto.com
@@ -94889,7 +94890,6 @@
 ||app9933.com^
 0.0.0.0 appac56.info
 ||appadultprime.com^
-||appalachianalchemia.com^
 ||appalachianhardwood.info^
 ||appalachiansuckerpunch.com^
 ||appallsexo.pages.dev^
@@ -98304,6 +98304,7 @@
 0.0.0.0 artigoseroticos.com
 ||artigozetim.com^
 ||artikel-gelap.blogspot.com^
+||artikelbokep.com^
 0.0.0.0 artikelceritasexdewasa.blogspot.com
 ||artikeldewasa18tahun.blogspot.com^
 ||artikelkerangbulu.blogspot.com^
@@ -98487,7 +98488,6 @@
 0.0.0.0 artnue.canalblog.com
 0.0.0.0 artof-sex.tumblr.com
 0.0.0.0 artof01.com
-||artofacial.com^
 ||artofanalu.com^
 ||artofanorgasm.com^
 0.0.0.0 artofapproaching.com
@@ -98509,7 +98509,6 @@
 ||artoferotica.com^
 ||artoferotica.info^
 ||artoffacial.com^
-||artoffacialintelligence.com^
 ||artoffacialsculpting.com^
 0.0.0.0 artoffice.de
 0.0.0.0 artoffice.net
@@ -99255,7 +99254,6 @@
 0.0.0.0 ascausasdajulia.blogspot.com
 ||ascend.garden^
 ||ascendanh.blogspot.com^
-||ascendantanalyticinsights.com^
 0.0.0.0 ascentg.com
 ||ascentschoolforautism.org^
 ||ascertain.garden^
@@ -99613,6 +99611,7 @@
 0.0.0.0 asgum.org
 ||asguys.com^
 0.0.0.0 ash-black-erotica.tumblr.com
+||ash03.cn^
 0.0.0.0 ash18777.tumblr.com
 ||ashaandbunnyscatporn.com^
 ||ashaasweet.com^
@@ -101244,7 +101243,6 @@
 ||asianav.net^
 ||asianav.pl^
 0.0.0.0 asianavenue.com
-||asianaviationinstitute.org^
 0.0.0.0 asianavidol.com
 0.0.0.0 asianavidols5.tumblr.com
 0.0.0.0 asianavporn.com
@@ -107100,7 +107098,7 @@
 ||asspornpics.com^
 ||asspornpics.net^
 ||assporntube.com^
-0.0.0.0 assporntube.info
+||assporntube.info^
 ||asspornz.com^
 0.0.0.0 assposter.tumblr.com
 ||asspounders.com^
@@ -109361,6 +109359,7 @@
 ||auntymaza.forum^
 ||auntymaza.homes^
 ||auntymaza.im^
+||auntymaza.in.net^
 ||auntymaza.life^
 ||auntymaza.live^
 ||auntymaza.lol^
@@ -109886,7 +109885,6 @@
 ||austinescortmodels.com^
 ||austinescorts.com^
 0.0.0.0 austinescortsxxx.com
-||austinfascialady.com^
 0.0.0.0 austinfcauuzq.blogspot.com
 0.0.0.0 austinfemdom.com
 0.0.0.0 austingaysingles.com
@@ -110984,6 +110982,7 @@
 ||avamarinapornstar.pages.dev^
 0.0.0.0 avamarteens.canalblog.com
 0.0.0.0 avamilf.com
+||avamp.xyz^
 ||avanal.com^
 ||avanalofficialblog.blogspot.com^
 0.0.0.0 avanasy.tumblr.com
@@ -112234,7 +112233,7 @@
 0.0.0.0 avminer.com
 ||avminix.com^
 0.0.0.0 avminny.co
-0.0.0.0 avminny.com
+||avminny.com^
 ||avminox.com^
 ||avmisi.com^
 ||avmisohd.cc^
@@ -112487,6 +112486,7 @@
 0.0.0.0 avpink43.com
 ||avplay.co^
 ||avplay.net^
+||avplays.blogspot.com^
 ||avplayz.com^
 ||avple.app^
 ||avple.living^
@@ -113393,7 +113393,6 @@
 ||awakeningmistressk.blogspot.com^
 0.0.0.0 awakensoul69.tumblr.com
 ||awakentotheloveyouare.com^
-||awakethegoddesswithin.com^
 ||awanal.com^
 ||awanbiru-blue.blogspot.com^
 0.0.0.0 awannabewhore.tumblr.com
@@ -116513,7 +116512,7 @@
 ||babesdates.com^
 0.0.0.0 babesdb.com
 0.0.0.0 babesdepot.com
-||babesdg.com^
+0.0.0.0 babesdg.com
 ||babesdir.com^
 0.0.0.0 babesdirectory.online
 ||babesdiscounts.com^
@@ -116568,7 +116567,7 @@
 0.0.0.0 babesflashingtheir.tumblr.com
 0.0.0.0 babesflick.com
 0.0.0.0 babesfor.blogspot.com
-||babesforboobs.com^
+0.0.0.0 babesforboobs.com
 0.0.0.0 babesforboys.com
 0.0.0.0 babesforfuck.com
 ||babesforsale.com^
@@ -116728,6 +116727,7 @@
 ||babesnetwork.info^
 ||babesnetwork.mobi^
 ||babesnetwork.us^
+0.0.0.0 babesnetwork.wasnior.com
 ||babesnetworks.blogspot.com^
 0.0.0.0 babesnot4baby.canalblog.com
 ||babesnpornstars.com^
@@ -119465,7 +119465,7 @@
 0.0.0.0 baisemature.com
 ||baiseme.free.fr^
 0.0.0.0 baisemetz.com
-0.0.0.0 baisemoi.fr
+||baisemoi.fr^
 0.0.0.0 baisemoi.net
 ||baisemoi.org^
 0.0.0.0 baisemoi.over-blog.com
@@ -119673,6 +119673,7 @@
 ||bajiecinema.com^
 ||bajiego.net^
 ||bajiehd.net^
+||bajieshipin.hl.cn^
 ||bajieyingshi3.baby^
 ||bajihg.com^
 ||bajinabasta.org^
@@ -121870,7 +121871,6 @@
 ||banksin.in^
 ||bankspank.blogspot.com^
 0.0.0.0 bankspermoog.com
-||bankstatementanalyzer.info^
 0.0.0.0 bankvp.tumblr.com
 ||banlabanlacudacudi.com^
 ||banlacudacudi.com^
@@ -122973,7 +122973,7 @@
 0.0.0.0 barely18teens.net
 0.0.0.0 barely18video.com
 0.0.0.0 barely18xxx.com
-||barely19.com^
+0.0.0.0 barely19.com
 ||barely8teens.com^
 0.0.0.0 barely9teen.com
 ||barelyadult.com^
@@ -123285,6 +123285,7 @@
 0.0.0.0 barracks.com
 ||barracksboys.com^
 0.0.0.0 barracktube.com
+||barracudamvc.org^
 ||barradatijucaescortgirls.com^
 ||barrafaelis.blogspot.com^
 0.0.0.0 barragames.itch.io
@@ -123968,7 +123969,6 @@
 ||battlebang.net^
 ||battlebang.org^
 0.0.0.0 battlebennetthecapt.blogspot.com
-||battlebikini.com^
 ||battlebitches.com^
 0.0.0.0 battleboi.tumblr.com
 0.0.0.0 battlebornk9.com
@@ -126562,7 +126562,7 @@
 ||bbwsexpicsmovies.com^
 ||bbwsexpixxx.com^
 0.0.0.0 bbwsexplanet.com
-0.0.0.0 bbwsexporn.com
+||bbwsexporn.com^
 ||bbwsexpuertorico.com^
 ||bbwsexrandki.pl^
 0.0.0.0 bbwsexsearch.com
@@ -130181,7 +130181,6 @@
 ||bdsmtube.me^
 0.0.0.0 bdsmtube.nl
 ||bdsmtube.one^
-||bdsmtube.pro^
 ||bdsmtube.xxx^
 0.0.0.0 bdsmtube.xyz
 0.0.0.0 bdsmtube247.com
@@ -132216,7 +132215,6 @@
 0.0.0.0 beautyandthebimbo.tumblr.com
 ||beautyandthebirch.blogspot.com^
 0.0.0.0 beautyandthebooty.tumblr.com
-||beautyandthebubbly.com^
 ||beautyandthebum.blogspot.com^
 0.0.0.0 beautyandthebuns.tumblr.com
 0.0.0.0 beautyandthecheeks.tumblr.com
@@ -132284,7 +132282,6 @@
 ||beautybbwtube.com^
 ||beautybead.com^
 0.0.0.0 beautybeyondthebody.tumblr.com
-||beautybffboutique.com^
 ||beautybigtits.com^
 ||beautyblackedge.com^
 ||beautyblindfoundation.org^
@@ -132302,7 +132299,6 @@
 ||beautyboxstudios.com^
 0.0.0.0 beautyboys.net
 ||beautybrainblisss.com^
-||beautybrainbusinesses.com^
 ||beautybrandcoach.com^
 ||beautybrandspr.com^
 ||beautybrandsystem.com^
@@ -132322,7 +132318,6 @@
 ||beautybysusy.com^
 ||beautybytkeyah.com^
 ||beautyca4you.de^
-||beautycallscumbria.com^
 0.0.0.0 beautycam.com
 0.0.0.0 beautycameron.com
 ||beautycams.site^
@@ -132335,7 +132330,6 @@
 0.0.0.0 beautycenter-wassenberg.de
 ||beautycentral.online^
 ||beautycertlabs.com^
-||beautycheatcodes.com^
 0.0.0.0 beautychickfuck.xyz
 0.0.0.0 beautychicksex.xyz
 ||beautychinagayxxx.cc^
@@ -132346,7 +132340,6 @@
 ||beautycomparison.com^
 ||beautyconnectconcierge.com^
 ||beautycottagecosmetics.com^
-||beautycraftglobal.com^
 ||beautycreationslandscapingfl.com^
 ||beautycultre.com^
 0.0.0.0 beautycum.tumblr.com
@@ -132487,6 +132480,7 @@
 ||beautykoreanxxx.click^
 ||beautykoreanxxx.shop^
 ||beautykoreashop.com^
+||beautykorting.com^
 ||beautylabreview.com^
 ||beautylabuae.com^
 ||beautylandacademy.com^
@@ -132654,7 +132648,6 @@
 0.0.0.0 beautystylr.com
 0.0.0.0 beautysupplylendinggroup.com
 0.0.0.0 beautysworld.com
-||beautysystemsbyclassys.com^
 ||beautyteachers.xyz^
 0.0.0.0 beautyteen.mobi
 0.0.0.0 beautyteenies.com
@@ -134944,7 +134937,7 @@
 0.0.0.0 bellediclasse.com
 ||bellediclasse.it^
 ||belledodue.com^
-||belledomme.com^
+0.0.0.0 belledomme.com
 ||belledonne.ch^
 0.0.0.0 belledonne.com
 0.0.0.0 belledonne.org
@@ -137921,6 +137914,7 @@
 0.0.0.0 bestforbusincest.tumblr.com
 0.0.0.0 bestforcedsex.com
 ||bestforeignbrides.com^
+||bestforhalloween.com^
 0.0.0.0 bestforumz.com
 0.0.0.0 bestforwomenporno.com
 0.0.0.0 bestforyoubabe.tumblr.com
@@ -138433,7 +138427,7 @@
 ||bestialitytickets.com^
 ||bestialitytoons.com^
 0.0.0.0 bestialitytube.net
-0.0.0.0 bestialitytube.pro
+||bestialitytube.pro^
 0.0.0.0 bestialitytv.com
 ||bestialityvideo.us^
 0.0.0.0 bestialityvids.com
@@ -141121,6 +141115,7 @@
 0.0.0.0 beverly-hills-90210.com
 0.0.0.0 beverly-hills.at
 0.0.0.0 beverlyartcenter.org
+||beverlyblue.com^
 ||beverlybluexxx.com^
 0.0.0.0 beverlyfapableperfecto.tumblr.com
 0.0.0.0 beverlygays.com
@@ -145791,7 +145786,7 @@
 0.0.0.0 bigfatbutts.com
 0.0.0.0 bigfatcamgirls.com
 0.0.0.0 bigfatchics.com
-0.0.0.0 bigfatcocks.com
+||bigfatcocks.com^
 ||bigfatcreampie.com^
 0.0.0.0 bigfatdick123.tumblr.com
 0.0.0.0 bigfatdickkk.tumblr.com
@@ -146141,7 +146136,6 @@
 ||biggirlseat.com^
 ||biggirlsex.com^
 ||biggirlsgonewildblog.blogspot.com^
-||biggirlshh.com^
 0.0.0.0 biggirlsinbondage.tumblr.com
 ||biggirlsingles.com^
 ||biggirlsketchblog.blogspot.com^
@@ -147939,7 +147933,7 @@
 ||bigtitsxxx.pics^
 ||bigtitsxxxfree.com^
 0.0.0.0 bigtitsxxxmag.com
-0.0.0.0 bigtitsxxxpics.com
+||bigtitsxxxpics.com^
 0.0.0.0 bigtitsxxxpics.tumblr.com
 ||bigtitsxxxsex.com^
 0.0.0.0 bigtitsxxxtube.com
@@ -148813,7 +148807,6 @@
 0.0.0.0 bikiniwala.com
 0.0.0.0 bikiniwali.com
 0.0.0.0 bikiniwallpaper.com
-||bikiniwaxfortlauderdale.com^
 0.0.0.0 bikiniweenie.com
 ||bikiniweiber.com^
 ||bikiniworldnews.com^
@@ -151072,7 +151065,6 @@
 0.0.0.0 bitchden.com
 0.0.0.0 bitchdetector.tumblr.com
 0.0.0.0 bitchdiedonthedick.tumblr.com
-||bitchdieselrose.com^
 0.0.0.0 bitchdommecouple.tumblr.com
 0.0.0.0 bitchdr.com
 ||bitchdump.com^
@@ -151123,7 +151115,6 @@
 ||bitchesintraining.com^
 0.0.0.0 bitchesintraining6.com
 0.0.0.0 bitchesiwannafuck.blogspot.com
-||bitchesjustfishit.com^
 0.0.0.0 bitcheslive.com
 0.0.0.0 bitcheslovebooze.tumblr.com
 0.0.0.0 bitchesnaked.com
@@ -151565,7 +151556,6 @@
 0.0.0.0 bittersamgirlclub.tumblr.com
 0.0.0.0 bitterslut.com
 ||bittersweetgallatin.com^
-||bittersweetgreens.com^
 0.0.0.0 bitterxubilabkix.tumblr.com
 ||bittesex.com^
 ||bittictic.com^
@@ -151635,7 +151625,6 @@
 ||biworld.net^
 0.0.0.0 biwot.org
 0.0.0.0 biwow.tumblr.com
-||bixbabe.com^
 ||bixiazw.org^
 ||bixing.cc^
 0.0.0.0 bixintube.com
@@ -152774,6 +152763,7 @@
 ||bjwzqx.com^
 ||bjx-soft1.com^
 ||bjxbq.cn^
+||bjxbwlk.com^
 ||bjxcb.cn^
 0.0.0.0 bjxcwytz.com
 0.0.0.0 bjxddm.com
@@ -160204,6 +160194,7 @@
 0.0.0.0 bluejeansescorts.com
 0.0.0.0 bluejeansgrandeur.tumblr.com
 ||bluejeantraders.com^
+||bluejewerotica.site^
 0.0.0.0 bluejocks.com
 0.0.0.0 bluekeds.ru
 0.0.0.0 bluekiss.de
@@ -162921,6 +162912,7 @@
 ||bokepjepang.forum^
 ||bokepjepang.guru^
 ||bokepjepang.in^
+0.0.0.0 bokepjepang.in.net
 0.0.0.0 bokepjepang.link
 0.0.0.0 bokepjepang.live
 0.0.0.0 bokepjepang.lol
@@ -164013,6 +164005,7 @@
 0.0.0.0 bond-adventures.net
 0.0.0.0 bondadventures.com
 0.0.0.0 bondadventures.net
+||bondae.com^
 0.0.0.0 bondag.de
 0.0.0.0 bondag.net
 0.0.0.0 bondage--usa.com
@@ -165994,8 +165987,10 @@
 0.0.0.0 bonkmyindian.com
 ||bonkmyindians.com^
 0.0.0.0 bonkmyjapanese.com
+||bonkmyjapanese.wasnior.com^
 0.0.0.0 bonkmylatina.com
 ||bonkmythai.com^
+||bonkmythai.wasnior.com^
 0.0.0.0 bonkpass.com
 ||bonkr.com.au^
 0.0.0.0 bonksart.tumblr.com
@@ -166322,6 +166317,7 @@
 ||boobcam.cam^
 ||boobcam.club^
 ||boobcam.net^
+||boobcamp2000.com^
 ||boobcams.com^
 0.0.0.0 boobcams.nl
 ||boobcash.com^
@@ -166480,6 +166476,7 @@
 0.0.0.0 boobies112.rssing.com
 0.0.0.0 boobies88.rssing.com
 0.0.0.0 boobiesandbullets.tumblr.com
+||boobiesandcream.com^
 0.0.0.0 boobiesarefun.tumblr.com
 0.0.0.0 boobiesbabe.tumblr.com
 0.0.0.0 boobiesblog.com
@@ -168805,6 +168802,7 @@
 0.0.0.0 bostanciftlik.com
 ||bostancikaan.com^
 0.0.0.0 bostancikadin.com
+||bostancipapim.net^
 0.0.0.0 bostenga.com
 0.0.0.0 bostikodyssey.tumblr.com
 0.0.0.0 bostnews.com
@@ -169729,7 +169727,6 @@
 ||boxapo.com^
 ||boxav.net^
 ||boxav.us^
-||boxbabestrucking.com^
 ||boxbangs.com^
 0.0.0.0 boxbdsm.com
 ||boxbonks.com^
@@ -170197,6 +170194,7 @@
 ||boyfriendnuts.com^
 ||boyfriendonline.org^
 ||boyfriendpass.com^
+||boyfriendpass.wasnior.com^
 ||boyfriendpirn.click^
 ||boyfriendporn.click^
 ||boyfriendpress.xyz^
@@ -171190,7 +171188,7 @@
 0.0.0.0 boysyoung.com
 0.0.0.0 boytakes.com
 0.0.0.0 boytales.com
-0.0.0.0 boytaur.net
+||boytaur.net^
 ||boytaxi.com^
 ||boyteen.com^
 0.0.0.0 boyteengay.com
@@ -176657,6 +176655,7 @@
 0.0.0.0 bsdvault.net
 ||bsdwy.com^
 ||bsdyjy.com^
+||bsdzine.org^
 0.0.0.0 bseductive.com
 0.0.0.0 bseries.net
 0.0.0.0 bsex-love.tumblr.com
@@ -177472,7 +177471,6 @@
 0.0.0.0 bucketporn.com
 ||bucketsofcum.com^
 0.0.0.0 buckettruckescorts.com
-||buckeyeanalytical.org^
 0.0.0.0 buckeyeblue.tumblr.com
 0.0.0.0 buckeyecd.tumblr.com
 0.0.0.0 buckeyecub.tumblr.com
@@ -178692,6 +178690,7 @@
 ||buliangfabuye.com^
 ||buliangpro.com^
 ||buliangren1049.xyz^
+||buliangyanjiusuo.cc^
 ||buliangyanjiusuo.net^
 ||buliangyanjiusuo.org^
 ||buliangyanjsuo.fengmaxiu26.cc^
@@ -179833,6 +179832,7 @@
 ||bursakings.com^
 ||bursalambiri.com^
 0.0.0.0 bursaland.com
+||bursalastikacilyolyardim.com^
 0.0.0.0 bursali.de
 0.0.0.0 bursaliarkadas.com
 ||bursaliescort.com^
@@ -179883,6 +179883,7 @@
 ||bury.cwgcjmhd.cc^
 ||bury.garden^
 ||bury.hpjowtuf.cc^
+||bury.pkijapye.cc^
 ||buryatporno.link^
 0.0.0.0 burybusinessexchange.co.uk
 0.0.0.0 buryyourgayschucktinglepdf.site
@@ -181634,7 +181635,7 @@
 ||bustymilftube.com^
 0.0.0.0 bustymilfvideo.net
 0.0.0.0 bustymilfvideos.com
-||bustymilkmaid.com^
+0.0.0.0 bustymilkmaid.com
 ||bustymilly.com^
 0.0.0.0 bustymillygals.com
 0.0.0.0 bustyminty.tumblr.com
@@ -182373,7 +182374,6 @@
 ||butte-valley.com^
 ||butteaters.com^
 ||butteblocks.com^
-||buttecan.org^
 ||buttefly-test.xyz^
 ||buttefx.com^
 0.0.0.0 buttempire.tsx.org
@@ -182389,6 +182389,7 @@
 ||butterbean.farm^
 0.0.0.0 butterbean8420.tumblr.com
 ||butterbitches.com^
+||butterboats.com^
 0.0.0.0 butterbooty.com
 ||butterbounce.com^
 ||butterbrosmoving.com^
@@ -182490,7 +182491,6 @@
 0.0.0.0 butterflyworkshops.com
 0.0.0.0 butterflyxxx.com
 ||butterfri.com^
-||butterhairsalon.com^
 ||butterhousejo.com^
 ||butterloads.com^
 ||butterloveit.xyz^
@@ -182731,7 +182731,6 @@
 ||button-jar.com^
 ||button-wood.com^
 ||buttonadmin.xyz^
-||buttonandbadge.com^
 ||buttonapex.xyz^
 ||buttonapparel.com^
 ||buttonarchives.xyz^
@@ -184392,6 +184391,7 @@
 0.0.0.0 bzvv.com
 0.0.0.0 bzvvd.cn
 ||bzw278.sbs^
+||bzwdjjc.com^
 ||bzwyzs.com^
 ||bzxdf.cn^
 0.0.0.0 bzxjsw.com
@@ -185033,7 +185033,7 @@
 ||cableav.tv^
 ||cableav.video^
 0.0.0.0 cableav.xyz
-||cableavporn.com^
+0.0.0.0 cableavporn.com
 0.0.0.0 cablegirls.ch
 0.0.0.0 cablegirls.net
 0.0.0.0 cableguy45.tumblr.com
@@ -185965,6 +185965,7 @@
 0.0.0.0 californiafuck.com
 ||californiafuckbuddies.com^
 0.0.0.0 californiagayrealtor.com
+||californiagirlfriendsrevealed.wasnior.com^
 0.0.0.0 californiagirls.co.nz
 0.0.0.0 californiagirls.com
 0.0.0.0 californiagirlsex.com
@@ -187178,7 +187179,7 @@
 0.0.0.0 cam-chat.startspin.nl
 0.0.0.0 cam-chat.startspot.nl
 ||cam-chatrooms.com^
-||cam-chats.info^
+0.0.0.0 cam-chats.info
 0.0.0.0 cam-chatt.com
 0.0.0.0 cam-chaude.comxa.com
 0.0.0.0 cam-chicks.com
@@ -188172,7 +188173,6 @@
 ||camaracroata.com^
 ||camaradecomerciosanantonio.com^
 0.0.0.0 camarades.net
-||camaradopacifico.org^
 ||camarads.com^
 0.0.0.0 camaraerotica.com
 ||camaraextra.com^
@@ -188371,7 +188371,6 @@
 ||camberleyintl.com^
 ||camberpine.com^
 ||camberproductions.com^
-||camberskill.com^
 ||camberstep.com^
 0.0.0.0 cambervillegays.com
 ||camberwelllocksmith.tech^
@@ -188489,7 +188488,6 @@
 ||cambrialending.xyz^
 ||cambrian-school-college.org^
 ||cambriancompute.com^
-||cambriantimes.com^
 ||cambriareport.xyz^
 ||cambriatoystation.com^
 ||cambriclabs.com^
@@ -189429,6 +189427,7 @@
 ||camerawhores.com^
 ||camerawhores.net^
 ||camerawhores.porn^
+||camerawifigiare.com^
 ||cameraxpose.com^
 0.0.0.0 cameraxxx.com
 ||camerayphotography.com^
@@ -190520,7 +190519,6 @@
 0.0.0.0 camillea1.tumblr.com
 ||camillebernard.org^
 ||camillebowlingugc.com^
-||camillecaters.com^
 ||camillecds.com^
 0.0.0.0 camillecoquine.com
 0.0.0.0 camillecouple.tumblr.com
@@ -191148,7 +191146,6 @@
 ||campaignmafia.xyz^
 ||campaignmanagersurvey.com^
 ||campaignmeadow.info^
-||campaignmngr.com^
 ||campaignreadout.com^
 ||campaignrollup.xyz^
 ||campaignschool.xyz^
@@ -191199,7 +191196,6 @@
 0.0.0.0 campass.de
 0.0.0.0 campasses.com
 ||campasswordwebxxx.blogspot.com^
-||campasure.info^
 ||campataramd.com^
 ||campautism.org^
 ||campautomation.xyz^
@@ -191354,7 +191350,6 @@
 0.0.0.0 camphreaks.com
 ||camphughespty.com^
 0.0.0.0 camphun.com
-||camphutch.org^
 ||campicua.com^
 ||campifyoutdoors.com^
 ||campihuevos.com^
@@ -191418,11 +191413,9 @@
 0.0.0.0 campix-66.tumblr.com
 ||campiyataka.info^
 ||campjim.com^
-||campjob.org^
 ||campjoyfulheart.com^
 ||campkammer.com^
 ||campkitsh.blogspot.com^
-||campkittles.com^
 0.0.0.0 campla.net
 ||camplace.be^
 ||camplace.com^
@@ -191475,7 +191468,6 @@
 0.0.0.0 campnudist.ch.vu
 0.0.0.0 campnudistphotorussiansummerte-ya2.blogspot.com
 ||campnumber.xyz^
-||campo-milagro.com^
 ||campoalegresex.com^
 0.0.0.0 campobassotrasgressiva.it
 ||campobellotradingcompany.com^
@@ -191551,7 +191543,6 @@
 ||camportal.net^
 0.0.0.0 camportal24.com
 ||campos-excavating.com^
-||camposdecima.org^
 ||camposdojordao-br.com^
 ||camposdojordaoalpinehotels.com^
 ||camposdojordaotophotels.com^
@@ -191596,7 +191587,6 @@
 0.0.0.0 campsafereho.blogspot.com
 ||campsberehyniaphotogallery.com^
 ||campsconstructie.com^
-||campselevated.com^
 0.0.0.0 campsexy.com
 ||campsforkidsfoundation.com^
 ||campshropshire.com^
@@ -192007,7 +191997,6 @@
 ||cams.london^
 ||cams.lu^
 ||cams.lustgarten.de^
-||cams.makeup^
 ||cams.me^
 ||cams.miami^
 ||cams.moscow^
@@ -194045,6 +194034,7 @@
 ||camwhoresbay.webcam^
 ||camwhoresbay.wtf^
 ||camwhorescasting.porn^
+||camwhorescasting.tv^
 ||camwhorescloud.com^
 ||camwhorescloud.net^
 ||camwhorescloud.org^
@@ -194783,6 +194773,7 @@
 0.0.0.0 canblow.tumblr.com
 0.0.0.0 canblue.tumblr.com
 ||canbo-rqz.com^
+||canbo88.cn^
 ||canbp.cn^
 0.0.0.0 cancanerotica.ro
 0.0.0.0 cancanshow.com
@@ -195965,7 +195956,7 @@
 ||canyondistributing.com^
 0.0.0.0 canyonmovies.com
 ||canyontexasexteriors.com^
-||canyontube.com^
+0.0.0.0 canyontube.com
 0.0.0.0 canyoufeelmygaytonight.tumblr.com
 0.0.0.0 canyouflylikeyoumeanit.blogspot.com
 0.0.0.0 canyoufuckmefan.tumblr.com
@@ -196073,6 +196064,7 @@
 ||caomeishipinzaixian.hk.cn^
 ||caomeishipinzaixian.hl.cn^
 ||caomeishipinzaixiantv6.baby^
+||caomeisiguashipin.hl.cn^
 ||caomeivideos.hl.cn^
 ||caomeiwangzhan.com.cn^
 ||caomeiwushipin.cn^
@@ -197405,7 +197397,7 @@
 0.0.0.0 carmengarcia.org
 0.0.0.0 carmenhart.net
 ||carmenhayes.org^
-0.0.0.0 carmenhayes4u.com
+||carmenhayes4u.com^
 0.0.0.0 carmenhayesonline.com
 ||carmenhazelghettogaggers.com^
 0.0.0.0 carmenicadiaz.net
@@ -199019,7 +199011,7 @@
 0.0.0.0 casereportsjunl.info
 0.0.0.0 caserillas.com
 0.0.0.0 caseritas.com
-0.0.0.0 caserne-gay.com
+||caserne-gay.com^
 0.0.0.0 casero-gayporn.tumblr.com
 0.0.0.0 caserogratis.com
 0.0.0.0 caserosvideos.net
@@ -202296,6 +202288,7 @@
 ||cddyjc.com^
 ||cddyp.cn^
 ||cddys.me^
+||cddys1.com^
 0.0.0.0 cde-ladies.com
 ||cde94b71b9af.com^
 0.0.0.0 cdecastro85.tumblr.com
@@ -202607,6 +202600,7 @@
 0.0.0.0 cdngirl.com
 ||cdnhost2000xl.com^
 ||cdnic.com.cn^
+||cdnimg261015.com^
 0.0.0.0 cdniuseo.com
 ||cdniz.com^
 ||cdnjav.com^
@@ -203099,6 +203093,7 @@
 ||cedricpatrice.free.fr^
 0.0.0.0 cedrictheentity.tumblr.com
 0.0.0.0 cedsexam.com
+||ceduad.com^
 0.0.0.0 cedulie.canalblog.com
 ||cee.qerndczx.cc^
 ||cee727.com^
@@ -203583,7 +203578,6 @@
 ||celebjihad.me^
 0.0.0.0 celebjihad.net
 ||celebjihad.ru^
-||celebjihad.work^
 ||celebjihad.xxx^
 ||celebjoint.blogspot.com^
 ||celebjolt.com^
@@ -205643,7 +205637,7 @@
 0.0.0.0 celestesc3.vox.com
 0.0.0.0 celestestar.net
 0.0.0.0 celestestar.org
-||celestesworld.com^
+0.0.0.0 celestesworld.com
 0.0.0.0 celestevon.com
 0.0.0.0 celestiacelebrity.blogspot.com
 0.0.0.0 celestialbareness.nedrobin.net
@@ -205959,7 +205953,6 @@
 0.0.0.0 centerfoldclub.com
 0.0.0.0 centerfoldcoeds.com
 0.0.0.0 centerfoldconfessions.com
-||centerfoldent.com^
 ||centerfoldfeatures.com^
 ||centerfoldgalleries.com^
 0.0.0.0 centerfoldgals.com
@@ -207651,6 +207644,7 @@
 ||cgxcxk.garden^
 ||cgxdave.blogspot.com^
 ||cgxir.cn^
+||cgxpr.com^
 0.0.0.0 cgy2000.cool168.com
 ||cgywa.cn^
 0.0.0.0 cgyxdress.tumblr.com
@@ -208261,7 +208255,7 @@
 ||chanko-suzuka.com^
 0.0.0.0 chanmancum1.tumblr.com
 0.0.0.0 chanmonitor.in
-||channel-77.com^
+0.0.0.0 channel-77.com
 ||channel-jk.com^
 ||channel-love.info^
 ||channel-partner.net^
@@ -208530,7 +208524,6 @@
 0.0.0.0 chapter40.com
 0.0.0.0 chapteredadulthood.com
 ||chapternextcelebtrations.com^
-||chapteronebeauty.com^
 0.0.0.0 chaptersglobe.com
 0.0.0.0 chapterxdoitbetter.blogspot.com
 ||chapturist.com^
@@ -213384,6 +213377,7 @@
 0.0.0.0 chengjiang.net.cn
 ||chengjianss.com^
 ||chengjiukeji.com^
+||chengjunguanggao.cn^
 0.0.0.0 chengkaiguandao.com
 ||chengleiyudianqiumianfeiguankanjuqing.cn^
 ||chenglm.com^
@@ -213955,8 +213949,10 @@
 0.0.0.0 cherrypoppers.com
 0.0.0.0 cherrypoppers.net
 ||cherrypopteens.com^
+||cherryporn.dpdns.org^
 ||cherryporn.net^
 ||cherryporn.qzz.io^
+||cherrypornemby.dpdns.org^
 ||cherrypornhd.com^
 0.0.0.0 cherrypornstars.com
 ||cherryporntube.com^
@@ -214478,8 +214474,6 @@
 ||chicagoccapdaycare.com^
 ||chicagocenter.org^
 ||chicagocharger.xyz^
-||chicagochristmascon.com^
-||chicagocitybeat.com^
 0.0.0.0 chicagocityescorts.com
 0.0.0.0 chicagocitygirl.blogspot.com
 ||chicagoclimatesolutions.com^
@@ -214566,7 +214560,6 @@
 ||chicagolandtrailblazers.com^
 ||chicagolandtrailblazers.org^
 ||chicagolightsac.com^
-||chicagolightssoccer.com^
 ||chicagolincoln.com^
 ||chicagoloadedfries.com^
 0.0.0.0 chicagoloveconnection.com
@@ -214579,7 +214572,6 @@
 ||chicagomargaritafest.com^
 ||chicagomarqueeletters.com^
 ||chicagomartyr.com^
-||chicagometal-llc.com^
 ||chicagomezzanines.com^
 0.0.0.0 chicagomistresses.com
 0.0.0.0 chicagomistresswrestler.com
@@ -216532,6 +216524,7 @@
 ||chinahot.org^
 0.0.0.0 chinahotel114.com
 0.0.0.0 chinahqq.com
+||chinahrxny.com^
 0.0.0.0 chinahstd.com
 ||chinahuameng.com^
 ||chinahuang.org^
@@ -218127,6 +218120,7 @@
 ||chnav.info^
 ||chncis.com^
 ||chncjgj.com^
+||chndsnews.com^
 0.0.0.0 chnline.com
 ||chnllj.com^
 0.0.0.0 chnnature.blogspot.com
@@ -220299,6 +220293,7 @@
 ||chuxinm.com^
 0.0.0.0 chuxiuqd.com
 0.0.0.0 chuxs.com
+||chuxuehui.com^
 ||chuyee.xyz^
 ||chuyenchangoi.com^
 0.0.0.0 chuyenhaymoingay.com.vn
@@ -221146,6 +221141,7 @@
 ||cinquieme-element.com^
 ||cinrico.com^
 0.0.0.0 cinselarkadas.com
+||cinselchat.org^
 0.0.0.0 cinseldunya.com
 ||cinselesohbet.com^
 0.0.0.0 cinselfantaziurunleri.com
@@ -224309,6 +224305,7 @@
 0.0.0.0 clipsexvietsub.net
 ||clipsexviett.blog^
 ||clipsexvip.com^
+||clipsexvn.click^
 ||clipsexvn.co.uk^
 ||clipsexvn.it.com^
 ||clipsexvn.me^
@@ -225430,7 +225427,7 @@
 0.0.0.0 club-kaiyalynn.com
 ||club-karee-eroticfilme-fr-frauen.pages.dev^
 0.0.0.0 club-katiefey.com
-||club-kaydenkross.com^
+0.0.0.0 club-kaydenkross.com
 0.0.0.0 club-kaylapaige.com
 0.0.0.0 club-kellydivine.com
 0.0.0.0 club-kellywells.com
@@ -227624,6 +227621,7 @@
 0.0.0.0 cmbc-edu.com
 ||cmbchinaucs.com^
 0.0.0.0 cmbfradio.cu
+||cmbhk.com.cn^
 ||cmbilisimistanbul.xyz^
 0.0.0.0 cmblovesex.tumblr.com
 0.0.0.0 cmbpb.cfd
@@ -228490,6 +228488,7 @@
 ||cnzhaoding.com^
 ||cnzhihao.com^
 ||cnzhihetang.com^
+||cnzhizhao.com^
 0.0.0.0 cnzhongqing.com
 0.0.0.0 cnzhouyi.net
 0.0.0.0 cnzhwy.com
@@ -228508,7 +228507,7 @@
 ||co-opclick.com^
 0.0.0.0 co-quin.com
 ||co-video-de-sexo-gratis-download.blogspot.com^
-||co.cz^
+0.0.0.0 co.cz
 0.0.0.0 co.todaylove.us
 ||co.xxx^
 0.0.0.0 co178.com.cn
@@ -229029,7 +229028,6 @@
 ||cockaction.com^
 0.0.0.0 cockaddictedfucksluts.tumblr.com
 0.0.0.0 cockadoodlechoo.tumblr.com
-||cockadoodlecottage.com^
 0.0.0.0 cockadoodletoo.tumblr.com
 ||cockadore.com^
 0.0.0.0 cockadudeldoo.tumblr.com
@@ -232226,7 +232224,6 @@
 0.0.0.0 cometoasia.com
 0.0.0.0 cometobservation.com
 0.0.0.0 cometocam.com
-||cometochurchgay.com^
 0.0.0.0 cometodaddynottygirl.tumblr.com
 0.0.0.0 cometodating.com
 0.0.0.0 cometomegotoyou.com
@@ -232696,7 +232693,6 @@
 ||communityflo.com^
 ||communitykink.com^
 ||communitylovecp.info^
-||communitylovecp.xyz^
 ||communitymatrimony.com^
 ||communityofsex.net^
 ||communityofsex.org^
@@ -235580,7 +235576,6 @@
 0.0.0.0 coreyandersonforessex.com
 0.0.0.0 coreyd.blogspot.com
 0.0.0.0 coreyedwards.com
-||coreygloverplumbing.com^
 0.0.0.0 coreylucasphotography.tumblr.com
 0.0.0.0 coreyraemusic.tumblr.com
 0.0.0.0 coreyroberts45.tumblr.com
@@ -235623,6 +235618,7 @@
 0.0.0.0 corinnerxambb.blogspot.com
 0.0.0.0 corinthiansart.com
 0.0.0.0 corinthiansjottr.tumblr.com
+||corioliscm.com^
 0.0.0.0 corjac.com
 ||cork-service.ru^
 0.0.0.0 corkfuxbud.tumblr.com
@@ -236736,7 +236732,6 @@
 0.0.0.0 cougarssexmovieso3.blogspot.com
 0.0.0.0 cougarstakeitdeep.com
 0.0.0.0 cougarstlaurentdumaroni97320.fr
-||cougarsvirtual.com^
 0.0.0.0 cougarswantcock.tumblr.com
 ||cougarsxrencontres.com^
 0.0.0.0 cougarsxrencontres.tumblr.com
@@ -236812,7 +236807,6 @@
 0.0.0.0 counters1.tumblr.com
 0.0.0.0 countessascloset.com
 ||countessdiamond.co.uk^
-||countingclover.com^
 0.0.0.0 countmeou.tumblr.com
 ||countmoxi.blogspot.com^
 0.0.0.0 countrugan.tumblr.com
@@ -237674,6 +237668,7 @@
 0.0.0.0 cowgirlchrista.tumblr.com
 0.0.0.0 cowgirldate.com
 0.0.0.0 cowgirlingodslifetraining.tumblr.com
+||cowgirlinpov.xyz^
 0.0.0.0 cowgirllove4ever.tumblr.com
 0.0.0.0 cowgirlporn.com
 0.0.0.0 cowgirlride69.tumblr.com
@@ -237801,7 +237796,7 @@
 ||cpafarm.com^
 ||cpamarketingtips.com^
 0.0.0.0 cpandsonslandscaping.com
-||cpanel.site^
+0.0.0.0 cpanel.site
 ||cpapornot.com^
 0.0.0.0 cpars.com
 0.0.0.0 cparvum.tumblr.com
@@ -237935,6 +237930,7 @@
 ||cplocchidigatta.blogspot.com^
 0.0.0.0 cplop57.tumblr.com
 0.0.0.0 cplpourblacks.over-blog.com
+||cplrenovationsinc.com^
 0.0.0.0 cplrppourblacks.site.voila.fr
 0.0.0.0 cplseeksxxxfun.tumblr.com
 0.0.0.0 cplsex.chez.com
@@ -238001,7 +237997,6 @@
 ||cpsblaunchpad.com^
 ||cpschicago.org^
 ||cpschicagoarea.org^
-||cpschicagoheights.org^
 ||cpschicagoil.org^
 0.0.0.0 cpschool.com
 ||cpsell.com^
@@ -238345,6 +238340,7 @@
 0.0.0.0 cqskdl.com
 0.0.0.0 cqslt.com
 0.0.0.0 cqsoeasy.com
+||cqspbz.com^
 ||cqsshan.com^
 ||cqstrong.cn^
 0.0.0.0 cqsuonidq.com
@@ -239034,6 +239030,7 @@
 0.0.0.0 crazyboutsexvideos.tumblr.com
 0.0.0.0 crazyboutsexy11.tumblr.com
 0.0.0.0 crazybreizh.com
+||crazybulkstacks.com^
 ||crazycajunbookaddicts.blogspot.com^
 ||crazycam.club^
 0.0.0.0 crazycam.com
@@ -239558,6 +239555,7 @@
 0.0.0.0 crea-sports.com
 0.0.0.0 creaconlodgewellnesscentre.com
 ||cread.com^
+||creade.cn^
 0.0.0.0 creagaya.com
 0.0.0.0 creajp.com
 0.0.0.0 creakertube.com
@@ -239579,7 +239577,6 @@
 0.0.0.0 cream71866.blogspot.com
 ||creamacademy.com^
 0.0.0.0 creamallover.tumblr.com
-||creamandbutter.me^
 0.0.0.0 creamandcotton.tumblr.com
 0.0.0.0 creamandjuice.tumblr.com
 ||creamasia.adult.directnic.com^
@@ -240305,7 +240302,6 @@
 ||creativeartschicago.org^
 ||creativebdsm.com^
 0.0.0.0 creativebdsm.tumblr.com
-||creativebitchcompany.com^
 ||creativeboxgaming.com^
 0.0.0.0 creativebusinessexpo.co.uk
 0.0.0.0 creativebusinessexpo.com
@@ -240357,6 +240353,7 @@
 0.0.0.0 creator-of-the-unknown.tumblr.com
 0.0.0.0 creatoradultes.fr
 ||creatorcollege.com^
+||creatorcore.me^
 ||creatoredge.media^
 ||creatorfans.co^
 ||creatorhero.com^
@@ -240486,7 +240483,6 @@
 0.0.0.0 cresexpo.com
 ||cress-ms.org.br^
 ||crest-graphics.com^
-||crestedbutteblack.com^
 ||crestedbuttecrateco.com^
 ||cresteporn.com^
 ||crestftgcaptions.blogspot.com^
@@ -241338,6 +241334,7 @@
 0.0.0.0 crtnb.com
 0.0.0.0 crtracklink.com
 ||crtt.cc^
+||crtwett.xyz^
 ||crtys.net^
 ||crucasperme.blog^
 ||crucasperme.pics^
@@ -242412,6 +242409,7 @@
 0.0.0.0 ctcce.com.cn
 ||ctcdwm.com^
 ||ctcfjloh.cc^
+||ctcft.org^
 0.0.0.0 ctchevellefreak-deactivated2016.tumblr.com
 0.0.0.0 ctchevellefreak.tumblr.com
 0.0.0.0 ctcock1.tumblr.com
@@ -242434,7 +242432,7 @@
 0.0.0.0 ctfboi.tumblr.com
 ||ctfdz.com^
 ||ctfe.net^
-0.0.0.0 ctfhelp.com
+||ctfhelp.com^
 0.0.0.0 ctfictionwriter.tumblr.com
 ||ctfley.com^
 ||ctfootcare.info^
@@ -242694,6 +242692,7 @@
 0.0.0.0 cubrocker86.tumblr.com
 ||cubsex.com^
 0.0.0.0 cubsnpigs.tumblr.com
+||cubswap.com^
 0.0.0.0 cubthatlikesporn.tumblr.com
 0.0.0.0 cubukescortlar.xyz
 ||cubundass.blogspot.com^
@@ -245906,7 +245905,6 @@
 0.0.0.0 cumplaywithmycock.tumblr.com
 0.0.0.0 cumplease.com
 ||cumpleaser.com^
-||cumpleconsultoria.com^
 ||cumplenciamx.com^
 ||cumplepro.pro^
 0.0.0.0 cumpletely-random.tumblr.com
@@ -247892,7 +247890,6 @@
 0.0.0.0 cusphalffull.tumblr.com
 0.0.0.0 cussandotherrants.com
 0.0.0.0 cust13.strongstreams.com
-||custeenamade.com^
 ||custodiancanal.xyz^
 0.0.0.0 custom-erotica-deactivated20150.tumblr.com
 0.0.0.0 custom-erotica.tumblr.com
@@ -249209,6 +249206,7 @@
 ||cv40.com^
 ||cv8.top^
 0.0.0.0 cv9.top
+||cv903.xyz^
 0.0.0.0 cva-medom.blogspot.com
 0.0.0.0 cvaden75.tumblr.com
 ||cvb427.top^
@@ -250011,7 +250009,6 @@
 0.0.0.0 cybersexchat.org
 ||cybersexchatcity.com^
 ||cybersexchatroomshv.blogspot.com^
-||cybersexcity.com^
 ||cybersexclub.com^
 0.0.0.0 cybersexclub.de
 0.0.0.0 cybersexclubs.com
@@ -250491,6 +250488,7 @@
 0.0.0.0 czadultshop.com
 ||czair.net^
 0.0.0.0 czamny.com
+||czan.cn^
 0.0.0.0 czar004.tumblr.com
 0.0.0.0 czarmp.tumblr.com
 0.0.0.0 czarnemurzynki.pl
@@ -251036,7 +251034,7 @@
 0.0.0.0 d-6.de
 0.0.0.0 d-a-dd-y-kink.tumblr.com
 0.0.0.0 d-a-r-k-lust.tumblr.com
-0.0.0.0 d-agent.ru
+||d-agent.ru^
 0.0.0.0 d-all.com
 0.0.0.0 d-and-m1615.tumblr.com
 0.0.0.0 d-arness.com
@@ -251559,6 +251557,7 @@
 ||d3vn4vcf7eemr4.cloudfront.net^
 ||d3vzs.net.cn^
 ||d3w4sa.blogspot.com^
+||d3zxf.pro^
 ||d40.cc^
 ||d41.cc^
 ||d410.cc^
@@ -254347,7 +254346,7 @@
 0.0.0.0 dailynudetvshow.tumblr.com
 0.0.0.0 dailynudism.genblogger.com
 0.0.0.0 dailynylon.tumblr.com
-||dailynylongalleries.com^
+0.0.0.0 dailynylongalleries.com
 0.0.0.0 dailyolders.com
 0.0.0.0 dailyom.com
 ||dailyonlyfans.com^
@@ -255133,6 +255132,7 @@
 0.0.0.0 damiloveboobs.tumblr.com
 ||damimage.com^
 ||damimi.buzz^
+||damimi.cyou^
 0.0.0.0 damimi.over-blog.com
 ||daminipandey.com^
 0.0.0.0 daminisharma9717.mystrikingly.com
@@ -256311,6 +256311,7 @@
 ||daoguwan.com^
 ||daohang.fun^
 ||daohang.one^
+||daohang.pro^
 ||daohang51.com^
 ||daohangdizhi.com^
 ||daohangh.shop^
@@ -256327,6 +256328,7 @@
 0.0.0.0 daoliw.com
 ||daomh.com^
 ||daonbt.blogspot.com^
+||daonlp.org^
 ||daopai9.com^
 0.0.0.0 daopestyhed.phpbbx.de
 ||daoporn.com^
@@ -256473,6 +256475,7 @@
 0.0.0.0 darckpinck.centerblog.net
 0.0.0.0 darcocreative.com
 0.0.0.0 darcthotz.tumblr.com
+||darcyflow.com^
 0.0.0.0 darcysissy.tumblr.com
 0.0.0.0 darcysplace.com
 ||darcytgcaps.blogspot.com^
@@ -256557,7 +256560,7 @@
 0.0.0.0 darialorange.blogspot.com
 0.0.0.0 dariancaine.com
 0.0.0.0 darianlsbrhxx.blogspot.com
-||darians-fire.com^
+0.0.0.0 darians-fire.com
 0.0.0.0 dariansfire.com
 0.0.0.0 dariawww.w.interia.pl
 ||dariaxroma.blogspot.com^
@@ -257652,6 +257655,7 @@
 ||dataprediction.cn^
 0.0.0.0 datapulsex.com
 0.0.0.0 datapulsex.com.br
+||datareport.webportal.top^
 0.0.0.0 datas.humour.fr
 0.0.0.0 datasado1.tumblr.com
 ||dataset-table-all-icegay-tv.pages.dev^
@@ -259449,6 +259453,7 @@
 0.0.0.0 dbbabes.freeweb-hosting.com
 0.0.0.0 dbbtv.com
 0.0.0.0 dbc.fm.br
+||dbcaid.com^
 0.0.0.0 dbcayden.tumblr.com
 ||dbchu.com^
 ||dbclk.com^
@@ -259729,6 +259734,7 @@
 ||dco-hk.com^
 ||dco007.sbs^
 ||dconnect.com.br^
+||dcowqjnx.cc^
 ||dcp269.sbs^
 0.0.0.0 dcpantherk.tumblr.com
 0.0.0.0 dcpcdoll.blogspot.com
@@ -261614,6 +261620,7 @@
 0.0.0.0 deepspacetours.us
 ||deepspicy.com^
 0.0.0.0 deepstars3d.com
+0.0.0.0 deepstars3d.wasnior.com
 0.0.0.0 deepstealth.com
 ||deepstealthdungeon.com^
 ||deepstrip.com^
@@ -261881,6 +261888,7 @@
 ||defiled-smiles.com^
 ||defiled18-galleries.blogspot.com^
 ||defiled18.com^
+0.0.0.0 defiled18.wasnior.com
 ||defiledhoes.com^
 ||defiledsmile.com^
 ||defiledsmiles.com^
@@ -262974,7 +262982,6 @@
 0.0.0.0 deliver.xxx
 0.0.0.0 deliversexpress.nl
 0.0.0.0 delivertothebackdoorplease.tumblr.com
-||delivery-bg.com^
 ||delivery-sexshop-san-miguel.com^
 0.0.0.0 delivery-sexshop-san-miguel.com.ar
 0.0.0.0 delivery-sexshops.com.ar
@@ -264124,7 +264131,6 @@
 ||deri-variation.com^
 ||dericco.com^
 0.0.0.0 derickdeyezha.blogspot.com
-||dericlips.com^
 ||deriderdesexdiadem.sbs^
 0.0.0.0 derighttolife.com
 0.0.0.0 deriheljapan.com
@@ -269996,7 +270002,6 @@
 0.0.0.0 dickida.tumblr.com
 0.0.0.0 dickiecockburn.tumblr.com
 ||dickiedoobbq.com^
-||dickiejones.com^
 0.0.0.0 dickiepoopants.tumblr.com
 0.0.0.0 dickiesdix.tumblr.com
 0.0.0.0 dickiesgirl.com
@@ -270281,7 +270286,6 @@
 ||dicksgood.com^
 0.0.0.0 dicksgood.tumblr.com
 ||dicksgoodstuff.com^
-||dickshapedrockets.com^
 ||dickshare.com^
 0.0.0.0 dickshark.com
 0.0.0.0 dickshemale.top
@@ -270336,7 +270340,6 @@
 ||dicksoncommercialroofing.com^
 ||dicksongirls.com^
 0.0.0.0 dicksontits.com
-||dicksonwellness.com^
 ||dicksonyogacq.com^
 0.0.0.0 dicksoup.tumblr.com
 0.0.0.0 dicksoutandabout.tumblr.com
@@ -270647,6 +270650,7 @@
 0.0.0.0 die-tischlampe.de
 0.0.0.0 die-webcam.de
 ||die16.com^
+||die2026diao.cc^
 0.0.0.0 dieamateurseite.com
 0.0.0.0 dieanderenfetische.tumblr.com
 0.0.0.0 dieaufdecker.com
@@ -270655,6 +270659,7 @@
 0.0.0.0 diecastclassifieds.com
 0.0.0.0 died.isbij1.nl
 ||diediao8.com^
+||diediaovod.cc^
 0.0.0.0 diedickefickicke.tumblr.com
 ||diediegoagrimbau12.blogspot.com^
 ||diediemustlove.blogspot.com^
@@ -272126,6 +272131,7 @@
 0.0.0.0 dinnerandamovietonight.click
 0.0.0.0 dinnerandsexx.tumblr.com
 0.0.0.0 dinnerdate.dk
+||dinnerinvenice.com^
 ||dinnerladyco.com^
 0.0.0.0 dinnerplatesign.tumblr.com
 0.0.0.0 dinnerporn.com
@@ -274688,7 +274694,6 @@
 0.0.0.0 dirtyloreta.com
 ||dirtylotus.com^
 0.0.0.0 dirtylove09.tumblr.com
-||dirtyloveboutique.com^
 ||dirtyloveholes.com^
 0.0.0.0 dirtylovely.tumblr.com
 ||dirtylover.com^
@@ -274912,7 +274917,6 @@
 0.0.0.0 dirtyoldladies.com
 0.0.0.0 dirtyoldlovers.net
 0.0.0.0 dirtyoldman-az.tumblr.com
-||dirtyoldmantans.com^
 0.0.0.0 dirtyoldmen.at
 0.0.0.0 dirtyoldpervert.tumblr.com
 0.0.0.0 dirtyoldpromqueen.blogspot.com
@@ -275175,7 +275179,6 @@
 ||dirtyroyale.vip^
 0.0.0.0 dirtyrp.com
 ||dirtyrullet.com^
-||dirtyrutracing.com^
 ||dirtysabi.com^
 ||dirtysabi.net^
 0.0.0.0 dirtysadisticbastard.tumblr.com
@@ -275770,7 +275773,6 @@
 0.0.0.0 dirtywarez.com
 0.0.0.0 dirtywash.com
 0.0.0.0 dirtywashington.com
-||dirtywater-diva.info^
 0.0.0.0 dirtywater.info
 0.0.0.0 dirtywater.se
 0.0.0.0 dirtywatercreative.com
@@ -277222,6 +277224,7 @@
 ||diyarbakirsacekim.com^
 0.0.0.0 diyarbakirsexshop.com
 ||diyarbakirsitesi.com^
+||diyarbakirsohbet.com^
 ||diyarbakirsoloescort.xyz^
 0.0.0.0 diyarbakirvho.com
 ||diyarbakirxkizlari.site^
@@ -277956,6 +277959,12 @@
 ||dlbooks.to^
 0.0.0.0 dlboy89.tumblr.com
 0.0.0.0 dlbsox.tumblr.com
+||dlbzyw1.xyz^
+||dlbzyw11.xyz^
+||dlbzyw12.xyz^
+||dlbzyw13.xyz^
+||dlbzyw4.xyz^
+||dlbzyw9.xyz^
 0.0.0.0 dlcbpt.com
 ||dlcentral.top^
 ||dlcgg.com^
@@ -278274,6 +278283,7 @@
 ||dmfutxy.com.cn^
 0.0.0.0 dmfv.top
 ||dmfwqkg.com.cn^
+||dmg-inc.com^
 0.0.0.0 dmg234.tumblr.com
 ||dmg936.sbs^
 0.0.0.0 dmgayrimenkul.com
@@ -278958,6 +278968,7 @@
 ||dodo-adult-movie.blogspot.com^
 0.0.0.0 dodoc.canalblog.com
 0.0.0.0 dodocar.com
+||dododos.com^
 ||dodoescort.com^
 ||dodofans.cn^
 ||dodogirl4.com^
@@ -280515,7 +280526,6 @@
 0.0.0.0 domina-deluxe-berlin.de
 ||domina-der-peitsche.de^
 0.0.0.0 domina-deutschland.com
-||domina-djinny-hamburg.de^
 ||domina-domains.de^
 ||domina-dominanz.de^
 ||domina-dresden.net^
@@ -281973,7 +281983,6 @@
 ||dongjinjiaoguan.com^
 0.0.0.0 dongjiuhang.com
 ||dongjuh.cc^
-||dongkangsheng.com^
 ||donglidianchi.com^
 ||donglidianji.org.cn^
 0.0.0.0 donglifeng.com
@@ -283492,6 +283501,7 @@
 ||dougahakkutsu.com^
 ||dougaitimitido.com^
 ||dougajyanjyan.com^
+||dougamonogatari.com^
 0.0.0.0 douganinki.com
 ||dougappa.com^
 ||dougasukie.jp^
@@ -283658,6 +283668,7 @@
 0.0.0.0 doumdoum03.tumblr.com
 0.0.0.0 doume2469.tumblr.com
 ||doumei.cc^
+||doumei51.com^
 ||doumengwangluo.cn^
 0.0.0.0 doumer85.canalblog.com
 ||doumf.com^
@@ -284388,7 +284399,6 @@
 0.0.0.0 dpdigi.com.cn
 ||dpdiva.com^
 0.0.0.0 dpdize.tumblr.com
-||dpdns.org^
 0.0.0.0 dpdollars.com
 ||dpeh1tf.garden^
 ||dpenbjoc.cn^
@@ -287018,6 +287028,7 @@
 ||dsafdsg4.blogspot.com^
 ||dsafdstg4335.blogspot.com^
 0.0.0.0 dsafeetnsneakers.tumblr.com
+||dsafgds.com^
 ||dsafgrdsa42.blogspot.com^
 0.0.0.0 dsafterdark.com
 ||dsag3trfdsaf.blogspot.com^
@@ -287564,6 +287575,7 @@
 0.0.0.0 dubaichoice.in
 ||dubaiclabe.blogspot.com^
 ||dubaicompanions.com^
+||dubaiconsumer.com^
 ||dubaidating.com^
 0.0.0.0 dubaideluxe.info
 ||dubaidesiescort.com^
@@ -287987,7 +287999,6 @@
 0.0.0.0 dude9914.tumblr.com
 0.0.0.0 dudeabidesfan.tumblr.com
 ||dudeai.click^
-||dudeandbabe.com^
 ||dudeandnude.blogspot.com^
 0.0.0.0 dudeanothergay.tumblr.com
 0.0.0.0 dudebate.tumblr.com
@@ -292646,6 +292657,7 @@
 ||ebmq.cn^
 ||ebnbin.com^
 0.0.0.0 ebnsp.com
+||eboat.cn^
 0.0.0.0 ebobat.net
 ||eboblack.com^
 ||ebobotube.me^
@@ -294036,6 +294048,7 @@
 ||ebwat.cn^
 ||ebwazgw.com.cn^
 0.0.0.0 ebwjc.com
+||ebwonro.cn^
 ||ebxstd.com^
 0.0.0.0 ebxxx.com
 ||eby2fd.com^
@@ -294515,7 +294528,7 @@
 ||ecoporn.shop^
 ||ecopornhub.xyz^
 ||ecoporno.cc^
-0.0.0.0 ecoporno.org
+||ecoporno.org^
 ||ecoporno.ru^
 ||ecoporno.top^
 ||ecoporntube.com^
@@ -294541,6 +294554,7 @@
 0.0.0.0 ecougar.fr
 ||ecougars.fr^
 ||ecouhe.com^
+||ecoverjualan.com^
 0.0.0.0 ecowasbusinessnews.com
 ||ecowhizz.com^
 0.0.0.0 ecowisexmachinery.com
@@ -295816,7 +295830,6 @@
 ||egg520.sbs^
 ||egg727.sbs^
 0.0.0.0 eggay.com
-||eggbutterbun.com^
 0.0.0.0 eggertbreast.phpbbx.de
 0.0.0.0 eggfetishist.tumblr.com
 0.0.0.0 eggfucked.tumblr.com
@@ -295937,8 +295950,10 @@
 0.0.0.0 egrfieldhockey.org
 ||egrg.top^
 ||egrhccn.com^
+||egstudy.com^
 ||egtm8b.cfd^
 ||egtqv.com^
+||egulxrb.cn^
 ||egxfw.com^
 0.0.0.0 egxorioflirt.com
 0.0.0.0 egy-schools.com
@@ -296247,7 +296262,6 @@
 ||eighteensex.com^
 ||eighteensex.org^
 ||eighteenvideos.com^
-||eighteenwheeleraccidentlawyers.com^
 ||eighteenxvideos.blogspot.com^
 ||eightiespornstars.com^
 0.0.0.0 eightlittlewords.tumblr.com
@@ -298418,8 +298432,6 @@
 0.0.0.0 elkinalee.com
 0.0.0.0 elkingroup.com
 0.0.0.0 elkiosko.com.mx
-||elkjerkyforsale.com^
-||elkjerkyrecipe.com^
 ||elktube.com^
 ||ell494.top^
 0.0.0.0 ell88bondage.tumblr.com
@@ -298816,7 +298828,6 @@
 ||elouise563.blogspot.com^
 ||elouiseplease.com^
 0.0.0.0 elove-4sex.click
-||elovealife.org^
 ||eloveawellness.com^
 ||elovedates.com^
 ||elovedoll.com^
@@ -301049,6 +301060,7 @@
 0.0.0.0 englishwife.com
 0.0.0.0 englishyoungcple4fun.tumblr.com
 ||englynerectsexhbn.sbs^
+||engnovel.com^
 0.0.0.0 engolidos.tumblr.com
 0.0.0.0 engorgedshaft.tumblr.com
 ||engorgedtits.com^
@@ -301109,8 +301121,8 @@
 0.0.0.0 eniyierotikfilmler4.cc
 ||eniyierotikfilmler5.cc^
 ||eniyierotikfilmler6.cc^
-0.0.0.0 eniyierotikfilmler7.cc
-0.0.0.0 eniyierotikfilmler8.cc
+||eniyierotikfilmler7.cc^
+||eniyierotikfilmler8.cc^
 ||eniyiescortankara.com^
 ||eniyifilmizle.com^
 0.0.0.0 eniyimama.com
@@ -302363,6 +302375,7 @@
 ||eporner.cloud^
 ||eporner.cn.com^
 ||eporner.co^
+||eporner.co.cz^
 ||eporner.com^
 0.0.0.0 eporner.com.co
 ||eporner.com.es^
@@ -304193,6 +304206,7 @@
 0.0.0.0 erofapka.net
 0.0.0.0 erofaves.com
 ||erofay-ar.com^
+||erofay-be.com^
 ||erofay-bg.com^
 ||erofay-ca.com^
 ||erofay-ch.com^
@@ -304200,11 +304214,14 @@
 ||erofay-de.com^
 ||erofay-ee.com^
 ||erofay-es.com^
+||erofay-fr.com^
 ||erofay-it.com^
 ||erofay-nl.com^
 ||erofay-pl.com^
 ||erofay-pt.com^
+||erofay-se.com^
 ||erofay-uk.com^
+||erofay.com^
 0.0.0.0 erofeeds.com
 ||erofetish-mobi.com^
 0.0.0.0 erofetish-research.com
@@ -307428,7 +307445,6 @@
 ||eroticasinica.com^
 0.0.0.0 eroticasluts.com
 0.0.0.0 eroticasm.com
-||eroticasmarter.com^
 ||eroticasmr.com^
 0.0.0.0 eroticasmut.com
 0.0.0.0 eroticasonline.blogspot.com
@@ -311549,8 +311565,8 @@
 0.0.0.0 erotikfilmler2.club
 0.0.0.0 erotikfilmler3.club
 0.0.0.0 erotikfilmler4.club
-0.0.0.0 erotikfilmler5.club
-0.0.0.0 erotikfilmler6.club
+||erotikfilmler5.club^
+||erotikfilmler6.club^
 ||erotikfilmler7.club^
 ||erotikfilmleri.shop^
 0.0.0.0 erotikfilmsitesi.cv
@@ -312973,7 +312989,7 @@
 0.0.0.0 erotizen.com
 ||erotizer.info^
 0.0.0.0 erotizim.org
-0.0.0.0 erotizimfilmizle.cc
+||erotizimfilmizle.cc^
 0.0.0.0 erotizm.spb.su
 0.0.0.0 erotizmfilmleri2.cc
 ||erotizmfilmleri3.cc^
@@ -313918,7 +313934,7 @@
 ||escort-campobasso.com^
 0.0.0.0 escort-cams.nl
 0.0.0.0 escort-canada.co
-||escort-cannes.com^
+0.0.0.0 escort-cannes.com
 0.0.0.0 escort-caprice.com
 0.0.0.0 escort-carla.over-blog.com
 ||escort-carli07.site^
@@ -315751,7 +315767,7 @@
 ||escortgerl.com^
 0.0.0.0 escortgids-flevoland.startspot.nl
 0.0.0.0 escortgids.eu
-||escortgids.net^
+0.0.0.0 escortgids.net
 0.0.0.0 escortgids.startspot.nl
 0.0.0.0 escortgidsnederland.nl
 0.0.0.0 escortgift.com
@@ -316264,6 +316280,7 @@
 ||escortlar351.xyz^
 ||escortlar355.xyz^
 ||escortlar356.xyz^
+||escortlar360.xyz^
 ||escortlar364.xyz^
 ||escortlar372.xyz^
 ||escortlar375.xyz^
@@ -317097,6 +317114,7 @@
 0.0.0.0 escortsahmedabadcallgirls.com
 0.0.0.0 escortsainttropez.fr
 0.0.0.0 escortsajman.com
+||escortsakarya.net^
 ||escortsakarya.org^
 ||escortsalbuquerque.blogspot.com^
 0.0.0.0 escortsalhambra.es
@@ -319212,6 +319230,7 @@
 0.0.0.0 essence-of-life-10.tumblr.com
 ||essence21.com^
 0.0.0.0 essencegay.tumblr.com
+||essenceofchange.net^
 ||essenceoferotica.blogspot.com^
 0.0.0.0 essenceofred.tumblr.com
 0.0.0.0 essencesexshop.com.br
@@ -319659,7 +319678,6 @@
 ||estebanburgos.com^
 0.0.0.0 estebangaytwinks.tumblr.com
 0.0.0.0 estebanpinta.tumblr.com
-||esteemfacialesthetics.com^
 ||estefamorporn.pages.dev^
 0.0.0.0 estefaniadkut.blogspot.com
 0.0.0.0 estefaniaivdx.blogspot.com
@@ -319769,7 +319787,6 @@
 0.0.0.0 estoturf.com
 0.0.0.0 estouenfrentando.com
 0.0.0.0 estoysalido.com
-||estporn.com^
 ||estpovod.ru^
 0.0.0.0 estraggemegtexo.blogspot.com
 0.0.0.0 estrange-sexxx.tumblr.com
@@ -321728,6 +321745,7 @@
 0.0.0.0 evelynlivepussy.tk
 ||evelynlory.net^
 0.0.0.0 evelynloryblog.com
+||evelynmilano.com^
 0.0.0.0 evelynncam.cf
 ||evelynnhandmade.com^
 ||evelynraeerotica.blogspot.com^
@@ -324476,6 +324494,7 @@
 0.0.0.0 exploited18teen.com
 ||exploited21.com^
 ||exploitedafricanimmigrants.com^
+||exploitedafricanimmigrants.wasnior.com^
 ||exploitedamateurs.com^
 0.0.0.0 exploitedasia.com
 ||exploitedasianteen.com^
@@ -328981,7 +329000,6 @@
 0.0.0.0 fair-poker.com
 0.0.0.0 fair-schluesseldienst.de
 0.0.0.0 fair.ru
-||fairaabeauty.com^
 ||fairasian.com^
 ||fairasianporn.com^
 ||fairasiansex.com^
@@ -330665,6 +330683,7 @@
 0.0.0.0 fangwhitepaw.tumblr.com
 ||fangwu88.com^
 0.0.0.0 fangxiangzuixian.com
+||fangxiaoliang.com^
 ||fangxinzhaofang.cn^
 ||fangxmy.cn^
 ||fangyangtuan.cn^
@@ -335891,7 +335910,7 @@
 ||feetsexting.com^
 ||feetsexvideo.com^
 ||feetsexvideos.com^
-0.0.0.0 feetsexworld.com
+||feetsexworld.com^
 0.0.0.0 feetsexy.tumblr.com
 ||feetshows.com^
 0.0.0.0 feetsies1.tumblr.com
@@ -337920,7 +337939,7 @@
 0.0.0.0 femdompussymistresscaptions.blogspot.com
 ||femdomqueen.com^
 0.0.0.0 femdomrape.com
-||femdomrecording.com^
+0.0.0.0 femdomrecording.com
 ||femdomreels.com^
 0.0.0.0 femdomreport.com
 ||femdomretro.com^
@@ -343708,7 +343727,7 @@
 0.0.0.0 fick-boys.de
 0.0.0.0 fick-cams.net
 0.0.0.0 fick-cams.org
-||fick-chat.com^
+0.0.0.0 fick-chat.com
 0.0.0.0 fick-community.com
 0.0.0.0 fick-date.biz
 0.0.0.0 fick-date.com
@@ -347124,6 +347143,7 @@
 0.0.0.0 findbi.com
 0.0.0.0 findbigboobs.com
 ||findbigcocks.com^
+||findblog.net^
 0.0.0.0 findbryster.dk
 ||findbyface.org^
 0.0.0.0 findcam.ch
@@ -347194,7 +347214,7 @@
 0.0.0.0 findfuckfriends.com
 0.0.0.0 findfucks.com
 0.0.0.0 findfuntoday.com
-||findgals.com^
+0.0.0.0 findgals.com
 ||findgames.cn^
 ||findgay-sex.click^
 0.0.0.0 findgay.de
@@ -348244,7 +348264,6 @@
 ||firmhandspanking.com^
 ||firmhandspankings.com^
 0.0.0.0 firminha.gay
-||firmitasanalytics.com^
 0.0.0.0 firmmaster.tumblr.com
 0.0.0.0 firmss.netfirms.com
 ||firmteentits.com^
@@ -348309,6 +348328,7 @@
 ||firstadultgames.com^
 ||firstaffair.com^
 0.0.0.0 firstaffair.de
+||firstaidbeautyus.com^
 0.0.0.0 firstaidkitmedical.com
 ||firstamateurporn.com^
 0.0.0.0 firstamendment.com
@@ -352238,7 +352258,6 @@
 0.0.0.0 fluxaiporn.pw
 0.0.0.0 fluxaiporn.site
 0.0.0.0 fluxbabes.co.uk
-||fluxchaty.com^
 0.0.0.0 fluxfiles.com
 0.0.0.0 fluxflowers.tumblr.com
 ||fluxfun.ai^
@@ -353014,6 +353033,7 @@
 0.0.0.0 fondecran.net
 0.0.0.0 fondecran.webcindario.com
 0.0.0.0 fondhentay.centerblog.net
+||fondia.org^
 0.0.0.0 fondjoy.com
 0.0.0.0 fondle-my-boobs.tumblr.com
 ||fondle-my-penis.blogspot.com^
@@ -355009,7 +355029,6 @@
 0.0.0.0 forsexwebcams.xyz
 ||forshemale.com^
 ||forshemalelovers.com^
-||forsinglemomsbysinglemoms.com^
 0.0.0.0 forsissyslut.tumblr.com
 0.0.0.0 forsize.com
 0.0.0.0 forstyle-hotels.com
@@ -356320,6 +356339,7 @@
 0.0.0.0 foxporna.com
 ||foxpornbiz.pages.dev^
 ||foxpornhat.pages.dev^
+||foxporno.com^
 ||foxpornography.pages.dev^
 ||foxpornos.com^
 ||foxporns-com.ru^
@@ -357414,6 +357434,7 @@
 0.0.0.0 fransexual.com
 0.0.0.0 fransiscogelon.tumblr.com
 0.0.0.0 fransizerotikfilmler1.xyz
+||fransizerotikfilmler3.cc^
 ||fransizfilmler.cc^
 0.0.0.0 fransizporno.com
 0.0.0.0 fransoise54.tumblr.com
@@ -358794,7 +358815,7 @@
 ||free-gays-porn.net^
 ||free-gayschoolboys-videos.blogspot.com^
 0.0.0.0 free-gayvideoclips.com
-||free-gayvideos.net^
+0.0.0.0 free-gayvideos.net
 ||free-gayxxx-extrem.blogspot.com^
 ||free-geile-frauen-pornos-junge.pages.dev^
 0.0.0.0 free-girl-cam.com
@@ -359651,7 +359672,7 @@
 ||free-reife-frauen-pornos-porno-gratis.pages.dev^
 ||free-reife-frauen-sex-free-porno-reife-frauen.pages.dev^
 0.0.0.0 free-rencontre.com
-||free-retro-tube.com^
+0.0.0.0 free-retro-tube.com
 0.0.0.0 free-review.net
 0.0.0.0 free-reviews.com
 0.0.0.0 free-russian-porn-hd.pages.dev
@@ -360323,6 +360344,7 @@
 ||free.cam^
 ||free.camgirl.tv^
 ||free.cherishdesire.com^
+||free.co.cz^
 0.0.0.0 free.dyndns.ws
 0.0.0.0 free.fuckfist.net
 0.0.0.0 free.ganmenkijyou.info
@@ -361227,6 +361249,7 @@
 ||freebestsex.com^
 ||freebestsexstories.com^
 0.0.0.0 freebesttwinks.com
+||freebhabhisex.com^
 0.0.0.0 freebie-galleries.com
 0.0.0.0 freebie.dk
 0.0.0.0 freebie.xxx
@@ -364530,6 +364553,7 @@
 ||freeporn.chat^
 ||freeporn.city^
 0.0.0.0 freeporn.click
+||freeporn.co.cz^
 0.0.0.0 freeporn.co.il
 ||freeporn.co.uk^
 ||freeporn.coach^
@@ -366047,7 +366071,7 @@
 ||freerealvideo.com^
 0.0.0.0 freerealxxx.com
 0.0.0.0 freeredtube.cc
-||freeredtube.net^
+0.0.0.0 freeredtube.net
 0.0.0.0 freeredtube.xyz
 0.0.0.0 freeredtubes.com
 ||freeretropics.com^
@@ -366310,7 +366334,7 @@
 0.0.0.0 freesexchat.nl
 ||freesexchat.one^
 ||freesexchat.online^
-0.0.0.0 freesexchat.org
+||freesexchat.org^
 0.0.0.0 freesexchat.pw
 ||freesexchat.ru^
 ||freesexchat.sex^
@@ -366641,7 +366665,7 @@
 ||freesexporn.pro^
 0.0.0.0 freesexporn.top
 ||freesexporncams.com^
-0.0.0.0 freesexpornhd.com
+||freesexpornhd.com^
 ||freesexpornizle.blogspot.com^
 0.0.0.0 freesexpornlinks.com
 0.0.0.0 freesexpornlist.com
@@ -370835,7 +370859,7 @@
 ||fu-fetish-lange-schwnze-kostenlos.pages.dev^
 0.0.0.0 fu-fme.com
 ||fu-hong.com^
-0.0.0.0 fu-jam.net
+||fu-jam.net^
 ||fu-lihua.com^
 0.0.0.0 fu-mobile.com
 0.0.0.0 fu-qtoo.blogspot.com
@@ -373721,7 +373745,7 @@
 ||fuckingmatureass.com^
 ||fuckingmaturegay.blogspot.com^
 0.0.0.0 fuckingmaturemovies.com
-0.0.0.0 fuckingmaturepussy.com
+||fuckingmaturepussy.com^
 ||fuckingmatures.com^
 ||fuckingmaturesluts.com^
 ||fuckingmaturetube.com^
@@ -374144,7 +374168,6 @@
 0.0.0.0 fuckit34.tumblr.com
 0.0.0.0 fuckit765.tumblr.com
 0.0.0.0 fuckita11twice.tumblr.com
-||fuckitai.com^
 0.0.0.0 fuckitall.com
 ||fuckitall.pro^
 0.0.0.0 fuckitall74.tumblr.com
@@ -374585,7 +374608,6 @@
 0.0.0.0 fuckmehyungkr-deactivated201311.tumblr.com
 0.0.0.0 fuckmeiamfamous.be
 0.0.0.0 fuckmeiamfashion.skyblog.com
-||fuckmeiamhigh.com^
 0.0.0.0 fuckmeificare.blogspot.com
 0.0.0.0 fuckmeifuckyouback.tumblr.com
 0.0.0.0 fuckmeifyoucann.tumblr.com
@@ -378370,6 +378392,7 @@
 ||fuguiym.com^
 0.0.0.0 fuguta.tumblr.com
 ||fuh.cyou^
+||fuhaim.com^
 ||fuhaix.com^
 ||fuhallmedical.com^
 0.0.0.0 fuhanman.com
@@ -378876,6 +378899,7 @@
 ||fullfillinganeed.blogspot.com^
 0.0.0.0 fullfillyourdesire.tumblr.com
 0.0.0.0 fullfilmizle.fit
+||fullfilmizle2.cc^
 ||fullfilmizlek.top^
 ||fullfilmizlem.top^
 ||fullfilmizlen.top^
@@ -379872,7 +379896,7 @@
 ||funkychicks.com^
 0.0.0.0 funkycoconut.com
 0.0.0.0 funkycouple.tumblr.com
-||funkyfetish.com^
+0.0.0.0 funkyfetish.com
 0.0.0.0 funkyfiona.tumblr.com
 0.0.0.0 funkygalaxy.com
 0.0.0.0 funkygalleries.com
@@ -381649,7 +381673,7 @@
 0.0.0.0 fuzoku2004-hi.com
 ||fuzokuavlab.com^
 0.0.0.0 fuzokublog.com
-0.0.0.0 fuzokudb.com
+||fuzokudb.com^
 0.0.0.0 fuzokuinfo.com
 0.0.0.0 fuzokunotomo.com
 ||fuzokuou.com^
@@ -381806,6 +381830,7 @@
 0.0.0.0 fw368.top
 ||fw369.top^
 ||fw38.top^
+||fw384.com^
 ||fw44.top^
 ||fw513.com^
 0.0.0.0 fw6e.top
@@ -383184,6 +383209,7 @@
 0.0.0.0 gagmovies.com
 0.0.0.0 gagne-un-max.com
 0.0.0.0 gagner-de-l.argent.over-blog.com
+0.0.0.0 gagngape.wasnior.com
 0.0.0.0 gagon.com
 ||gagoncum.com^
 0.0.0.0 gagondick.tumblr.com
@@ -385369,6 +385395,7 @@
 0.0.0.0 ganonfucker.tumblr.com
 ||ganpati-bajaj-bhagwaan-mahaveer-marg-hanumangarh.com^
 ||ganqiabop.com^
+||ganqishe.cn^
 ||ganrutouzi.com^
 0.0.0.0 ganryu.genblogger.com
 ||gansex.com^
@@ -386158,6 +386185,7 @@
 0.0.0.0 gatewayelsalvador.com
 ||gatewaygames8.itch.io^
 ||gatewaymi.com^
+||gatewayobgyn.com^
 0.0.0.0 gatewaytoeden.com
 0.0.0.0 gatewayuser.com
 ||gather-sc.com^
@@ -386788,6 +386816,7 @@
 0.0.0.0 gay-ent.tumblr.com
 ||gay-ero-video.com^
 ||gay-ero.sok.click^
+||gay-erodouga.puzzleinc13.jetboy.jp^
 0.0.0.0 gay-erotic-art.tumblr.com
 ||gay-erotic-sex-stories.blogspot.com^
 ||gay-erotic.de^
@@ -387283,7 +387312,7 @@
 ||gay-movies-access.com^
 ||gay-movies-world.com^
 0.0.0.0 gay-movies.blogspot.com
-||gay-movies.com^
+0.0.0.0 gay-movies.com
 0.0.0.0 gay-movies.me
 0.0.0.0 gay-movies.yume-web.net
 ||gay-movs.com^
@@ -388449,6 +388478,7 @@
 0.0.0.0 gay44.tech
 0.0.0.0 gay444.com
 ||gay45.free.fr^
+||gay48.com^
 ||gay4asian.com^
 0.0.0.0 gay4berlin.de
 0.0.0.0 gay4boy2love0.tumblr.com
@@ -392295,6 +392325,7 @@
 0.0.0.0 gayeagora.com.br
 0.0.0.0 gayeah.com
 0.0.0.0 gayeai.com
+||gayeakademi.com^
 0.0.0.0 gayeaksu.com.tr
 ||gayeasy.click^
 ||gayeasy.com^
@@ -399517,7 +399548,6 @@
 0.0.0.0 gaysdoitbetter99.tumblr.com
 ||gaysdom.com^
 ||gaysdoors.com^
-||gaysdrama.com^
 ||gaysdream.com^
 0.0.0.0 gaysdream.tumblr.com
 ||gaysdream.work^
@@ -403025,7 +403055,7 @@
 0.0.0.0 gayvidsporn.sbs
 ||gayvidster.cc^
 ||gayvidster.click^
-0.0.0.0 gayvidster.com
+||gayvidster.com^
 ||gayvidsxnxx.com^
 ||gayvidsxxx.click^
 0.0.0.0 gayvidszone.com
@@ -405273,6 +405303,7 @@
 0.0.0.0 geg777sextou.com
 0.0.0.0 geg976.top
 ||gegasve.cn^
+||gegczx.cn^
 ||gege45.xyz^
 0.0.0.0 gege75leg.tumblr.com
 0.0.0.0 gegeaikan.xyz
@@ -408949,7 +408980,6 @@
 0.0.0.0 getlaidtonight.co
 0.0.0.0 getleads-gaya.com
 0.0.0.0 getlesbian.com
-||getletitsear.com^
 0.0.0.0 getlinked.link
 0.0.0.0 getlippy.com
 ||getlivecams.com^
@@ -409910,6 +409940,7 @@
 ||gfskiss.com^
 0.0.0.0 gfslab.com
 0.0.0.0 gfslovepanties.com
+||gfslovesanal.wasnior.com^
 ||gfsluts.com^
 0.0.0.0 gfsmania.com
 ||gfsmk.com^
@@ -411379,7 +411410,6 @@
 ||giftgaybox.click^
 ||giftgaysexvideos.click^
 ||giftgayxxxvideos.click^
-||giftgrandma.com^
 ||giftindianxxx.com^
 ||giftindianxxxmovies.com^
 ||giftindianxxxvideos.com^
@@ -412304,7 +412334,6 @@
 ||giochiprivati.com^
 ||giocosexy.it^
 0.0.0.0 giodelcaso.tumblr.com
-||giodolls.com^
 0.0.0.0 gioeroticshop.co
 0.0.0.0 gioeroticshop.com
 0.0.0.0 giofficio.tumblr.com
@@ -415542,7 +415571,6 @@
 0.0.0.0 girlswithassholes.tumblr.com
 0.0.0.0 girlswithattitudesx.tumblr.com
 0.0.0.0 girlswithballs.tumblr.com
-||girlswithballs.xyz^
 0.0.0.0 girlswithbetterlives.tumblr.com
 0.0.0.0 girlswithbigbodyparts.tumblr.com
 0.0.0.0 girlswithbigcocks.tumblr.com
@@ -416420,11 +416448,9 @@
 0.0.0.0 gladstonesexshop.com.au
 0.0.0.0 gladteen.com
 0.0.0.0 gladtobeback2.tumblr.com
-||gladyoucancelled.com^
 ||gladyourealive.com^
 ||gladys-hope-foundation-inc.org^
 ||gladysansaldi.com^
-||gladyshealth.com^
 ||gladysmartins.com^
 ||gladysndelgado.com^
 ||gladysopong.com^
@@ -416931,7 +416957,6 @@
 ||gle372.sbs^
 ||gleamasiantube.com^
 0.0.0.0 gleamcleaningsussex.co.uk
-||gleamingsluts.com^
 0.0.0.0 gleamke.gay
 0.0.0.0 gleaux.tumblr.com
 0.0.0.0 gleavegirl.tumblr.com
@@ -417129,7 +417154,6 @@
 0.0.0.0 globaladultmedia.com
 0.0.0.0 globaladultmembersdirectory.com
 ||globalanalogco.com^
-||globalanalogdigital.com^
 0.0.0.0 globalart.pl
 0.0.0.0 globalassetsexchange.com
 0.0.0.0 globalassetsexpert.help
@@ -417879,6 +417903,7 @@
 ||gmkq.top^
 ||gmlanalytics.com^
 ||gmlft.co^
+||gmlsy.cn^
 ||gmm133.com^
 ||gmm582.sbs^
 ||gmmdl.cn^
@@ -417959,6 +417984,7 @@
 ||gmz.cc^
 ||gmz632.sbs^
 ||gmzeed.blogspot.com^
+||gn-cc.org^
 0.0.0.0 gn0.top
 ||gn101.top^
 0.0.0.0 gn13.top
@@ -419353,6 +419379,7 @@
 ||gohams.com^
 ||gohanxtrunks.net^
 0.0.0.0 gohard.com
+||gohard.lol^
 ||gohard.media^
 0.0.0.0 goharderxxx.tumblr.com
 0.0.0.0 gohardinlyfe.tumblr.com
@@ -419706,6 +419733,7 @@
 ||goldengoatusa.com^
 0.0.0.0 goldengob.itch.io
 ||goldengoddessxxx.com^
+||goldengoosestore.net^
 0.0.0.0 goldenhardcore.com
 0.0.0.0 goldenhardcoretube.com
 0.0.0.0 goldenhavenadultfamilyhomellc.com
@@ -419808,7 +419836,6 @@
 0.0.0.0 goldenx.com
 0.0.0.0 goldenxxx.net
 0.0.0.0 goldenxxx.tumblr.com
-||goldenyouthbeauty.com^
 ||golderotica.com^
 0.0.0.0 goldescorts.co.uk
 0.0.0.0 goldescortsesp.com
@@ -427099,6 +427126,7 @@
 0.0.0.0 grogrosse.canalblog.com
 0.0.0.0 grok.adult
 ||grok.gay^
+||grokaiporn.com^
 0.0.0.0 grokaiporn.love
 0.0.0.0 grokaiporn.site
 ||grokbikini.app^
@@ -429852,6 +429880,7 @@
 0.0.0.0 gurgle.gay
 0.0.0.0 gurialesbica.tumblr.com
 ||gurialinda.com^
+||gurigurin.work^
 ||gurih.store^
 ||gurihlive.blogspot.com^
 0.0.0.0 gurillaboythamane.tumblr.com
@@ -430615,6 +430644,7 @@
 ||gvnvh18.com^
 ||gvodu.com^
 ||gvohs.com^
+||gvolid.cn^
 0.0.0.0 gvop.gay
 ||gvows.com^
 ||gvoytns.com.cn^
@@ -430742,6 +430772,7 @@
 ||gwiretvq.cn^
 0.0.0.0 gwiys.com
 ||gwk497.com^
+||gwl061.top^
 ||gwl528.sbs^
 ||gwl917.sbs^
 ||gwladyspamelak.com^
@@ -431424,6 +431455,7 @@
 ||gyszxx.shop^
 ||gytaqc.com^
 ||gytas.com^
+||gytlh.cn^
 ||gytsex.com^
 0.0.0.0 gytuofu.com
 ||gytwn.cn^
@@ -431557,6 +431589,7 @@
 ||gzcoal.cn^
 ||gzcoastline.com^
 0.0.0.0 gzcol.com
+||gzcpwx.com^
 ||gzcr.cc^
 ||gzcsir.com^
 ||gzcskj.com^
@@ -431696,7 +431729,7 @@
 0.0.0.0 gzklqzj.com
 ||gzkoluman.com^
 ||gzkscmc.com^
-0.0.0.0 gzktwx.com
+||gzktwx.com^
 ||gzktylgs.cn^
 ||gzktzyh.cn^
 ||gzkwvwa.cn^
@@ -433275,6 +433308,7 @@
 0.0.0.0 hairyatkpussy.com
 0.0.0.0 hairyaussie.tumblr.com
 ||hairyav.com^
+0.0.0.0 hairyav.wasnior.com
 ||hairyavofficialblog.blogspot.com^
 0.0.0.0 hairyaxilla.com
 0.0.0.0 hairybabelovers.com
@@ -434424,7 +434458,6 @@
 ||hallyledlight.com^
 0.0.0.0 hallywood.de
 ||halmaroon.blogspot.com^
-||halohairbeauty.com^
 ||halohul.com^
 0.0.0.0 halohunks.com
 0.0.0.0 halohunks.tumblr.com
@@ -435997,6 +436030,7 @@
 ||haolinzscl.com^
 ||haolipu.com^
 ||haoliyuanfushi.com^
+||haollee.com.cn^
 0.0.0.0 haoluoli.top
 0.0.0.0 haoluoli1.top
 0.0.0.0 haoluoli2.top
@@ -438766,7 +438800,7 @@
 0.0.0.0 hardcorewire.com
 0.0.0.0 hardcorewives.net
 0.0.0.0 hardcorewives.tumblr.com
-0.0.0.0 hardcoreworld.com
+||hardcoreworld.com^
 0.0.0.0 hardcorexgifsx.tumblr.com
 0.0.0.0 hardcorexrated.com
 0.0.0.0 hardcorexx.com
@@ -444389,6 +444423,7 @@
 ||hdpregnantporn.com^
 ||hdpremiumcontent.com^
 0.0.0.0 hdpride.com
+||hdpride.wasnior.com^
 0.0.0.0 hdprivate.com
 ||hdprn.com^
 ||hdprnfillx3.shop^
@@ -445654,7 +445689,6 @@
 0.0.0.0 heartinheart.com
 ||heartlandchicago.org^
 0.0.0.0 heartlandfemme.tumblr.com
-||heartlandgirlsacademy.org^
 ||heartlandgost.com^
 0.0.0.0 heartlandnaturists.com
 0.0.0.0 heartlesarchang.canalblog.com
@@ -448793,7 +448827,7 @@
 ||hentaiadult.net^
 ||hentaiadultcomics.blogspot.com^
 ||hentaiadultgames.com^
-0.0.0.0 hentaiadultoyun.com
+||hentaiadultoyun.com^
 0.0.0.0 hentaiage.com
 0.0.0.0 hentaiagent.itch.io
 ||hentaiagogo.blogspot.com^
@@ -449093,7 +449127,7 @@
 0.0.0.0 hentaicorner.com
 0.0.0.0 hentaicorp.com
 ||hentaicorporation.blogspot.com^
-||hentaicos.com^
+0.0.0.0 hentaicos.com
 0.0.0.0 hentaicounter.com
 ||hentaicovid.com^
 ||hentaicovid.org^
@@ -449510,6 +449544,7 @@
 ||hentaihaven.com^
 ||hentaihaven.fun^
 ||hentaihaven.icu^
+||hentaihaven.in.net^
 ||hentaihaven.io^
 ||hentaihaven.me^
 ||hentaihaven.mobi^
@@ -450523,7 +450558,7 @@
 0.0.0.0 hentaitool.com
 ||hentaitools.com^
 0.0.0.0 hentaitoon.com
-0.0.0.0 hentaitoon.net
+||hentaitoon.net^
 ||hentaitoon.tv^
 ||hentaitoonami.com^
 0.0.0.0 hentaitoons.com
@@ -452646,6 +452681,7 @@
 ||heyimwiththeband.com.br^
 ||heyingguoji.com^
 0.0.0.0 heyisawyousomewhere.tumblr.com
+||heyitsapril.com^
 0.0.0.0 heyitsjimmy12345.tumblr.com
 0.0.0.0 heyitsnamii.com
 0.0.0.0 heyitsseanb.tumblr.com
@@ -452713,7 +452749,7 @@
 ||heytalaria.nl^
 0.0.0.0 heytapthis.tumblr.com
 0.0.0.0 heyteenbookshey.tumblr.com
-||heytesting.com^
+0.0.0.0 heytesting.com
 0.0.0.0 heythat.reallybites.com
 0.0.0.0 heythatgirla.tumblr.com
 ||heythere.cn^
@@ -453905,7 +453941,6 @@
 0.0.0.0 hiddenaurora.tumblr.com
 ||hiddenbeachpics.com^
 ||hiddenbeautyphoto.com^
-||hiddenbeautywithin.com^
 0.0.0.0 hiddenbedroomcams.com
 0.0.0.0 hiddencam-portal.de
 ||hiddencam.co^
@@ -454389,7 +454424,6 @@
 ||highendphonesex.com^
 0.0.0.0 highendsociety.eu
 0.0.0.0 highendtherapist.tumblr.com
-||highendvagina.com^
 0.0.0.0 highenlowv3.tumblr.com
 0.0.0.0 higher-level-records.startbewijs.nl
 0.0.0.0 higher-level-tv.tumblr.com
@@ -455316,7 +455350,7 @@
 0.0.0.0 hindisexxxvideos.mom
 ||hindisexxxvideos.monster^
 ||hindisexxxvideos.motorcycles^
-||hindisexxxvideos.online^
+0.0.0.0 hindisexxxvideos.online
 0.0.0.0 hindisexxxvideos.pics
 0.0.0.0 hindisexxxvideos.pro
 0.0.0.0 hindisexxxvideos.quest
@@ -455616,7 +455650,7 @@
 ||hipa-pl.blogspot.com^
 ||hipa.pl^
 0.0.0.0 hipav.com
-||hipcomix.com^
+0.0.0.0 hipcomix.com
 ||hiper-girl.blogspot.com^
 0.0.0.0 hiper.cool
 0.0.0.0 hiperactivas.es.mw
@@ -460780,7 +460814,6 @@
 0.0.0.0 homestylevids.com
 ||homesweetanswers.com^
 ||homesweethome-store.com^
-||homesweethomerealtors.com^
 ||homesweethomerepairs.com^
 ||homesweetjewelsboutique.com^
 ||homesweetohana.com^
@@ -461891,6 +461924,7 @@
 ||hongfuta.com^
 ||hongfuyuan888.com^
 ||hongganjishebei.com^
+||hongganjiyh.com^
 ||honggdjtv.com^
 0.0.0.0 honggedu.com
 ||honggmj.com^
@@ -465560,7 +465594,6 @@
 0.0.0.0 hospital-fetish.com
 0.0.0.0 hospitaladventure.com
 0.0.0.0 hospitalbar.nl
-||hospitalcmsexposure.com^
 ||hospitalerotic.blogspot.com^
 0.0.0.0 hospitalitysuppliesexpo.com
 0.0.0.0 hospitalitytv.com
@@ -469120,7 +469153,6 @@
 0.0.0.0 hotchix.net
 0.0.0.0 hotchixpixx.tumblr.com
 0.0.0.0 hotchocodick.tumblr.com
-||hotchocolateallovertheglobe.com^
 0.0.0.0 hotchocolatefinder.com
 ||hotchotistory24.blogspot.com^
 0.0.0.0 hotchristymack.com
@@ -475514,7 +475546,6 @@
 0.0.0.0 hotwifeandherhornyhusband.tumblr.com
 0.0.0.0 hotwifeandherhubby.tumblr.com
 0.0.0.0 hotwifeandhub.tumblr.com
-||hotwifeapparel.com^
 ||hotwifearcade.com^
 0.0.0.0 hotwifeasianbigcockluv.tumblr.com
 0.0.0.0 hotwifeaurora.tumblr.com
@@ -475646,7 +475677,7 @@
 0.0.0.0 hotwifescarlett.tumblr.com
 0.0.0.0 hotwifescuck.tumblr.com
 0.0.0.0 hotwifescuck2015.tumblr.com
-0.0.0.0 hotwifesecrets.com
+||hotwifesecrets.com^
 0.0.0.0 hotwifesex.club
 0.0.0.0 hotwifesex.net
 0.0.0.0 hotwifesexcapade.tumblr.com
@@ -479169,6 +479200,7 @@
 ||huangguoshipinguanwangban.net.cn^
 ||huangguoshipinzaixianbofang.com.cn^
 ||huangguotv.baby^
+||huangguotv.github.io^
 ||huangguotv6.baby^
 ||huangguotvlc.com.cn^
 ||huangguotvvip.baby^
@@ -479497,7 +479529,7 @@
 ||hubfreeporn.pages.dev^
 ||hubgfe.com^
 ||hubgif.com^
-0.0.0.0 hubhdporn.com
+||hubhdporn.com^
 ||hubhomemadeporn.pages.dev^
 ||hubhomeporn.pages.dev^
 0.0.0.0 hubhunter.net
@@ -480264,7 +480296,7 @@
 ||hugetitsmom.com^
 ||hugetitsoncam.blogspot.com^
 ||hugetitsonly.com^
-0.0.0.0 hugetitspass.com
+||hugetitspass.com^
 ||hugetitsphotos.com^
 ||hugetitspics.com^
 ||hugetitspics.net^
@@ -480692,7 +480724,6 @@
 0.0.0.0 human-bondage-film.tinusi.com
 0.0.0.0 human-bondage.tinusi.com
 0.0.0.0 human-pets.tumblr.com
-||human-premium-artisanal.com^
 0.0.0.0 human-proportions.tumblr.com
 0.0.0.0 human-sex-toy.tumblr.com
 0.0.0.0 human-sexuality.meetup.com
@@ -481066,7 +481097,7 @@
 ||hunahq.cn^
 ||hunan18.com^
 ||hunanchache.com^
-||hunancloud.cn^
+0.0.0.0 hunancloud.cn
 ||hunandig.com^
 ||hunands.com^
 0.0.0.0 hunanjingshi.com
@@ -481982,6 +482013,7 @@
 ||hussyasian.com^
 0.0.0.0 hussybook.com
 ||hussycams.com^
+||hussypornstars.com^
 ||hussypussy.com^
 0.0.0.0 hussysex.com
 0.0.0.0 hussystore.com
@@ -482556,6 +482588,7 @@
 ||hxdon.com^
 ||hxdoujin.com^
 0.0.0.0 hxdporn.955527.xyz
+||hxdporn.sqdev.dpdns.org^
 0.0.0.0 hxdrao.top
 ||hxdtzh.com^
 ||hxdxhyj.com^
@@ -483170,6 +483203,7 @@
 0.0.0.0 hypenerd.tumblr.com
 0.0.0.0 hypeofa9voltbattery.tumblr.com
 0.0.0.0 hypeporn.shop
+||hyper-coaching.com^
 0.0.0.0 hyper-hard.com
 ||hyper-hk.com^
 0.0.0.0 hyper-love.net
@@ -483779,6 +483813,7 @@
 ||hzlxg.com^
 ||hzlxhs.com^
 0.0.0.0 hzlxshy.com
+||hzlyhbgc.com^
 ||hzlyhw.com^
 ||hzlzwy.com^
 ||hzm035.sbs^
@@ -485902,6 +485937,7 @@
 ||icaoav.com^
 0.0.0.0 icaoclub.com
 ||icap2017.com^
+||icapitals.net^
 0.0.0.0 icaptivate.tumblr.com
 0.0.0.0 icareadultdaycare.com
 0.0.0.0 icarefit.com
@@ -488643,6 +488679,7 @@
 ||ikcwo.cn^
 0.0.0.0 ikdien.com
 ||ike-collection.com^
+||ike-men.com^
 ||ike-yoshihiro.com^
 0.0.0.0 ikealesbians.tumblr.com
 0.0.0.0 ikebukuro-fg.com
@@ -489784,7 +489821,7 @@
 0.0.0.0 ilovehercock.tumblr.com
 0.0.0.0 ilovehermilk.tumblr.com
 0.0.0.0 ilovehim91212.tumblr.com
-||ilovehollywould.com^
+0.0.0.0 ilovehollywould.com
 ||ilovehoneywilder.com^
 0.0.0.0 ilovehornystuff.tumblr.com
 0.0.0.0 ilovehorsehungmen.tumblr.com
@@ -489868,7 +489905,6 @@
 0.0.0.0 ilovelipsticklesbians.tumblr.com
 0.0.0.0 ilovelisa.tk
 ||ilovelisaann.blogspot.com^
-||ilovelittlebaby.com^
 ||ilovelittleoralannie.com^
 0.0.0.0 ilovelittlepussy.tumblr.com
 ||ilovelive.xyz^
@@ -490319,7 +490355,6 @@
 ||iloveyoumorris.com^
 0.0.0.0 iloveyoumya.com
 0.0.0.0 iloveyoumygangbang.tumblr.com
-||iloveyounato.com^
 ||iloveyounewyorkcity.com^
 0.0.0.0 iloveyounghotgirls.tumblr.com
 0.0.0.0 iloveyounghotnudemen.tumblr.com
@@ -492098,7 +492133,7 @@
 0.0.0.0 in-vagina-we-thrust.tumblr.com
 0.0.0.0 in-your-face-slut.tumblr.com
 ||in.cuebiqxxx.com^
-||in.net^
+0.0.0.0 in.net
 0.0.0.0 in10sivern.tumblr.com
 ||in151.sbs^
 ||in262.sbs^
@@ -492247,7 +492282,6 @@
 0.0.0.0 inboobs.com
 0.0.0.0 inboundlinks.net
 0.0.0.0 inboundwhores.tumblr.com
-||inboxaffairs.com^
 ||inboxlock.com^
 0.0.0.0 inboxxxx.xyz
 0.0.0.0 inbp.com.cn
@@ -493035,6 +493069,7 @@
 ||incognitomode.app^
 ||incognitopartyservice.com^
 ||incognitoplay.app^
+||incognitosex.com^
 0.0.0.0 incognitospa.ru
 0.0.0.0 incognitoz.tumblr.com
 ||incognitymous.com^
@@ -493425,7 +493460,6 @@
 0.0.0.0 independent.com.mt
 0.0.0.0 independentafricangirl.blogspot.com
 0.0.0.0 independentcharts.com
-||independentchicago.com^
 0.0.0.0 independentdelhiescort.com
 ||independentdelhiescort.in^
 ||independentdelhiescorts.com^
@@ -494391,6 +494425,7 @@
 ||indianporn.homes^
 ||indianporn.hot^
 ||indianporn.icu^
+0.0.0.0 indianporn.in.net
 ||indianporn.ink^
 ||indianporn.io^
 ||indianporn.it.com^
@@ -494568,7 +494603,7 @@
 ||indianpornplace.com^
 ||indianpornprana.com^
 ||indianpornpussy.com^
-||indianpornq.com^
+0.0.0.0 indianpornq.com
 ||indianpornqueens.com^
 ||indianpornrough.pages.dev^
 0.0.0.0 indianporns.info
@@ -494636,6 +494671,7 @@
 ||indianpornvideos.cc^
 ||indianpornvideos.click^
 ||indianpornvideos.com^
+0.0.0.0 indianpornvideos.in.net
 ||indianpornvideos.me^
 ||indianpornvideos.mobi^
 ||indianpornvideos.online^
@@ -495213,7 +495249,6 @@
 ||indianxxx.casa^
 ||indianxxx.cc^
 ||indianxxx.click^
-||indianxxx.club^
 ||indianxxx.co.im^
 ||indianxxx.com^
 ||indianxxx.cyou^
@@ -496353,7 +496388,6 @@
 0.0.0.0 info-buffalo-mountain.de
 ||info-busty.blogspot.com^
 ||info-chat.com^
-||info-customers.com^
 0.0.0.0 info-ephesoft.com
 0.0.0.0 info-fiend.com
 0.0.0.0 info-frog.com
@@ -496491,6 +496525,7 @@
 0.0.0.0 infowebcams.com
 0.0.0.0 infoweber.com
 ||infowisata-kulonprogo.atspace.com^
+||infoworldmobile.com^
 ||infoxman.com^
 0.0.0.0 infoxxx.com
 0.0.0.0 infozx.net
@@ -497905,7 +497940,6 @@
 0.0.0.0 intellectualhomosexual.com
 0.0.0.0 intellectualperv.tumblr.com
 0.0.0.0 intellectualselfdefense.tumblr.com
-||intellianalyticssolutions.com^
 0.0.0.0 intelligenceissexxy.tumblr.com
 0.0.0.0 intelligenceisxxx.tumblr.com
 0.0.0.0 intelligencesexual.com
@@ -503865,7 +503899,6 @@
 0.0.0.0 itrespondswelltoitssuperiors.tumblr.com
 ||itrkc.com^
 0.0.0.0 itrullylovesex.com
-||itrullylovesex.icu^
 ||itrz.cn^
 0.0.0.0 its-a-basic-instinct.tumblr.com
 0.0.0.0 its-a-crooked-story.tumblr.com
@@ -506649,7 +506682,7 @@
 ||izmirklasescort.com^
 ||izmirklassescort.com^
 ||izmirkombiservisi.xyz^
-0.0.0.0 izmirkuaforleri.com
+||izmirkuaforleri.com^
 ||izmirkursu.com^
 ||izmirkusadasiescort.com^
 ||izmirli-escort.com^
@@ -512953,6 +512986,7 @@
 0.0.0.0 javhd.black
 ||javhd.blog^
 ||javhd.build^
+||javhd.casa^
 ||javhd.cc^
 0.0.0.0 javhd.ch
 ||javhd.charity^
@@ -516238,6 +516272,7 @@
 ||jeanall.com^
 0.0.0.0 jeanbamin.com
 0.0.0.0 jeanbardot.com
+||jeanblack.xxx^
 ||jeanbon26wdp.blogspot.com^
 ||jeanbradley.com^
 0.0.0.0 jeandestroyer.tumblr.com
@@ -518275,7 +518310,7 @@
 ||jeune-gay.fr^
 0.0.0.0 jeune-gay.ze.cx
 0.0.0.0 jeune-homme-gay.com
-||jeune-julie.com^
+0.0.0.0 jeune-julie.com
 0.0.0.0 jeune-lesbienne.org
 0.0.0.0 jeune-lolita-sexe.sont-ici.org
 0.0.0.0 jeune-mature.org
@@ -520551,8 +520586,6 @@
 0.0.0.0 jism.com
 0.0.0.0 jisms.com
 0.0.0.0 jisne.com.cn
-||jisoocute.info^
-||jisoocutegirl.com^
 ||jisouu.com^
 ||jisouw.com^
 ||jisozygh.org^
@@ -523737,7 +523770,7 @@
 0.0.0.0 jojobelle91.tumblr.com
 0.0.0.0 jojobet-bonus.com
 ||jojobet1.icu^
-0.0.0.0 jojobet2.icu
+||jojobet2.icu^
 0.0.0.0 jojocho.tumblr.com
 0.0.0.0 jojodancer4u.tumblr.com
 ||jojodelow.live^
@@ -525018,7 +525051,6 @@
 0.0.0.0 joyhentai.red
 0.0.0.0 joyhollywood.com
 ||joyhome.my^
-||joyhousex.com^
 0.0.0.0 joyhow1.com
 0.0.0.0 joyhunting.co.kr
 0.0.0.0 joyhunting.com
@@ -525262,6 +525294,7 @@
 ||jpai11.cyou^
 ||jpaipan.com^
 ||jpair168.com^
+||jpamt.com^
 0.0.0.0 jpanchira.com
 0.0.0.0 jpangel101.tumblr.com
 ||jpangels.com^
@@ -525364,7 +525397,7 @@
 0.0.0.0 jpg-orgasm.com
 0.0.0.0 jpg-sluts.com
 0.0.0.0 jpg-x.com
-0.0.0.0 jpg.guru
+||jpg.guru^
 0.0.0.0 jpg.narod.ru
 0.0.0.0 jpg.sk
 ||jpg4.biz^
@@ -525526,6 +525559,7 @@
 0.0.0.0 jpphotographies.net
 0.0.0.0 jppmwlxxxucb.xyz
 ||jpporn.net^
+||jpporn.pro^
 ||jpporn365.com^
 ||jppornhub.com^
 0.0.0.0 jppornhub.pro
@@ -525570,7 +525604,7 @@
 0.0.0.0 jpsexpics.com
 0.0.0.0 jpsexshop.com
 ||jpsexxxxcom.buzz^
-||jpsft.com^
+0.0.0.0 jpsft.com
 ||jpsfu.com^
 ||jpshavers.com^
 ||jpshemale.com^
@@ -527989,6 +528023,7 @@
 ||juneteenthorlando.org^
 0.0.0.0 junewilkinson.com
 ||junfeng999.com^
+||junfup2p.com^
 0.0.0.0 jung-ang.co.kr
 0.0.0.0 jung-fleischig-piss-devot-animal.tumblr.com
 ||jung-hbsch-nackt-porno-kostenlose.pages.dev^
@@ -531744,7 +531779,7 @@
 ||kaguya-shinjuku.com^
 0.0.0.0 kaguya-tokyo.net
 ||kaguyahonpo.com^
-||kah279.com^
+0.0.0.0 kah279.com
 ||kah783.com^
 0.0.0.0 kahadschool.com
 ||kahani12345.blogspot.com^
@@ -532471,6 +532506,7 @@
 0.0.0.0 kambikuttan7.in
 ||kambikuttanhd.com^
 ||kambimalayalamkathakal.cc^
+||kambistory.ml^
 0.0.0.0 kambotransformation.com
 0.0.0.0 kambreycollins.tumblr.com
 0.0.0.0 kamchatka-intim.com
@@ -536617,7 +536653,7 @@
 0.0.0.0 kelvinlim.com.sg
 0.0.0.0 kelvinsparks.com
 ||kelvinumoyer2006.blogspot.com^
-||kelyana.com^
+0.0.0.0 kelyana.com
 0.0.0.0 kelye.centerblog.net
 ||kem-dd.com^
 0.0.0.0 kem-igd.info
@@ -539078,6 +539114,7 @@
 0.0.0.0 kimberly-escort.co.uk
 0.0.0.0 kimberly-kane-hdvideos.tumblr.com
 0.0.0.0 kimberly-kendall-720p.tumblr.com
+||kimberly.cn^
 0.0.0.0 kimberly1974.tumblr.com
 0.0.0.0 kimberlycarson.com
 ||kimberlychiandlacihurst.com^
@@ -541473,7 +541510,7 @@
 ||kinkypinup.com^
 0.0.0.0 kinkypissfetish.tumblr.com
 ||kinkypissing.blogspot.com^
-0.0.0.0 kinkypissinggirls.com
+||kinkypissinggirls.com^
 0.0.0.0 kinkypisslads.tumblr.com
 ||kinkypix.com^
 0.0.0.0 kinkyplaatjes.nl
@@ -541770,7 +541807,7 @@
 0.0.0.0 kinkytoys.nl
 0.0.0.0 kinkytoystogo.com
 0.0.0.0 kinkytoystore.com
-0.0.0.0 kinkytrampling.com
+||kinkytrampling.com^
 0.0.0.0 kinkytrannyporn.com
 0.0.0.0 kinkytransexual.com
 0.0.0.0 kinkytransscat.tumblr.com
@@ -542112,7 +542149,7 @@
 0.0.0.0 kirracady.com
 0.0.0.0 kirschteinswaifu.tumblr.com
 0.0.0.0 kirsehirdemasaj.xyz
-0.0.0.0 kirsehirescort.com
+||kirsehirescort.com^
 ||kirsehirescort.info^
 0.0.0.0 kirsehirescort.org
 ||kirsehirescortgo.com^
@@ -544718,7 +544755,7 @@
 0.0.0.0 knightslife.org
 ||knightsofthewhitelady.com^
 ||knightsports.cn^
-0.0.0.0 knightstikxxx.com
+||knightstikxxx.com^
 0.0.0.0 knighttoday.tumblr.com
 0.0.0.0 knightvisioninc.us
 0.0.0.0 knightxxx.com
@@ -545921,7 +545958,7 @@
 0.0.0.0 kontaktanzeigenpool.de
 0.0.0.0 kontaktanzeigensiesucht.com
 0.0.0.0 kontaktanzeigenworld.de
-0.0.0.0 kontaktarm.de
+||kontaktarm.de^
 ||kontaktbazar.at^
 0.0.0.0 kontaktblitz.ch
 ||kontaktbox-sexkontakte.com^
@@ -548174,8 +548211,9 @@
 ||kristibubblez.blogspot.com^
 ||kristieetzold.com^
 0.0.0.0 kristilovett.tumblr.com
-0.0.0.0 kristimaxx.com
+||kristimaxx.com^
 0.0.0.0 kristimaxx.tumblr.com
+||kristimaxxx.com^
 0.0.0.0 kristimystxxx.com
 ||kristin-davis-zon.blogspot.com^
 0.0.0.0 kristin-kreuk-tuh.tumblr.com
@@ -549292,7 +549330,7 @@
 ||kukeyingshi.net.cn^
 0.0.0.0 kuki.net
 0.0.0.0 kukilifan.my
-||kukkka.com^
+0.0.0.0 kukkka.com
 0.0.0.0 kukkolo.lap.hu
 ||kuklanvt.info^
 0.0.0.0 kuklapootblr.tumblr.com
@@ -549970,6 +550008,7 @@
 ||kuyingtv.com^
 ||kuyinpos.com^
 0.0.0.0 kuyotigayissystems.digital
+||kuyule.com.cn^
 ||kuz35.top^
 ||kuz490.com^
 ||kuz700.sbs^
@@ -549991,6 +550030,7 @@
 ||kv67.top^
 ||kv671.sbs^
 ||kv6v.com^
+||kv786a.com^
 ||kv832.sbs^
 ||kv847.sbs^
 0.0.0.0 kv891.xyz
@@ -550253,7 +550293,7 @@
 0.0.0.0 ky-ak.tumblr.com
 ||ky-milfs.top^
 ||ky-mp.com^
-0.0.0.0 ky020.com
+||ky020.com^
 ||ky06.sbs^
 ||ky136.top^
 0.0.0.0 ky14fun.tumblr.com
@@ -550715,6 +550755,7 @@
 ||kzporn.ru^
 ||kzpornhub.ru^
 ||kzporno.cc^
+||kzporno.com^
 ||kzporno.link^
 0.0.0.0 kzporno.online
 ||kzporno.org^
@@ -550941,6 +550982,7 @@
 ||l6c6f6.ru^
 0.0.0.0 l6j.top
 0.0.0.0 l6p.top
+||l6q.top^
 ||l72.top^
 ||l73gy.com^
 ||l73hih8i.cyou^
@@ -553517,6 +553559,7 @@
 0.0.0.0 lahunks.com
 ||lahutiye.com^
 ||lahyggzl.com^
+||lai18.cn^
 0.0.0.0 lai234.com
 0.0.0.0 lai438.com
 0.0.0.0 lai510.com
@@ -553528,7 +553571,7 @@
 0.0.0.0 laianzy.com
 ||laiaoruifeng.cn^
 ||laiba66.com^
-0.0.0.0 laibacaiyi.com
+||laibacaiyi.com^
 ||laibalaiba.shop^
 ||laibamanyou.com.cn^
 ||laibatucao.cn^
@@ -553858,6 +553901,7 @@
 0.0.0.0 lamatrixe.over-blog.fr
 0.0.0.0 lamaurunisexboutique.com
 ||lamazhuanjia.com^
+||lamb.net.cn^
 0.0.0.0 lambal.net
 0.0.0.0 lambarenalupita.tumblr.com
 0.0.0.0 lambdacomplex.org
@@ -553940,7 +553984,6 @@
 0.0.0.0 lamorue.net
 ||lamosor.ro^
 ||lamosqueperra.blogspot.com^
-||lamosslady.com^
 0.0.0.0 lamouilledechine.com
 0.0.0.0 lamountain.tumblr.com
 0.0.0.0 lamour-escort.de
@@ -554126,7 +554169,6 @@
 ||landladyinfravertex.com^
 ||landladyrealty.com^
 ||landladyrealtyandauction.com^
-||landlifeloveart.com^
 ||landllingerie.com^
 0.0.0.0 landlooking4hot.tumblr.com
 0.0.0.0 landlordsexit.com
@@ -554539,11 +554581,12 @@
 ||laohurq.com^
 ||laojb.com^
 ||laojiadaguotai.com^
-0.0.0.0 laojin.cc
+||laojin.cc^
 ||laojin.me^
 ||laojin.one^
 ||laojin.vip^
 ||laojinbaihuo.one^
+||laojinbaihuo.xyz^
 ||laojinbh.xyz^
 ||laojincom.xyz^
 ||laojingtou.com^
@@ -554744,7 +554787,7 @@
 ||lapis-lazulily.itch.io^
 0.0.0.0 lapisseuse.com
 0.0.0.0 lapixa.com
-0.0.0.0 lapixbox.com
+||lapixbox.com^
 ||lapkjogos.com^
 ||lapkzone.com^
 0.0.0.0 laplagedemaude.canalblog.com
@@ -557011,7 +557054,6 @@
 0.0.0.0 latinasuckprincess.tumblr.com
 0.0.0.0 latinasupply.com
 0.0.0.0 latinasupreme.com
-||latinasurveys.com^
 0.0.0.0 latinaswebcam.power-heberg.com
 0.0.0.0 latinaswild.com
 0.0.0.0 latinasx.blogspot.com
@@ -557090,7 +557132,6 @@
 0.0.0.0 latinawivesandgirlriends.tumblr.com
 0.0.0.0 latinawomen.net
 ||latinawomennetwork.com^
-||latinawomensnetwork.xyz^
 ||latinax.com^
 0.0.0.0 latinax.friko.pl
 ||latinaxs.net^
@@ -560900,6 +560941,7 @@
 ||leilaxnxx.top^
 0.0.0.0 leilay.xyz
 0.0.0.0 leileexxx.tumblr.com
+||leilingzhen.com.cn^
 ||leilitek.com^
 ||leimulamu.com^
 0.0.0.0 leinasex.com
@@ -562325,7 +562367,7 @@
 0.0.0.0 lesben-bilder-galerie.net
 0.0.0.0 lesben-bilder.com
 0.0.0.0 lesben-bilder.de
-0.0.0.0 lesben-erotik.com
+||lesben-erotik.com^
 0.0.0.0 lesben-erotik.de
 ||lesben-erotik.net^
 0.0.0.0 lesben-erotik.xt5.de
@@ -565123,6 +565165,7 @@
 ||lesbify.com^
 0.0.0.0 lesbigay.ca
 0.0.0.0 lesbigaygifs.tumblr.com
+||lesbigays.net^
 0.0.0.0 lesbigays.tumblr.com
 0.0.0.0 lesbigayy.tumblr.com
 0.0.0.0 lesbigbossdurap.tchatcheblog.com
@@ -566409,6 +566452,7 @@
 0.0.0.0 letmexxxxyou.tumblr.com
 ||letn-shock.com^
 0.0.0.0 letongcity.com
+||letonneaudessaveurs.com^
 0.0.0.0 letopdelamateur.free.fr
 0.0.0.0 letopduhot.com
 0.0.0.0 letopdusexe.net
@@ -566871,6 +566915,7 @@
 0.0.0.0 levante-su-bandera.tumblr.com
 ||levcams.com^
 0.0.0.0 levchukcharacters.com
+||level-plus.net^
 0.0.0.0 level-sex.com
 0.0.0.0 level10solutions.gay
 ||levelanalysis.xyz^
@@ -567386,7 +567431,7 @@
 0.0.0.0 lexxxuz.tumblr.com
 ||lexxxvideos.com^
 0.0.0.0 lexxxxxi.com
-0.0.0.0 lexxxybangs.com
+||lexxxybangs.com^
 0.0.0.0 lexxxyblue.com
 0.0.0.0 lexxzone.com
 0.0.0.0 lexy-roxx-porn.com
@@ -567430,6 +567475,7 @@
 0.0.0.0 leyixueedu.com
 0.0.0.0 leyla.nl
 0.0.0.0 leylaamar.com
+||leyladances.com^
 0.0.0.0 leylaghobadi.com
 0.0.0.0 leylaliciious.tumblr.com
 0.0.0.0 leylas-erotic-art.members.easyspace.com
@@ -567948,7 +567994,7 @@
 0.0.0.0 lh03.one
 0.0.0.0 lh0354.com
 ||lh055.sbs^
-0.0.0.0 lh0668.com
+||lh0668.com^
 ||lh1.pw^
 0.0.0.0 lh182.at
 ||lh234.sbs^
@@ -569211,7 +569257,7 @@
 ||liens2sexe.com^
 ||liensadultes.com^
 ||liensdecul.com^
-||liensdeq.com^
+0.0.0.0 liensdeq.com
 ||liensexe.blogspot.com^
 0.0.0.0 liensexe.info
 ||liensgay.com^
@@ -569620,6 +569666,7 @@
 0.0.0.0 lifting09.tumblr.com
 0.0.0.0 liftnandcarrying.com
 0.0.0.0 liftupyourshirt.tumblr.com
+||liftv.com.cn^
 0.0.0.0 liftxpress.com
 ||liftxxxvideos.com^
 0.0.0.0 liftyourshirt.blogspot.com
@@ -570211,7 +570258,6 @@
 0.0.0.0 lildevilsexshop.com
 0.0.0.0 lildickcdncuckold.tumblr.com
 ||lildickens.com^
-||lildickensdonuts.com^
 0.0.0.0 lildicknukka.tumblr.com
 0.0.0.0 lildiksissy.tumblr.com
 0.0.0.0 lildinogirl.tumblr.com
@@ -570289,6 +570335,7 @@
 ||lilikangurapornanal.blogspot.com^
 0.0.0.0 lilikporno.com
 0.0.0.0 lililamazone.canalblog.com
+||lililams.in.net^
 0.0.0.0 lililash.xxx
 0.0.0.0 lilileg.com
 ||lilille.free.fr^
@@ -570850,6 +570897,7 @@
 0.0.0.0 lincoln-ladies-uk.tumblr.com
 0.0.0.0 lincoln311.tumblr.com
 0.0.0.0 lincolnadultdaycare.com
+||lincolnbend.org^
 0.0.0.0 lincolnhater.tumblr.com
 ||lincolnhdvideos.com^
 0.0.0.0 lincolnshire.freeuk.com
@@ -571082,7 +571130,7 @@
 0.0.0.0 lineaseroticas.es
 0.0.0.0 lineaseroticas.eu
 0.0.0.0 lineaseroticas.info
-0.0.0.0 lineaseroticas.net
+||lineaseroticas.net^
 0.0.0.0 lineaseroticas.online
 ||lineaseroticas.org^
 0.0.0.0 lineaseroticas.org.es
@@ -571098,7 +571146,6 @@
 0.0.0.0 linedoor-moscow.ru
 0.0.0.0 linee-erotiche.info
 ||lineebollenti.it^
-||lineedohlovers.com^
 0.0.0.0 lineeporno.it
 ||linehuangdouai.com.cn^
 ||lineme.free.fr^
@@ -571714,7 +571761,7 @@
 ||linjudenvhai.cn^
 0.0.0.0 link-adult-page-hot-datexxx.pages.dev
 0.0.0.0 link-adult-page-sex-date.pages.dev
-0.0.0.0 link-auf-uns.com
+||link-auf-uns.com^
 ||link-bokep-viral-bokepindoh-indo18.com^
 ||link-bokep.blogspot.com^
 0.0.0.0 link-buy.ru
@@ -571884,6 +571931,7 @@
 0.0.0.0 linkfuck.com
 0.0.0.0 linkfun.net
 ||linkfuns.com^
+||linkgacor.win^
 ||linkgays.blogspot.com^
 ||linkgids.net^
 0.0.0.0 linkgoed.nl
@@ -571948,7 +571996,7 @@
 ||linkpluslinkplus-bhgahubsbfeectf2.z01.azurefd.net^
 0.0.0.0 linkplz.com
 ||linkporn.com^
-0.0.0.0 linkporn.net
+||linkporn.net^
 ||linkpornhub.com^
 0.0.0.0 linkpornohub.com
 0.0.0.0 linkpost.dk
@@ -572418,7 +572466,7 @@
 0.0.0.0 liquorrealgood4me.tumblr.com
 0.0.0.0 liqyro.com.cn
 ||lir082.sbs^
-0.0.0.0 liranwenhua.com
+||liranwenhua.com^
 0.0.0.0 liras.canalblog.com
 0.0.0.0 liraseva97.tumblr.com
 0.0.0.0 liregubi45.tumblr.com
@@ -572765,7 +572813,6 @@
 ||listofsexualpositions.com^
 0.0.0.0 listomate.com
 ||listpasswords.com^
-||listporn.net^
 ||listporn.top^
 0.0.0.0 listporn.xyz
 ||listporno.com^
@@ -573791,6 +573838,7 @@
 0.0.0.0 litxxx.eu
 ||liu119.com^
 0.0.0.0 liuba5.com.cn
+||liubey.org^
 ||liubian.com.cn^
 ||liubing18.com^
 0.0.0.0 liubj.com
@@ -573848,6 +573896,7 @@
 ||liuxiaoqian.blogspot.com^
 ||liuxingy.com^
 ||liuxuchen.com^
+||liuxxxu.dpdns.org^
 ||liuyifei.net^
 ||liuyiys.cn^
 ||liuyiyuan.cn^
@@ -574727,7 +574776,6 @@
 ||live.fetischsexcams.com^
 ||live.gaywired.net^
 0.0.0.0 live.ibroadcast.com
-||live.lapixbox.com^
 ||live.livesex-chat.net^
 0.0.0.0 live.maakjestart.nl
 0.0.0.0 live.maxximum.org
@@ -576422,6 +576470,7 @@
 ||livejapanesegirls.com^
 ||livejapaneseporn.com^
 0.0.0.0 livejapanesesexcams.com
+||livejapansex.com^
 0.0.0.0 livejas.net
 ||livejas.us^
 ||livejasmibe.com^
@@ -577734,7 +577783,6 @@
 ||livesexai.com^
 ||livesexai.org^
 ||livesexaian.com^
-||livesexaiing.com^
 0.0.0.0 livesexaktion.com
 0.0.0.0 livesexamateure.com
 0.0.0.0 livesexamateure.org
@@ -578124,7 +578172,7 @@
 ||livesexcumshot.com^
 ||livesexdaily.com^
 ||livesexdatabase.com^
-0.0.0.0 livesexdate.com
+||livesexdate.com^
 ||livesexdates.net^
 0.0.0.0 livesexdating.be
 ||livesexdating99.pages.dev^
@@ -578759,6 +578807,7 @@
 0.0.0.0 livesnapchatesex.pages.dev
 0.0.0.0 livesnatch.com
 ||livesofia.com^
+||livesolocams.com^
 ||livesperm.com^
 ||livesporn.com^
 ||livesporno.com^
@@ -579928,6 +579977,7 @@
 0.0.0.0 llbsyy.com
 ||llcam.com^
 ||llcam.ru^
+||llcas.cn^
 0.0.0.0 llcbxrcy.xyz
 ||lld1.com^
 0.0.0.0 lld1.top
@@ -580391,6 +580441,7 @@
 ||lnys31.cc^
 ||lnysf.com^
 ||lnyzncp.com^
+||lnzab.com.cn^
 ||lnzgkj.cn^
 0.0.0.0 lnzhskx.org.cn
 ||lnzqlx.com^
@@ -585593,7 +585644,6 @@
 0.0.0.0 lovedome.com
 ||lovedoms.co.uk^
 ||lovedonnamarie.com^
-||lovedontlivehereanymore.com^
 0.0.0.0 lovedoubleanalangels.tumblr.com
 0.0.0.0 lovedove.xxx
 ||lovedoze.blogspot.com^
@@ -585818,6 +585868,7 @@
 ||lovegrowsphoto.com^
 0.0.0.0 lovegsex.tumblr.com
 0.0.0.0 loveguamgirls.tumblr.com
+||loveguardian.com.cn^
 0.0.0.0 loveguide.ru
 ||loveguilty.com^
 0.0.0.0 lovegurlcock.tumblr.com
@@ -585931,7 +585982,6 @@
 ||loveiamliving.com^
 0.0.0.0 loveiav.com
 0.0.0.0 loveify.de
-||loveiloilo.com^
 ||loveimmersion.xyz^
 0.0.0.0 loveinabox.co.uk
 ||loveinactioncambodia.com^
@@ -585968,7 +586018,6 @@
 ||loveinnewport.com^
 0.0.0.0 loveinnocence.site.voila.fr
 ||loveinspanglish.com^
-||loveinspiredbylove.com^
 0.0.0.0 loveinterracialsex.tumblr.com
 ||loveintheair25.blogspot.com^
 ||loveinthebody.com^
@@ -586037,7 +586086,6 @@
 0.0.0.0 lovejoy.dk
 0.0.0.0 lovejoy.ie
 ||lovejoychiromedspa.com^
-||lovejoydiaries.com^
 0.0.0.0 lovejoypeace26.tumblr.com
 0.0.0.0 lovejucie.tumblr.com
 0.0.0.0 lovejuice.com
@@ -587498,7 +587546,6 @@
 ||lovespank.com^
 ||lovespells-psychicmastervasudev.com^
 ||lovespells-psychicsaiganesh.com^
-||lovespellsforyou.com^
 0.0.0.0 lovesper.com
 0.0.0.0 lovesphatass.tumblr.com
 0.0.0.0 lovespice.com
@@ -588204,7 +588251,6 @@
 ||lowbudgetamandavagina.com^
 ||lowbudgetsex.com^
 ||lowbudgetvagina.biz^
-||lowbudgetvaginaamanda.com^
 ||lowbudgetvaginas.com^
 0.0.0.0 lowcarbphonesex.com
 0.0.0.0 lowcostclinic.org
@@ -589144,7 +589190,6 @@
 ||luanalopesraizes.com^
 0.0.0.0 luanas-treff.de
 0.0.0.0 luanatoutenue.canalblog.com
-||luangtaboonma.com^
 ||luangw.com^
 ||luanhunav6.com^
 ||luanjd.com^
@@ -589421,7 +589466,7 @@
 0.0.0.0 lucie-bdsm.tumblr.com
 0.0.0.0 lucie-nue.over-blog.com
 ||lucie-pratt-gaynor-patrick111.pages.dev^
-0.0.0.0 lucie-sexyblog.com
+||lucie-sexyblog.com^
 0.0.0.0 lucie-wilde-busty.blogspot.com
 ||lucie.amatrice.free.fr^
 0.0.0.0 lucie.amatrice.online.fr
@@ -590170,6 +590215,7 @@
 ||lukespov.com^
 ||lukespov.net^
 ||lukespov.vip^
+||lukessfriends.com^
 0.0.0.0 lukesucksballss.tumblr.com
 ||lukey.com^
 0.0.0.0 lukey0025.tumblr.com
@@ -590619,7 +590665,7 @@
 ||luoliqj.info^
 ||luoliqu8.cyou^
 0.0.0.0 luolisex.icu
-0.0.0.0 luolishan.com.cn
+||luolishan.com.cn^
 ||luolishe520.com^
 ||luolishequ11.click^
 ||luolishequ241.click^
@@ -591020,7 +591066,7 @@
 ||lustass.com^
 ||lustaufsex.net^
 0.0.0.0 lustballetjes.nl
-0.0.0.0 lustbang.com
+||lustbang.com^
 0.0.0.0 lustbank.com
 ||lustbb.com^
 ||lustbb.online^
@@ -592369,6 +592415,7 @@
 ||luxuryanalysis.xyz^
 ||luxuryandsports.com^
 0.0.0.0 luxurybag.co.kr
+||luxurybeachresorts.net^
 0.0.0.0 luxurybrand.co.kr
 0.0.0.0 luxurybusexpress.com
 0.0.0.0 luxurycallgirl.com
@@ -592537,6 +592584,7 @@
 0.0.0.0 luxxxxeeee.tumblr.com
 0.0.0.0 luxxxxi.com
 0.0.0.0 luxxxy.com
+||luxyescort.com^
 ||luxyescorts.com^
 0.0.0.0 luxymassage.com
 ||luxyoungsex.com^
@@ -592854,6 +592902,7 @@
 ||lx937.sbs^
 ||lx9x.net^
 ||lxax.com^
+||lxbdsmta-sts.stats2.escortbul.com^
 0.0.0.0 lxbgsbyxgs.com.cn
 ||lxbk10.cc^
 ||lxbk7.cc^
@@ -592938,7 +592987,6 @@
 ||lxsextbj.sbs^
 ||lxsfly.com^
 ||lxsqfs.com^
-||lxsrb.com^
 ||lxstxj.com^
 0.0.0.0 lxsw2020.com
 0.0.0.0 lxszcz.com
@@ -593169,6 +593217,7 @@
 ||lyglxlt.com^
 0.0.0.0 lygmc.com
 ||lygmfhg.com^
+||lygmgs.cn^
 ||lygolf888.com^
 0.0.0.0 lygos.com
 ||lygqmg.com^
@@ -593457,6 +593506,7 @@
 0.0.0.0 lywyjx.com
 ||lywyjxsb.com^
 ||lyx-solutions.com^
+||lyxcjsjt.com^
 0.0.0.0 lyxctd.com
 ||lyxcxsp.cn^
 0.0.0.0 lyxdjxc.com
@@ -593523,7 +593573,7 @@
 0.0.0.0 lz7z.top
 ||lz9.xyz^
 ||lzainuo.com^
-0.0.0.0 lzb720.top
+||lzb720.top^
 ||lzbglobal.com^
 ||lzbsem.com^
 ||lzbyzyy.com^
@@ -593763,7 +593813,7 @@
 ||m-pornhub.com^
 0.0.0.0 m-porno.dk
 0.0.0.0 m-pornogrib.net
-0.0.0.0 m-porns.com
+||m-porns.com^
 ||m-porntrex.com^
 ||m-position.net^
 0.0.0.0 m-produce.com
@@ -596043,6 +596093,7 @@
 0.0.0.0 mafiadusexe.com
 0.0.0.0 mafiafilm.ru
 ||mafiaillegal.com^
+||mafiana.app^
 ||mafiangewe.store^
 0.0.0.0 mafias.com
 0.0.0.0 mafiaserver.com
@@ -596241,6 +596292,7 @@
 0.0.0.0 magic-preteens.com
 0.0.0.0 magic-pussy.tumblr.com
 0.0.0.0 magic-sex-dream.tumblr.com
+||magic-sex.com^
 ||magic-shemales.com^
 0.0.0.0 magic-spelldust.tumblr.com
 0.0.0.0 magic-stella.com
@@ -596669,6 +596721,7 @@
 ||maheir.life^
 ||maheir.pro^
 ||maheir.top^
+||maheir1.icu^
 0.0.0.0 maheir32x.shop
 0.0.0.0 maheir40.cfd
 ||maheirlaks13.cyou^
@@ -596916,7 +596969,7 @@
 0.0.0.0 mailorderdvd.com
 0.0.0.0 mailorderdvds.com
 0.0.0.0 mailorderfilms.com
-||mailordergirlfriend.net^
+0.0.0.0 mailordergirlfriend.net
 0.0.0.0 mailorderlingerie.com
 ||mailorderporn.com^
 0.0.0.0 mailordersextoy.com
@@ -596925,7 +596978,6 @@
 0.0.0.0 mailordervideos.com
 ||mailovedoll.com^
 0.0.0.0 mailovedoll.top
-||mailovibeauty.com^
 0.0.0.0 mailsex.nl
 ||mailsexual.com^
 0.0.0.0 mailshop.nl
@@ -599999,7 +600051,6 @@
 0.0.0.0 manassinthesky.tumblr.com
 0.0.0.0 manasspussy2bwife.tumblr.com
 0.0.0.0 manasssexyfuck.tumblr.com
-||manateelivecam.com^
 ||manateeworld.net^
 0.0.0.0 manato-cum.tumblr.com
 ||manatoki122.net^
@@ -600584,7 +600635,6 @@
 ||mangalathopticals.com^
 ||mangalbhatujjain.com^
 ||mangaldoshpujaexpertinujjain.com^
-||mangaldwar.com^
 ||mangalear.blog^
 ||mangalearning.xyz^
 ||mangaleek.com^
@@ -600785,6 +600835,7 @@
 0.0.0.0 mangayao.org
 ||mangayaoi.net^
 ||mangayaoi.org^
+||mangayen.com^
 0.0.0.0 mangayield.xyz
 0.0.0.0 mangaylove.tumblr.com
 0.0.0.0 mangayofukashi.com
@@ -600812,7 +600863,6 @@
 0.0.0.0 mangedespates.canalblog.com
 0.0.0.0 mangefoufounes.over-blog.com
 ||mangelsdesigns.com^
-||mangero.xyz^
 0.0.0.0 mangerotica.com
 0.0.0.0 mangeusedhommes.canalblog.com
 ||mangguo-duanju-aii.cn^
@@ -600943,6 +600993,7 @@
 ||manhuatop.org^
 ||manhuatuijian.cn^
 ||manhuavip.wiki^
+||manhuayu88.com^
 ||manhuazhan.xyz^
 ||manhub.com^
 0.0.0.0 manhub.uk
@@ -601942,6 +601993,7 @@
 ||maoya.cc^
 ||maoying.lat^
 ||maoying6.lat^
+||maoyouhe.com^
 ||maozhuayun.com^
 ||maozi.cc^
 0.0.0.0 maozillah.tumblr.com
@@ -602949,7 +603001,7 @@
 ||marissas.com^
 0.0.0.0 marissasarangayabusiness.com
 0.0.0.0 marissascotterotica.com
-0.0.0.0 marissasfetishclips.com
+||marissasfetishclips.com^
 0.0.0.0 marissaslens.blogspot.com
 ||maritakaru.blogspot.com^
 ||marital-dating.com^
@@ -604671,7 +604723,7 @@
 ||massageporno.fr^
 ||massagepornos-de.pages.dev^
 ||massagepornos.de^
-0.0.0.0 massagepornsex.com
+||massagepornsex.com^
 ||massagepornsshipin.com^
 ||massagepornvideo.com^
 ||massagepornvideos.blogspot.com^
@@ -607564,6 +607616,7 @@
 ||matureasspics.xyz^
 0.0.0.0 matureassplay.tumblr.com
 0.0.0.0 matureassporn.com
+||matureasssex.com^
 0.0.0.0 matureasssex.xyz
 0.0.0.0 matureasssluts.com
 0.0.0.0 matureathome.com
@@ -610248,7 +610301,7 @@
 ||maturewife.com^
 0.0.0.0 maturewifeblogs.com
 ||maturewifefuck.com^
-||maturewifefucker.com^
+0.0.0.0 maturewifefucker.com
 ||maturewifemovies.com^
 0.0.0.0 maturewifeparadise.tumblr.com
 ||maturewifeporn.cc^
@@ -610615,6 +610668,7 @@
 0.0.0.0 maureenalexandria.com
 0.0.0.0 maureengayet.com
 0.0.0.0 maureentoutenue.canalblog.com
+||maurermagnetic.com.cn^
 0.0.0.0 mauriac.net
 0.0.0.0 maurice-maurice.blogspot.com
 ||mauricepegasi.blogspot.com^
@@ -611937,6 +611991,7 @@
 ||mbate.me^
 0.0.0.0 mbator.tumblr.com
 0.0.0.0 mbax2.tk
+||mbb.org.cn^
 ||mbbg.bar^
 ||mbbg.best^
 ||mbbg.cam^
@@ -613600,7 +613655,6 @@
 ||medsexpress.shop^
 0.0.0.0 medsexpress.xyz
 0.0.0.0 medsjei.info
-||medspaaffairs.com^
 ||medspadynasty.com^
 0.0.0.0 medullaunisexsalon.site
 0.0.0.0 medunepress.com
@@ -618677,6 +618731,7 @@
 ||mesudoreidaisuki.com^
 ||mesugaki.org^
 ||mesum113.blogspot.com^
+||mesum69.org^
 ||mesumbispak.blogspot.com^
 ||mesumga.com^
 ||mesumgratis.blogspot.com^
@@ -619271,7 +619326,7 @@
 ||mewvip.com^
 ||mewx.art^
 0.0.0.0 mex-perv.tumblr.com
-||mex.com^
+0.0.0.0 mex.com
 0.0.0.0 mex.tl
 0.0.0.0 mex7811.tumblr.com
 ||mexakin-zonax.blogspot.com^
@@ -619405,6 +619460,7 @@
 0.0.0.0 mexxxico-hotline.tumblr.com
 0.0.0.0 mexxxicogay.tumblr.com
 ||mexxxicunts.com^
+0.0.0.0 mexxxx.in.net
 0.0.0.0 mexygarewal.in
 ||mey100.sbs^
 ||mey706.sbs^
@@ -620746,7 +620802,6 @@
 0.0.0.0 michelle7nudes.tumblr.com
 0.0.0.0 michelle7pussyart.tumblr.com
 0.0.0.0 michelleaustinblog.tumblr.com
-||michellebeautylead.com^
 0.0.0.0 michellebrook.com
 ||michellecarlyle.blogspot.com^
 0.0.0.0 michellecd1301.tumblr.com
@@ -623587,6 +623642,7 @@
 ||milfhousewifetube.com^
 0.0.0.0 milfhousewives.com
 0.0.0.0 milfhrny.pages.dev
+||milfhub.dpdns.org^
 0.0.0.0 milfhub.fans
 ||milfhub.fun^
 0.0.0.0 milfhub.life
@@ -623738,7 +623794,7 @@
 0.0.0.0 milfjournal.com
 ||milfjp.com^
 0.0.0.0 milfjuliapink.com
-||milfjungle.com^
+0.0.0.0 milfjungle.com
 ||milfka.cz^
 0.0.0.0 milfkapoom.tumblr.com
 ||milfkaty.co^
@@ -624267,7 +624323,7 @@
 0.0.0.0 milfpassionmeet.com
 0.0.0.0 milfpatrol.tumblr.com
 ||milfpayperview.com^
-||milfpaysites.com^
+0.0.0.0 milfpaysites.com
 ||milfpearl.com^
 ||milfpedia-xyz.pages.dev^
 ||milfpedia.xyz^
@@ -625118,7 +625174,6 @@
 ||milfsknowbest.com^
 ||milfslam.atspace.com^
 0.0.0.0 milfslayer67.com
-||milfslayerhats.com^
 ||milfslesbian.com^
 0.0.0.0 milfslesbian.justbangher.com
 ||milfslikebbc.com^
@@ -626219,7 +626274,6 @@
 ||milqueslibidinousmusings.blogspot.com^
 ||milrelatoseroticos.com^
 0.0.0.0 milrus.com
-||milsimbizarre.com^
 0.0.0.0 milsom.gay
 0.0.0.0 milspousex.com
 ||milta1980.co.uk^
@@ -626292,49 +626346,51 @@
 ||mimi1.icu^
 ||mimi1.pro^
 ||mimi101.com^
-0.0.0.0 mimi105.com
-0.0.0.0 mimi106.com
-0.0.0.0 mimi112.com
+||mimi105.com^
+||mimi106.com^
+||mimi112.com^
 ||mimi115.com^
 ||mimi119.com^
 ||mimi121.com^
 ||mimi131.com^
-0.0.0.0 mimi135.com
-0.0.0.0 mimi151.com
-0.0.0.0 mimi153.com
+||mimi135.com^
+||mimi151.com^
+||mimi153.com^
 ||mimi180.com^
 ||mimi186.com^
 ||mimi2.cc^
 ||mimi2.one^
 ||mimi2.pro^
-0.0.0.0 mimi200.com
-0.0.0.0 mimi202.com
+||mimi200.com^
+||mimi202.com^
+||mimi2024.cc^
 ||mimi2048.com^
-0.0.0.0 mimi206.com
+||mimi206.com^
 ||mimi208.com^
-0.0.0.0 mimi212.com
+||mimi212.com^
 ||mimi22.top^
+||mimi222.top^
 ||mimi3.one^
 ||mimi3.pro^
-0.0.0.0 mimi300.com
+||mimi300.com^
 ||mimi303.com^
 0.0.0.0 mimi30uk.tumblr.com
-0.0.0.0 mimi403.com
-0.0.0.0 mimi404.com
-0.0.0.0 mimi500.com
-0.0.0.0 mimi503.com
+||mimi403.com^
+||mimi404.com^
+||mimi500.com^
+||mimi503.com^
 ||mimi601.com^
 ||mimi602.com^
-0.0.0.0 mimi606.com
+||mimi606.com^
 ||mimi616.com^
 ||mimi7.fun^
 ||mimi701.com^
 ||mimi703.com^
 ||mimi801.com^
-0.0.0.0 mimi802.com
-0.0.0.0 mimi803.com
-0.0.0.0 mimi886.com
-0.0.0.0 mimi909.com
+||mimi802.com^
+||mimi803.com^
+||mimi886.com^
+||mimi909.com^
 0.0.0.0 mimi99.com
 0.0.0.0 mimiahouston.canalblog.com
 0.0.0.0 mimiasf.gay
@@ -626605,6 +626661,7 @@
 ||mindmistressvictoria.com^
 0.0.0.0 mindmix.ru
 0.0.0.0 mindmyhubby.tumblr.com
+||mindnotes.cn^
 0.0.0.0 mindnumbingwomen.blogspot.com
 0.0.0.0 mindo4matter.tumblr.com
 0.0.0.0 mindofacumwhore.tumblr.com
@@ -627154,6 +627211,7 @@
 0.0.0.0 minsmutsigahemligheter.tumblr.com
 0.0.0.0 minsuo9.com.cn
 ||mint-ladyboy.com^
+||mintai166.cn^
 0.0.0.0 mintai76.tumblr.com
 ||mintalcm.com^
 0.0.0.0 mintalis.com
@@ -627206,6 +627264,7 @@
 ||minuporno.com^
 ||minuporno.net^
 ||minuporno.sandwichporn.net^
+||minuporno.sex-toy.org^
 ||minupornos.com^
 ||minus-9.com^
 0.0.0.0 minusblindfoldd.tumblr.com
@@ -628454,7 +628513,7 @@
 0.0.0.0 missengine1975.tumblr.com
 0.0.0.0 misserica.com
 0.0.0.0 misserinblack.net
-0.0.0.0 misses-xxx.com
+||misses-xxx.com^
 0.0.0.0 misses.gay
 0.0.0.0 missescortservice.com
 0.0.0.0 missesprettyp.tumblr.com
@@ -630224,7 +630283,6 @@
 0.0.0.0 mistresssissygirl.tumblr.com
 0.0.0.0 mistresssky.com
 ||mistressslavegirlfantasies.blogspot.com^
-||mistresssloanesinclair.com^
 0.0.0.0 mistressslut.tumblr.com
 0.0.0.0 mistressslutslavebitch.tumblr.com
 0.0.0.0 mistresssmoke.co.uk
@@ -630406,7 +630464,6 @@
 0.0.0.0 mistycams.co.uk
 ||mistydareious.com^
 ||mistydoll.blogspot.com^
-||mistydynastydtc.com^
 0.0.0.0 mistyffiction.com
 0.0.0.0 mistyfleshtoy.com
 ||mistyfuckingmorgan.com^
@@ -630512,6 +630569,7 @@
 ||mitaoshipinwangzhan4.cn^
 ||mitaoshipinwangzhan7.cn^
 ||mitaoshipinxiazaitv.baby^
+||mitaosp.org.cn^
 ||mitaosp.sbs^
 ||mitaotungc2020.xyz^
 ||mitaowang22.baby^
@@ -632987,6 +633045,7 @@
 0.0.0.0 mobileporn.com.es
 0.0.0.0 mobileporn.eu
 ||mobileporn.games^
+0.0.0.0 mobileporn.in.net
 0.0.0.0 mobileporn.it
 ||mobileporn.lat^
 ||mobileporn.me^
@@ -634189,6 +634248,7 @@
 ||moelyu.com^
 ||moemate.ai^
 ||moemate.io^
+||moemc.com^
 0.0.0.0 moemiweb.supereva.it
 ||moemoe.mydns.jp^
 ||moemoekyu.com^
@@ -638418,7 +638478,6 @@
 0.0.0.0 moreteenspics.com
 0.0.0.0 morethan2.tumblr.com
 0.0.0.0 morethanagirl.com
-||morethanalabel.info^
 0.0.0.0 morethanalittlebitqueer.tumblr.com
 0.0.0.0 morethanamouthfulofpeter.tumblr.com
 0.0.0.0 morethanjustanothergaypornguy.tumblr.com
@@ -638850,6 +638909,7 @@
 0.0.0.0 moskovsk-igd.info
 ||moskva-adult-russian.pages.dev^
 0.0.0.0 moskva-escort.com
+||moskva-sex.com^
 ||moskva.sex^
 ||moskvy-prostitutki.com^
 0.0.0.0 moskvy-prostitutki.su
@@ -639505,6 +639565,7 @@
 ||motionmuse.ai^
 0.0.0.0 motionmuse.porn
 0.0.0.0 motionmuseaiporn.com
+||motionmuseaipornpro.com^
 0.0.0.0 motionpixxx.tumblr.com
 0.0.0.0 motionporn.com
 0.0.0.0 motionsincontinuum.tumblr.com
@@ -641717,7 +641778,6 @@
 0.0.0.0 mrjax412.tumblr.com
 0.0.0.0 mrjckj.com
 0.0.0.0 mrjeppie.com
-||mrjerkson.com^
 0.0.0.0 mrjerkv4.vercel.app
 0.0.0.0 mrjessecoogansexthinking.tumblr.com
 0.0.0.0 mrjizz.com
@@ -641884,6 +641944,7 @@
 0.0.0.0 mrob23.tumblr.com
 ||mrohgaj.com.cn^
 ||mrolatinamerica.com^
+||mrolfson.com^
 ||mronee.cn^
 0.0.0.0 mroow.com
 0.0.0.0 mrorgasm.tumblr.com
@@ -643518,7 +643579,7 @@
 ||mudachistka.ru^
 ||mudahking.com^
 ||mudaijp.com^
-0.0.0.0 mudak.net
+||mudak.net^
 0.0.0.0 mudancasexpress.pt
 0.0.0.0 mudancorp.com
 0.0.0.0 mudanyaescort.org
@@ -645570,7 +645631,7 @@
 ||mutop.ru^
 0.0.0.0 mutoubank.com
 0.0.0.0 mutoworld.com
-0.0.0.0 mutpapim.net
+||mutpapim.net^
 0.0.0.0 mutske.com
 0.0.0.0 muttandjeff.itch.io
 0.0.0.0 muttbuttslut.tumblr.com
@@ -647004,7 +647065,6 @@
 0.0.0.0 myadultwarehouse.com.au
 ||myadultwebcam.blogspot.com^
 ||myadultx2.blogspot.com^
-||myaffairsonline.com^
 0.0.0.0 myafterdarkporn.tumblr.com
 ||myafterglowbeauty.com^
 ||myagedmatures.com^
@@ -647665,7 +647725,6 @@
 0.0.0.0 mybound.tumblr.com
 0.0.0.0 myboundwife.com
 ||myboycams.com^
-||myboyfriendband.com^
 0.0.0.0 myboyfriendssecret.tumblr.com
 ||myboyfriendtv.cc^
 ||myboylove.com^
@@ -649814,6 +649873,7 @@
 0.0.0.0 mygrannysexdates.com
 0.0.0.0 mygrannytube.com
 ||mygreatjav.com^
+||mygreatworld.com^
 ||mygreyheaven.com^
 0.0.0.0 mygreylord.tumblr.com
 0.0.0.0 mygroupsexandlove.tumblr.com
@@ -652744,7 +652804,7 @@
 0.0.0.0 mysexydreamsexposed.tumblr.com
 ||mysexydump.com^
 0.0.0.0 mysexyebony.com
-0.0.0.0 mysexyebook.com
+||mysexyebook.com^
 0.0.0.0 mysexyescapades.com
 0.0.0.0 mysexyescape.com
 0.0.0.0 mysexyescorts.com
@@ -653459,7 +653519,6 @@
 0.0.0.0 mysweetsmut.tumblr.com
 0.0.0.0 mysweetsoakedpanties.tumblr.com
 ||mysweetsofie.com^
-||mysweetspot.org^
 0.0.0.0 mysweetstudentgirls.tumblr.com
 ||mysweetvickie.com^
 ||mysweetvida.org^
@@ -658466,6 +658525,7 @@
 0.0.0.0 nalu.gay
 ||naluhd.com^
 0.0.0.0 nalus.gay
+||nalwater.com^
 0.0.0.0 nalydeight.tumblr.com
 ||nam192.sbs^
 0.0.0.0 nam21.org
@@ -668485,6 +668545,7 @@
 ||ngentus.blogspot.com^
 ||ngeoero.cn^
 ||ngeseex.blogspot.com^
+||ngesex.org^
 ||ngesexindonesia.blogspot.com^
 0.0.0.0 ngesports.com
 ||ngetottoket.blogspot.com^
@@ -668553,6 +668614,7 @@
 0.0.0.0 ngocdung.net
 ||ngocok.my.id^
 ||ngocokporno.pages.dev^
+||ngocoks.com^
 0.0.0.0 ngocoksmp.blogspot.com
 ||ngocokz.blogspot.com^
 ||ngoimaurovi.com^
@@ -670426,6 +670488,7 @@
 ||nijie.info^
 ||nijiechi.xyz^
 ||nijiero-jump.com^
+||nijiero-navi.com^
 ||nijiero-view.com^
 ||nijieroarchive.com^
 ||nijifan.net^
@@ -671478,7 +671541,7 @@
 ||nirvanaliferoyale.com^
 0.0.0.0 nirvanalust69.tumblr.com
 0.0.0.0 nirvanamovies.com
-0.0.0.0 nirvanaporn.com
+||nirvanaporn.com^
 0.0.0.0 nirvanasexshop.com
 0.0.0.0 nirvanasexshop.gr
 ||nirvanasydney.com.au^
@@ -674443,7 +674506,6 @@
 ||norfolksweets.com^
 ||norgay.net^
 ||norgayandred.com^
-||norgaybhutan.com^
 0.0.0.0 norgayshopper.com
 ||norge.world^
 ||norgesexting.com^
@@ -677691,7 +677753,7 @@
 ||nude-movie-galleries.blogspot.com^
 ||nude-movies.com^
 0.0.0.0 nude-muff.com
-||nude-muse.com^
+0.0.0.0 nude-muse.com
 0.0.0.0 nude-naked-celeb-pictures.com
 ||nude-naked-celebrity.blogspot.com^
 ||nude-naked-girl.blogspot.com^
@@ -681427,6 +681489,7 @@
 0.0.0.0 nudify.vip
 ||nudify.xxx^
 ||nudifyai.com^
+||nudifyaiporn.com^
 0.0.0.0 nudifyaiporn.love
 0.0.0.0 nudifyaiporn.site
 ||nudifyaitool.com^
@@ -683864,7 +683927,7 @@
 ||nylondreams-mt.blogspot.com^
 0.0.0.0 nylondreams.tk
 0.0.0.0 nylonementvotre.over-blog.com
-0.0.0.0 nylonempire.com
+||nylonempire.com^
 ||nyloner.com^
 0.0.0.0 nyloner.net
 ||nylonerotic.com^
@@ -684678,7 +684741,7 @@
 ||o-meu-lado-secreto.blogspot.com^
 0.0.0.0 o-milf.tumblr.com
 0.0.0.0 o-muthafuckin-bey.tumblr.com
-||o-my.co.uk^
+0.0.0.0 o-my.co.uk
 0.0.0.0 o-my.com
 ||o-novo-contador-de-historias.blogspot.com^
 0.0.0.0 o-oe.com
@@ -685052,6 +685115,7 @@
 0.0.0.0 oasisexpresscarwash.com
 0.0.0.0 oasisfox.com
 ||oasislovecenter.org^
+||oasismilford.org^
 0.0.0.0 oasispresents.com
 0.0.0.0 oasissex.com
 ||oasisvixens.com^
@@ -687605,7 +687669,7 @@
 0.0.0.0 okachimachi-obc.com
 0.0.0.0 okadscfx.xyz
 ||okafehonijetaju.blogspot.com^
-||okaidoku-kawaraban.com^
+0.0.0.0 okaidoku-kawaraban.com
 ||okaif.adult^
 0.0.0.0 okamagay.pages.dev
 0.0.0.0 okanaganeroticartshow.com
@@ -691439,7 +691503,6 @@
 0.0.0.0 onemoretime67.tumblr.com
 ||onenad.free.fr^
 0.0.0.0 onenation84.tumblr.com
-||onenesschicago.com^
 ||onenewsexpress.com^
 0.0.0.0 onenight99mall.com
 ||onenightbabe.com^
@@ -691864,6 +691927,7 @@
 0.0.0.0 online-frauen.com
 ||online-free-dating-service.blogspot.com^
 0.0.0.0 online-free-personals.net
+||online-free-sex-games.cc^
 ||online-freeporn.com^
 0.0.0.0 online-gambling-888.com
 0.0.0.0 online-gay.com
@@ -692331,7 +692395,7 @@
 0.0.0.0 onlineplus.at
 ||onlinepoker.is^
 0.0.0.0 onlinepokergirl.com
-||onlineporn-vids.com^
+0.0.0.0 onlineporn-vids.com
 ||onlineporn-xxx.blogspot.com^
 ||onlineporn.com^
 0.0.0.0 onlineporn.de
@@ -694930,6 +694994,7 @@
 0.0.0.0 ooh.xxx
 0.0.0.0 oohboobsmovies.com
 ||oohcams.com^
+||oohdeliciasexshop.com.br^
 ||oohdp.com^
 ||oohfatties.com^
 0.0.0.0 oohgirl.com
@@ -695216,7 +695281,7 @@
 0.0.0.0 ooxxx.pro
 ||ooxxx.top^
 ||ooxxx.vip^
-||ooxxx.xyz^
+0.0.0.0 ooxxx.xyz
 ||ooxxx6.com^
 ||ooxxx8.com^
 ||ooxz.top^
@@ -696280,7 +696345,6 @@
 0.0.0.0 oralmaster.com
 0.0.0.0 oralmasteruk.tumblr.com
 ||oralmaze.blogspot.com^
-||oralmedstrips.com^
 ||oralmodels24.com^
 0.0.0.0 oralmpeg.com
 0.0.0.0 oralniseks.com
@@ -697406,6 +697470,7 @@
 ||orianie.blogspot.com^
 ||oriannca.blogspot.com^
 0.0.0.0 orianneethercule.over-blog.com
+||oricdisplay.com^
 ||oriel.co.in^
 ||orient-bear.com^
 0.0.0.0 orient-group.com
@@ -698197,7 +698262,6 @@
 ||ostellionline.org^
 0.0.0.0 osteobiopilates.com
 ||osteoporosislady.com^
-||osteoporosislady.info^
 ||osteria1881.com^
 ||osteriacattaneo.com^
 ||osterinsel.net^
@@ -702058,7 +702122,7 @@
 ||pakato.mobi^
 ||pakdagaya.com^
 0.0.0.0 pakdocsexpert.online
-0.0.0.0 pakdolls.com
+||pakdolls.com^
 ||paketmurah69.blogspot.com^
 ||pakfam.org.cn^
 ||pakhisharma.com^
@@ -703919,7 +703983,6 @@
 ||pantyobsessed.blogspot.com^
 0.0.0.0 pantyobsessedlady.tumblr.com
 0.0.0.0 pantyobsession.com
-||pantyoffers.com^
 ||pantyola.com^
 0.0.0.0 pantypacker.com
 0.0.0.0 pantypages.com
@@ -704597,7 +704660,7 @@
 0.0.0.0 paralhub.gay
 0.0.0.0 parallel-holly-peers.nedrobin.net
 ||parallel-soft.net^
-0.0.0.0 parallel57.com
+||parallel57.com^
 0.0.0.0 parallellove.sakura.ne.jp
 0.0.0.0 parallelpornuniverse.tumblr.com
 0.0.0.0 parallely.ru
@@ -705103,6 +705166,7 @@
 ||parkplatzsex-bremen-selbstbefriedigung-wo.pages.dev^
 0.0.0.0 parkplatzsex-deutschland.de
 0.0.0.0 parkplatzsex-forum.com
+||parkplatzsex-forum.org^
 ||parkplatzsex-heute-tolle-muschis.pages.dev^
 ||parkplatzsex-in-dortmund-klitoris-reizen.pages.dev^
 ||parkplatzsex-in-nrnberg-we-vibe-laden.pages.dev^
@@ -714296,6 +714360,7 @@
 ||phimsex.lol^
 ||phimsex.lu^
 ||phimsex.me^
+0.0.0.0 phimsex.mex.com
 ||phimsex.mobi^
 ||phimsex.moi^
 ||phimsex.mom^
@@ -715974,6 +716039,7 @@
 ||phimsexsub.guru^
 ||phimsexsub.icu^
 ||phimsexsub.in^
+0.0.0.0 phimsexsub.in.net
 ||phimsexsub.info^
 ||phimsexsub.li^
 ||phimsexsub.link^
@@ -719323,7 +719389,7 @@
 0.0.0.0 picatit.com
 ||picatorta.blogspot.com^
 ||picattosex.shop^
-||picavideo.com^
+0.0.0.0 picavideo.com
 ||picawang.com^
 ||picazor.cc^
 ||picazor.com^
@@ -720643,6 +720709,7 @@
 0.0.0.0 pilladas-webcam.com
 0.0.0.0 pilladas.com
 0.0.0.0 pilladas.net
+||pilladas.wasnior.com^
 0.0.0.0 pilladasdefamosas.com
 ||pilladasenlacalle.com^
 0.0.0.0 pilladasfollando.com
@@ -723472,7 +723539,7 @@
 0.0.0.0 pixeljet.gay
 0.0.0.0 pixellemoi.20mn.com
 0.0.0.0 pixelles.net
-0.0.0.0 pixelmaniya.com
+||pixelmaniya.com^
 0.0.0.0 pixelmiho.itch.io
 0.0.0.0 pixelperv.com
 0.0.0.0 pixelporn.net
@@ -723762,7 +723829,7 @@
 0.0.0.0 pj18.one
 ||pj3160.com^
 ||pj461.top^
-0.0.0.0 pj468.xyz
+||pj468.xyz^
 0.0.0.0 pj5228.com
 ||pj5587.com^
 ||pj6312.com^
@@ -725702,7 +725769,6 @@
 ||playboytoplessbabes.com^
 ||playboytoy.com^
 0.0.0.0 playboytryouts.com
-||playboytube.com^
 0.0.0.0 playboytubes.com
 0.0.0.0 playboyturk.tk
 0.0.0.0 playboytv.co.nz
@@ -726923,9 +726989,7 @@
 ||plotypus.itch.io^
 ||plouky.com^
 0.0.0.0 plouplou.com
-||ploverdwellings.com^
 ||ploverlaneworks.com^
-||ploverlawn.com^
 ||ploverwatch.com^
 ||ploverworks.com^
 ||plowed.com^
@@ -731888,6 +731952,7 @@
 ||porn.claims^
 ||porn.cm^
 ||porn.co^
+||porn.co.cz^
 ||porn.co.it^
 0.0.0.0 porn.co.nl
 0.0.0.0 porn.co.za
@@ -733868,6 +733933,7 @@
 ||pornaiai.com^
 ||pornaichat.online^
 ||pornaichat.pages.dev^
+||pornaichatnosignin.com^
 ||pornaidra.com^
 0.0.0.0 pornaifilm.com
 0.0.0.0 pornaifilms.com
@@ -736896,7 +736962,7 @@
 ||porndude.fun^
 0.0.0.0 porndude.gold
 ||porndude.hu^
-0.0.0.0 porndude.icu
+||porndude.icu^
 ||porndude.info^
 ||porndude.io^
 ||porndude.it.com^
@@ -739656,6 +739722,7 @@
 ||pornhatyoungporn.pages.dev^
 0.0.0.0 pornhaut.com
 ||pornhauz.com^
+||pornhauz.xyz^
 0.0.0.0 pornhav.blogspot.com
 ||pornhav.jp^
 0.0.0.0 pornhavana.com
@@ -740389,6 +740456,7 @@
 ||pornhub.cm^
 ||pornhub.co^
 0.0.0.0 pornhub.co.at
+||pornhub.co.cz^
 ||pornhub.co.hu^
 0.0.0.0 pornhub.co.in
 ||pornhub.coach^
@@ -740403,6 +740471,7 @@
 0.0.0.0 pornhub.com.se
 ||pornhub.community^
 ||pornhub.cool^
+0.0.0.0 pornhub.coulatc.dpdns.org
 0.0.0.0 pornhub.coupons
 0.0.0.0 pornhub.cr
 ||pornhub.cu.ma^
@@ -741557,7 +741626,6 @@
 0.0.0.0 pornichelle.com
 0.0.0.0 pornichetas.webcindario.com
 0.0.0.0 pornichetluxevuemer.com
-||pornichetport.com^
 ||pornichka.com^
 ||pornichka.org^
 ||pornici.com^
@@ -743297,6 +743365,7 @@
 ||pornmate.click^
 ||pornmate.co^
 ||pornmate.com^
+||pornmate.dpdns.org^
 ||pornmate.su^
 ||pornmate.top^
 ||pornmate.tv^
@@ -745314,7 +745383,7 @@
 0.0.0.0 porno-junky.net
 ||porno-kaif.online^
 0.0.0.0 porno-kalle.net
-||porno-karliki.com^
+0.0.0.0 porno-karliki.com
 ||porno-karliki.top^
 ||porno-karliki0.top^
 ||porno-karliki1.top^
@@ -746417,6 +746486,7 @@
 0.0.0.0 porno.city.planetaclix.pt
 ||porno.cluzetnohot.com^
 ||porno.cm^
+||porno.co.cz^
 ||porno.co.hu^
 ||porno.co.it^
 0.0.0.0 porno.co.nz
@@ -747846,7 +747916,6 @@
 ||porno80tq.site^
 ||porno80tr.site^
 ||porno80tt.site^
-||porno80tu.org^
 ||porno80tw.site^
 ||porno80ty.site^
 ||porno80v.com^
@@ -749108,11 +749177,12 @@
 ||pornobriz.com^
 0.0.0.0 pornobriz.lol
 ||pornobriz.me^
-||pornobriz.onl^
+0.0.0.0 pornobriz.onl
 0.0.0.0 pornobriz.pro
 ||pornobriz.wiki^
 0.0.0.0 pornobro.com
 ||pornobro.pages.dev^
+||pornobroker.dpdns.org^
 ||pornobronha.blogspot.com^
 ||pornobronha.com^
 ||pornobrooke.com^
@@ -750847,7 +750917,6 @@
 0.0.0.0 pornofilo.net
 0.0.0.0 pornofilos.net
 0.0.0.0 pornofilth.tumblr.com
-||pornofinanzas.com^
 ||pornofind.com^
 0.0.0.0 pornofinden.net
 ||pornofinder.tv^
@@ -751784,7 +751853,7 @@
 0.0.0.0 pornographytv.com
 ||pornographyvideo.net^
 ||pornographyvideomateur.pages.dev^
-0.0.0.0 pornographyvideos.com
+||pornographyvideos.com^
 ||pornographyvideos.net^
 0.0.0.0 pornographyvids.com
 ||pornographyviral.pages.dev^
@@ -755262,7 +755331,7 @@
 0.0.0.0 pornoprice.com
 0.0.0.0 pornoprice.net
 0.0.0.0 pornoprikol.com
-0.0.0.0 pornoprime.com
+||pornoprime.com^
 ||pornoprimetime.com^
 0.0.0.0 pornoprincess.com
 0.0.0.0 pornoprinsen.dk
@@ -757077,7 +757146,7 @@
 ||pornot.cz^
 0.0.0.0 pornot.info
 ||pornot.xxx^
-||pornota.net^
+0.0.0.0 pornota.net
 0.0.0.0 pornotab.net
 ||pornotable.com^
 ||pornotabletka.net^
@@ -759433,7 +759502,7 @@
 ||pornpenai.net^
 ||pornpenai.pages.dev^
 ||pornpenai.uk^
-0.0.0.0 pornpenaipro.com
+||pornpenaipro.com^
 0.0.0.0 pornpenguin.com
 0.0.0.0 pornpenny.com
 ||pornpepe.com^
@@ -759672,7 +759741,6 @@
 0.0.0.0 pornpicsx.com
 0.0.0.0 pornpicsxvideos.com
 ||pornpicsxxx.blogspot.com^
-||pornpicsxxx.com^
 0.0.0.0 pornpicsxxx.xyz
 0.0.0.0 pornpicsz.com
 ||pornpicszbvspo.blogspot.com^
@@ -762861,7 +762929,6 @@
 0.0.0.0 pornstarsdb.com
 ||pornstarsdeluxe.com^
 ||pornstarsdetodosostempos.blogspot.com^
-||pornstarsdirectory.com^
 ||pornstarsdoanal.blogspot.com^
 0.0.0.0 pornstarsdoublepenetration.tumblr.com
 0.0.0.0 pornstarsdp.com
@@ -764317,7 +764384,6 @@
 ||porntrex.io^
 0.0.0.0 porntrex.it
 ||porntrex.live^
-||porntrex.makeup^
 ||porntrex.monster^
 ||porntrex.party^
 0.0.0.0 porntrex.pl
@@ -766798,7 +766864,7 @@
 ||pornworksai.top^
 ||pornworksai.uk^
 0.0.0.0 pornworksaiporn.com
-0.0.0.0 pornworksaipro.com
+||pornworksaipro.com^
 ||pornworksgen.com^
 ||pornworkshd.com^
 ||pornworkshd.net^
@@ -767346,6 +767412,7 @@
 0.0.0.0 pornxs.net
 0.0.0.0 pornxs.nl
 0.0.0.0 pornxs.tk
+||pornxsearch.dpdns.org^
 ||pornxseed.com^
 ||pornxseexfuilzllyn.sbs^
 ||pornxsesxfuilzllyn.sbs^
@@ -769052,7 +769119,7 @@
 ||potonassblowjobs.com^
 0.0.0.0 potonasscandids.com
 ||potorrinas.com^
-0.0.0.0 potorrinas.es
+||potorrinas.es^
 ||potou.com.cn^
 0.0.0.0 potpornnpizza.tumblr.com
 ||potrahun.ru^
@@ -770379,6 +770446,7 @@
 0.0.0.0 pralle-popos-lecken.fasthoster.de
 0.0.0.0 prallefrauen.de
 0.0.0.0 pralletitten.de
+||pramanaartharaharja.com^
 0.0.0.0 pramilaganguly.com
 ||pramugaricantikml.blogspot.com^
 0.0.0.0 prana1.com
@@ -770581,7 +770649,6 @@
 ||prediksihk.beauty^
 ||prednisolone.online^
 ||prednisolone.store^
-||predominantlyai.com^
 ||predominantlysi.com^
 ||predunindvor.reblog.hu^
 0.0.0.0 predxxx.shop
@@ -772353,7 +772420,6 @@
 0.0.0.0 primeassteens.com
 0.0.0.0 primebasex.com
 ||primebears.net^
-||primebeautysuites.info^
 ||primebirminghamescorts.co.uk^
 0.0.0.0 primeblueone.tumblr.com
 0.0.0.0 primebreasts.com
@@ -780835,7 +780901,6 @@
 0.0.0.0 proteinforageingadults.info
 ||proteinguy.co.uk^
 0.0.0.0 proteinmouth.tumblr.com
-||proteinporn.com^
 0.0.0.0 proteinpussypopz.tumblr.com
 0.0.0.0 proteins.com
 ||protelefona.ru^
@@ -781709,7 +781774,6 @@
 0.0.0.0 ptjsgc.com
 0.0.0.0 ptjxw.com
 ||ptl023.com^
-||ptluxebeautycourier.com^
 ||ptlwm.com^
 0.0.0.0 ptmiguel.tumblr.com
 ||ptmitraperkasa.com^
@@ -781848,7 +781912,7 @@
 ||pubes.com^
 0.0.0.0 pubesandpits.com
 ||pubex.pro^
-0.0.0.0 pubgescorts.com
+||pubgescorts.com^
 0.0.0.0 pubhot.com
 0.0.0.0 pubic-hair-shaving.blogspot.com
 0.0.0.0 pubic.uk
@@ -782025,7 +782089,7 @@
 ||publicdisgrace.blogspot.com^
 0.0.0.0 publicdisgrace.cc
 ||publicdisgrace.com^
-||publicdisgrace.info^
+0.0.0.0 publicdisgrace.info
 0.0.0.0 publicdisgraceblg.tumblr.com
 0.0.0.0 publicdisgracebondage.com
 0.0.0.0 publicdisgraces.com
@@ -783905,7 +783969,6 @@
 0.0.0.0 puresexually.info
 ||puresexvideos.click^
 0.0.0.0 puresexxxthumbnails.com
-||puresexycelebs.com^
 0.0.0.0 puresexycostumes.com
 0.0.0.0 puresexyfr.com
 ||puresexyvideos.com^
@@ -791398,7 +791461,7 @@
 0.0.0.0 que-videos.org
 ||que3123.cn^
 ||que3mendo.blogspot.com^
-||que42.com^
+0.0.0.0 que42.com
 0.0.0.0 quean2hiscake.tumblr.com
 0.0.0.0 queancake.tumblr.com
 ||queantube.com^
@@ -794508,6 +794571,7 @@
 0.0.0.0 rajwap.co.in
 ||rajwap.com^
 0.0.0.0 rajwap.com.im
+||rajwap.in.net^
 0.0.0.0 rajwap.live
 ||rajwap.me^
 ||rajwap.pro^
@@ -799707,6 +799771,7 @@
 ||realsexfinder.net^
 0.0.0.0 realsexforall.com
 0.0.0.0 realsexforyou.com
+||realsexfree.com^
 ||realsexgfs.com^
 0.0.0.0 realsexgif.tumblr.com
 0.0.0.0 realsexgirls.net
@@ -801741,6 +801806,7 @@
 ||redpolishfeet.com^
 ||redporn-6ja.pages.dev^
 0.0.0.0 redporn-tv.luxus-escort.net
+||redporn.ai^
 ||redporn.asia^
 ||redporn.biz^
 ||redporn.cam^
@@ -805276,7 +805342,6 @@
 ||restayhotels.com^
 0.0.0.0 restbet.com
 ||reste-ficken.com^
-||restedbitchface.com^
 0.0.0.0 resteficken.ch
 ||resteficken.com^
 0.0.0.0 resthomesex.com
@@ -805370,7 +805435,6 @@
 ||rethink-platform.com^
 ||rethinkingpornography.com^
 ||rethinkporn.com^
-||retiabeauty.com^
 0.0.0.0 reticulocytosisexpedites.surf
 0.0.0.0 retifism.com
 ||retika.in^
@@ -805793,7 +805857,6 @@
 0.0.0.0 revelation-porno.com
 ||revelation2214.org^
 ||revelcocktailandsocialhouse.com^
-||revelcocktailsocial.com^
 0.0.0.0 revelibre.canalblog.com
 ||revelingindarkness.blogspot.com^
 0.0.0.0 revelsexcoaching.com
@@ -806157,7 +806220,6 @@
 ||rezeki66.vip^
 0.0.0.0 rezentai.tumblr.com
 ||rezetv.cc^
-||rezgirlsclub.com^
 0.0.0.0 rezinovaya-baba.ru
 0.0.0.0 rezira.tumblr.com
 0.0.0.0 rezj19.top
@@ -808406,6 +808468,7 @@
 ||rjj3.com^
 0.0.0.0 rjjam.com
 ||rjjxxx.cn^
+||rjjxxx.com^
 ||rjkfpx.com^
 0.0.0.0 rjkj888.com
 ||rjkmitog.cc^
@@ -809930,7 +809993,6 @@
 ||rollogonde.itch.io^
 ||rollosfaciles.com^
 0.0.0.0 rollosyetiquetasexpress.net
-||rolloverreels.com^
 ||rolloverroadmapbook.com^
 ||rollsaz.com^
 ||rollsexe.free.fr^
@@ -810528,6 +810590,7 @@
 0.0.0.0 room335.net
 0.0.0.0 room636.tumblr.com
 0.0.0.0 room888.com
+||room9.eu^
 ||roomadult.net^
 0.0.0.0 roomantic.fr
 0.0.0.0 roomantic.tumblr.com
@@ -812563,6 +812626,7 @@
 ||rscjs.com^
 ||rscort.club^
 ||rscsh.com^
+||rscxwki.cn^
 ||rsczt.cat^
 0.0.0.0 rsd73.tumblr.com
 ||rsdcz.com^
@@ -814002,7 +814066,6 @@
 ||rulet-18.com^
 ||rulet18.com^
 ||ruletaerotica.com^
-||ruletarelampagoxxxtreme.com^
 ||rulethefreeworld.blogspot.com^
 ||ruletka-18.com^
 ||ruletka-888.com^
@@ -816268,6 +816331,7 @@
 ||rzr178.sbs^
 0.0.0.0 rzrld.com
 ||rzsenport.com^
+||rzsjedu.com^
 ||rzsyjx.com^
 0.0.0.0 rztc.org.cn
 ||rztech2020.com^
@@ -816462,6 +816526,7 @@
 ||s1.wlresources.com^
 0.0.0.0 s1.zap3x.com
 0.0.0.0 s10.bz
+||s1007.net^
 ||s1020.com^
 ||s1024.com^
 ||s1080.com^
@@ -818969,7 +819034,6 @@
 0.0.0.0 saltytees.com
 ||saltyvixenstories.com^
 ||saltyweiner.com^
-||saludenestambul.com^
 ||saludentuvida.com^
 0.0.0.0 saludhealtforadult.fit
 0.0.0.0 saludisima.com
@@ -819255,7 +819319,6 @@
 ||samesexcoupleadoption.blogspot.com^
 ||samesexcoupless.blogspot.com^
 ||samesexgames.com^
-||samesextravel.com^
 0.0.0.0 samesexweddingcyprus.com
 0.0.0.0 samesexxxdreams.tumblr.com
 0.0.0.0 sameva.over-blog.com
@@ -819716,6 +819779,7 @@
 0.0.0.0 sanctionsexam.com
 ||sanctuary-h.com^
 0.0.0.0 sanctuary.gay
+||sanctuary.in.net^
 ||sanctuarylax.com^
 ||sanctuarylax.online^
 0.0.0.0 sanctuarylifestyle.com
@@ -820722,6 +820786,7 @@
 ||saraandmandi.blogspot.com^
 ||saraangell.com^
 0.0.0.0 saraaquinoblog.tumblr.com
+||saraavelino.com^
 0.0.0.0 sarabel.com.ng
 ||sarabloggone.blogspot.com^
 0.0.0.0 sarabuttslut.tumblr.com
@@ -821160,6 +821225,7 @@
 0.0.0.0 sarthakwap.tk
 ||sartifical.blogspot.com^
 0.0.0.0 sarubear.tumblr.com
+||sarubhakta.org^
 0.0.0.0 saruthepuma.tumblr.com
 0.0.0.0 sarvangayogachile.com
 0.0.0.0 sarwcyf.xyz
@@ -822407,6 +822473,7 @@
 0.0.0.0 sboy.spb.ru
 ||sboyyy.com^
 0.0.0.0 sbp1.com
+||sbpooltech.com^
 0.0.0.0 sbporn.com
 0.0.0.0 sbpscatporn.com
 ||sbpt.hdeng.shop^
@@ -822752,7 +822819,7 @@
 0.0.0.0 scarlets-letter.net
 ||scarlets-sexy-secrets.blogspot.com^
 0.0.0.0 scarlets-web.tumblr.com
-0.0.0.0 scarletsearch.com
+||scarletsearch.com^
 ||scarletsera.com^
 ||scarletsfreegayxxxvids.blogspot.com^
 0.0.0.0 scarletsinclair.com
@@ -823077,7 +823144,6 @@
 0.0.0.0 scatgirlsporn.com
 0.0.0.0 scatgirlvideo.com
 0.0.0.0 scatgirlz.com
-||scatgo.com^
 0.0.0.0 scatgod.tumblr.com
 0.0.0.0 scatgoddess.tumblr.com
 ||scatgoddessamanda.com^
@@ -823446,6 +823512,7 @@
 0.0.0.0 scavengeinc.com
 ||scavoice.com^
 ||scaydy.com^
+||scb39slot.net^
 0.0.0.0 scbaohan.com
 0.0.0.0 scbears.com
 0.0.0.0 scbih.com
@@ -823569,6 +823636,7 @@
 0.0.0.0 scfverbdexxxdcrq.top
 ||scfywz.com^
 ||scfyzx.cn^
+||scfzgg.cn^
 ||scg696.sbs^
 ||scgaosan.com^
 0.0.0.0 scgay.org
@@ -824279,6 +824347,7 @@
 ||schry.com^
 ||schsmr.com^
 ||schssluts.blogspot.com^
+||schsyw.com^
 ||schuasen.com^
 ||schuataimy.com^
 0.0.0.0 schuelerda.hypermart.net
@@ -825628,6 +825697,7 @@
 ||sddjzs.com^
 ||sddkx.com^
 ||sddldc.com.cn^
+||sddmc.com^
 ||sddndq.com^
 ||sddnyy.com^
 0.0.0.0 sddpoav.com
@@ -826027,6 +826097,7 @@
 ||sdybjk.com^
 ||sdycjn.com^
 ||sdydsteel.cn^
+||sdyfjs6.com^
 0.0.0.0 sdyfyy.com.cn
 ||sdyhyl6.com^
 ||sdyhzhny.com^
@@ -827593,6 +827664,7 @@
 ||secujm.com.cn^
 0.0.0.0 seculargayfascist.tumblr.com
 0.0.0.0 secularpitt.club
+||secularvaluesvoter.org^
 ||secure-accept-e-transfer-interac.info^
 0.0.0.0 secure-porn-outlet.com
 ||secure-response.net^
@@ -831294,7 +831366,7 @@
 ||senxhyd.com^
 0.0.0.0 senxually.com
 ||seny.in^
-0.0.0.0 senym.net
+||senym.net^
 0.0.0.0 senyuanmm.com
 0.0.0.0 senza-pagare.virtuale.org
 0.0.0.0 senzamutandine.tumblr.com
@@ -831913,7 +831985,7 @@
 0.0.0.0 servidorx.com
 ||servihot.blogspot.com^
 0.0.0.0 servik.com
-0.0.0.0 servimor.com
+||servimor.com^
 0.0.0.0 serving-shecock.tumblr.com
 0.0.0.0 servingalphas.tumblr.com
 ||servingcinema.com^
@@ -833511,6 +833583,7 @@
 ||sex-chat-ruletka.ru^
 ||sex-chat-search.com^
 0.0.0.0 sex-chat-search.com.com
+||sex-chat-search.com.sport-betting-links.com^
 0.0.0.0 sex-chat-seiten.de
 0.0.0.0 sex-chat-sex.com
 0.0.0.0 sex-chat-show.com
@@ -837670,7 +837743,7 @@
 0.0.0.0 sex-toy.mx.gs
 0.0.0.0 sex-toy.net
 ||sex-toy.nl^
-||sex-toy.org^
+0.0.0.0 sex-toy.org
 0.0.0.0 sex-toy.skyblog.com
 0.0.0.0 sex-toy.store
 0.0.0.0 sex-toy24.de
@@ -842137,7 +842210,7 @@
 0.0.0.0 sexbaytop38.xyz
 0.0.0.0 sexbaytop39.xyz
 0.0.0.0 sexbaytop40.xyz
-0.0.0.0 sexbaytop41.xyz
+||sexbaytop41.xyz^
 0.0.0.0 sexbaytop42.xyz
 0.0.0.0 sexbaytop43.xyz
 0.0.0.0 sexbaytop45.xyz
@@ -843111,6 +843184,7 @@
 ||sexcafe.pl^
 0.0.0.0 sexcafe.world
 0.0.0.0 sexcafes.com
+||sexcaffe.com^
 ||sexcage.com^
 0.0.0.0 sexcailon.net
 0.0.0.0 sexcailon.org
@@ -845225,6 +845299,7 @@
 ||sexchatromania.com^
 0.0.0.0 sexchatroom.be
 ||sexchatroom.de^
+||sexchatroom.net^
 0.0.0.0 sexchatroom.nl
 ||sexchatrooms.biz^
 ||sexchatrooms.co.uk^
@@ -847805,7 +847880,7 @@
 0.0.0.0 sexe-a-profusion.tm1.fr
 0.0.0.0 sexe-a-sex.com
 0.0.0.0 sexe-a-volonte.com
-||sexe-a.com^
+0.0.0.0 sexe-a.com
 0.0.0.0 sexe-academy.com
 0.0.0.0 sexe-action.com
 0.0.0.0 sexe-addict.skyblog.com
@@ -849388,7 +849463,7 @@
 0.0.0.0 sexegratuit.ze.cx
 0.0.0.0 sexegratuit.zeblog.com
 0.0.0.0 sexegratuit1.netfirms.com
-0.0.0.0 sexegratuit30mn.com
+||sexegratuit30mn.com^
 0.0.0.0 sexegratuit4u.com
 0.0.0.0 sexegratuitamateur.com
 0.0.0.0 sexegratuitfr.en.wanadoo.es
@@ -851166,7 +851241,7 @@
 ||sexfoodart.blogspot.com^
 0.0.0.0 sexfoodass.tumblr.com
 ||sexfoods.com^
-||sexfool.com^
+0.0.0.0 sexfool.com
 ||sexfootandheels.blogspot.com^
 ||sexfootparadisexx.com^
 ||sexfor.com^
@@ -851611,6 +851686,7 @@
 0.0.0.0 sexg8.com
 ||sexg8.top^
 ||sexg9.top^
+||sexgabon.com^
 0.0.0.0 sexgacouple.tumblr.com
 0.0.0.0 sexgadget.nl
 0.0.0.0 sexgadgetmart.com
@@ -851661,7 +851737,7 @@
 0.0.0.0 sexgaitay04.xyz
 0.0.0.0 sexgaitay05.xyz
 0.0.0.0 sexgaitay06.xyz
-0.0.0.0 sexgaitay07.xyz
+||sexgaitay07.xyz^
 0.0.0.0 sexgaitay08.xyz
 0.0.0.0 sexgaitay09.xyz
 0.0.0.0 sexgaitay10.xyz
@@ -852728,6 +852804,7 @@
 0.0.0.0 sexhare.com
 0.0.0.0 sexharlot.com
 0.0.0.0 sexharm.com
+||sexhart.com^
 0.0.0.0 sexharvest.com
 0.0.0.0 sexhata.com.ua
 ||sexhatlari.top^
@@ -852814,6 +852891,7 @@
 ||sexhay.boats^
 ||sexhay.cc^
 ||sexhay.click^
+||sexhay.com^
 0.0.0.0 sexhay.life
 ||sexhay.lol^
 0.0.0.0 sexhay.me
@@ -853610,6 +853688,7 @@
 ||sexhqxxx.com^
 0.0.0.0 sexhracky.cz
 0.0.0.0 sexhradec.cz
+||sexhry.com^
 0.0.0.0 sexhry.webpark.cz
 0.0.0.0 sexhs.org
 0.0.0.0 sexhs.tumblr.com
@@ -853792,6 +853871,7 @@
 ||sexia.pl^
 0.0.0.0 sexia.se
 0.0.0.0 sexiai.com
+||sexial.com^
 0.0.0.0 sexiamor.com
 0.0.0.0 sexian.net
 ||sexian15.icu^
@@ -854156,6 +854236,7 @@
 ||sexifilm.top^
 0.0.0.0 sexifotka.pl
 ||sexiframe.com^
+||sexifrauen.com^
 ||sexifrauen.net^
 0.0.0.0 sexifuck.ru
 0.0.0.0 sexifuckinmen.tumblr.com
@@ -856333,7 +856414,6 @@
 0.0.0.0 sexland.nl
 0.0.0.0 sexland.pages.dev
 0.0.0.0 sexland.shop
-||sexland.sk^
 0.0.0.0 sexland.tumblr.com
 0.0.0.0 sexland24.de
 0.0.0.0 sexland88.tumblr.com
@@ -856380,7 +856460,6 @@
 ||sexlauxanh.us^
 0.0.0.0 sexlav.com
 0.0.0.0 sexlava.de
-||sexlayer.com^
 0.0.0.0 sexlayla.co.il
 ||sexldig.sbs^
 0.0.0.0 sexldnr.ru
@@ -858244,6 +858323,7 @@
 0.0.0.0 sexmoneyandsugaring.tumblr.com
 0.0.0.0 sexmoneydrugs.xyz
 0.0.0.0 sexmoneypolitic.de
+||sexmongolia.com^
 0.0.0.0 sexmonika.any.pl
 0.0.0.0 sexmonkey.com
 0.0.0.0 sexmonkey.info
@@ -858743,6 +858823,7 @@
 0.0.0.0 sexndrugsndirtymoney.tumblr.com
 0.0.0.0 sexndrugsxxx.tumblr.com
 ||sexne.net^
+||sexnear.com^
 ||sexnearby.net^
 ||sexnearby.org^
 0.0.0.0 sexnearme.cc
@@ -860442,6 +860523,7 @@
 ||sexofnevada.com^
 0.0.0.0 sexofogo.com
 0.0.0.0 sexofon.co.il
+||sexofone.com^
 ||sexofone.fr^
 0.0.0.0 sexofoon.nl
 ||sexofor.com^
@@ -860720,7 +860802,7 @@
 ||sexokuu.blogspot.com^
 ||sexokx.com^
 0.0.0.0 sexol.of.pl
-||sexola.com^
+0.0.0.0 sexola.com
 0.0.0.0 sexoland.fr
 0.0.0.0 sexoland.za.pl
 0.0.0.0 sexolandia.com
@@ -862984,6 +863066,7 @@
 0.0.0.0 sexplosion3.com
 ||sexplosionpartybus.com^
 0.0.0.0 sexplosions.tumblr.com
+||sexplosiv.com^
 0.0.0.0 sexplosive.com
 0.0.0.0 sexpluganaltoy.com
 0.0.0.0 sexplugin.startkabel.nl
@@ -863475,6 +863558,7 @@
 ||sexpornxxxx.homes^
 ||sexpornzone.click^
 0.0.0.0 sexpornzone.net
+||sexporono.com^
 0.0.0.0 sexporr.eu
 0.0.0.0 sexporrfilm.se
 0.0.0.0 sexport.com
@@ -863824,6 +863908,7 @@
 0.0.0.0 sexpunk.tumblr.com
 0.0.0.0 sexpunkt.at
 ||sexpunkt.ch^
+||sexpunkt.com^
 0.0.0.0 sexpunkt.de
 0.0.0.0 sexpunkt.info
 ||sexpunkt.net^
@@ -864071,7 +864156,7 @@
 ||sexrelax.ch^
 ||sexrelax.de^
 0.0.0.0 sexrelax.pl
-0.0.0.0 sexrelaxe.com
+||sexrelaxe.com^
 0.0.0.0 sexrelaxing.com
 0.0.0.0 sexrelaxpromuze.cz
 ||sexreliz.cc^
@@ -864742,7 +864827,6 @@
 0.0.0.0 sexseo.info
 ||sexseq.com^
 ||sexseqhd.com^
-||sexserie.com^
 0.0.0.0 sexseries.com
 0.0.0.0 sexserious.com
 0.0.0.0 sexserve.com
@@ -868290,6 +868374,7 @@
 0.0.0.0 sextgpweb.com
 ||sexth.net^
 ||sexthai.free.fr^
+||sexthai.org^
 ||sexthai.pro^
 0.0.0.0 sexthai.ru
 ||sexthai.vip^
@@ -868451,6 +868536,7 @@
 0.0.0.0 sextillionlab.com
 0.0.0.0 sextillionlabs.com
 0.0.0.0 sextillions.xyz
+||sextim.com^
 ||sextime.co.il^
 0.0.0.0 sextime.co.kr
 ||sextime.com^
@@ -868890,6 +868976,7 @@
 ||sextop.sbs^
 ||sextop.top^
 ||sextop.tv^
+||sextop.tw^
 ||sextop.uk^
 0.0.0.0 sextop.uk.com
 0.0.0.0 sextop.us.com
@@ -868927,6 +869014,7 @@
 0.0.0.0 sextop1.de.com
 ||sextop1.dev^
 0.0.0.0 sextop1.digital
+||sextop1.dpdns.org^
 ||sextop1.email^
 0.0.0.0 sextop1.forum
 0.0.0.0 sextop1.fr
@@ -868993,6 +869081,7 @@
 0.0.0.0 sextop10.vip
 ||sextop10.xyz^
 0.0.0.0 sextop100.ch
+||sextop100.com^
 ||sextop100.nl^
 ||sextop1000.com^
 0.0.0.0 sextop101.nl
@@ -869797,6 +869886,7 @@
 0.0.0.0 sextoys4u.com.au
 0.0.0.0 sextoys4u.eu
 0.0.0.0 sextoys69.co.uk
+||sextoys69.com^
 0.0.0.0 sextoys7-24.com
 0.0.0.0 sextoys777.com
 0.0.0.0 sextoys88.com
@@ -870630,6 +870720,7 @@
 0.0.0.0 sextremities.de
 0.0.0.0 sextremo.tumblr.com
 ||sextrencin.sk^
+||sextrend.com^
 0.0.0.0 sextrend.fr
 0.0.0.0 sextrend.hu
 ||sextrend.net^
@@ -871115,6 +871206,7 @@
 ||sextubexx.com^
 ||sextubexxl.com^
 ||sextubexxx.click^
+||sextubexxx.com^
 ||sextubexxx.net^
 ||sextubexxxonline.bond^
 0.0.0.0 sextubey.com
@@ -872571,7 +872663,7 @@
 0.0.0.0 sexundso.de
 ||sexunfiltered.com^
 0.0.0.0 sexunforgettable.tumblr.com
-0.0.0.0 sexuni.com
+||sexuni.com^
 0.0.0.0 sexuniek.nl
 ||sexuniform.com^
 0.0.0.0 sexuniforme.stratofortress.ru
@@ -872944,6 +873036,7 @@
 ||sexvideo.help^
 0.0.0.0 sexvideo.homes
 ||sexvideo.icu^
+0.0.0.0 sexvideo.in.net
 0.0.0.0 sexvideo.ink
 0.0.0.0 sexvideo.it.com
 ||sexvideo.kim^
@@ -873529,6 +873622,7 @@
 0.0.0.0 sexviet.living
 0.0.0.0 sexviet.love
 ||sexviet.me^
+0.0.0.0 sexviet.mex.com
 0.0.0.0 sexviet.mobi
 0.0.0.0 sexviet.mom
 ||sexviet.net^
@@ -875252,6 +875346,7 @@
 ||sexweilrheinslipdildo.blogspot.com^
 ||sexweird.com^
 ||sexwell.bg^
+||sexwelt-austria.com^
 0.0.0.0 sexwelt.at
 ||sexwelt.biz^
 0.0.0.0 sexwelt.com
@@ -876283,6 +876378,7 @@
 ||sexxx.buzz^
 0.0.0.0 sexxx.cam
 0.0.0.0 sexxx.canalblog.com
+||sexxx.cfd^
 ||sexxx.chat^
 ||sexxx.city^
 0.0.0.0 sexxx.co.za
@@ -876716,7 +876812,7 @@
 0.0.0.0 sexxxteen.com
 0.0.0.0 sexxxtempo.tumblr.com
 0.0.0.0 sexxxter.com
-0.0.0.0 sexxxting.com
+||sexxxting.com^
 0.0.0.0 sexxxtings.tumblr.com
 0.0.0.0 sexxxtipsforyou.tumblr.com
 ||sexxxtons.com^
@@ -877830,7 +877926,7 @@
 0.0.0.0 sexy-city.fr
 0.0.0.0 sexy-clandestine.tumblr.com
 0.0.0.0 sexy-classement.com
-||sexy-classic.com^
+0.0.0.0 sexy-classic.com
 0.0.0.0 sexy-classy-love.tumblr.com
 0.0.0.0 sexy-classy-things.tumblr.com
 0.0.0.0 sexy-classy.tumblr.com
@@ -879529,6 +879625,7 @@
 0.0.0.0 sexy-wallpaper.de.sr
 0.0.0.0 sexy-wallpaper.net
 0.0.0.0 sexy-wallpaper.tv
+||sexy-wallpapers.com^
 0.0.0.0 sexy-wallpapers.de.sr
 0.0.0.0 sexy-wallpapers.us
 0.0.0.0 sexy-walls-of-amazing-guys.blogspot.com
@@ -880120,7 +880217,7 @@
 0.0.0.0 sexyads.nl
 0.0.0.0 sexyads.org
 0.0.0.0 sexyadsonline.com
-0.0.0.0 sexyadult.org
+||sexyadult.org^
 ||sexyadult2.com^
 0.0.0.0 sexyadultbabystories.com
 ||sexyadultcams.info^
@@ -881015,6 +881112,8 @@
 0.0.0.0 sexybejaarden.nl
 0.0.0.0 sexybelem.hpg.ig.com.br
 ||sexybelgium.be^
+||sexybelgium.com^
+||sexybelgium.eu^
 0.0.0.0 sexybelladevon.tumblr.com
 0.0.0.0 sexybellarosa.blogspot.com
 0.0.0.0 sexybelles.canalblog.com
@@ -881501,7 +881600,7 @@
 0.0.0.0 sexybruste.com
 ||sexybtc.xyz^
 0.0.0.0 sexybtm-blog.tumblr.com
-0.0.0.0 sexybubblebutts.com
+||sexybubblebutts.com^
 0.0.0.0 sexybubbles.com
 0.0.0.0 sexybubbline.tumblr.com
 0.0.0.0 sexybubbygirl.tumblr.com
@@ -881554,7 +881653,7 @@
 0.0.0.0 sexybuttlinks.com
 0.0.0.0 sexybuttmakeover.com
 ||sexybuttpics.com^
-||sexybuttpics.net^
+0.0.0.0 sexybuttpics.net
 0.0.0.0 sexybuttplugs.tumblr.com
 ||sexybuttspics.blogspot.com^
 ||sexybuurvrouw.nl^
@@ -883147,6 +883246,7 @@
 0.0.0.0 sexyfood.fr
 0.0.0.0 sexyfoot.centerblog.net
 ||sexyfoot.com^
+||sexyfootball.com^
 0.0.0.0 sexyfootchicks.com
 0.0.0.0 sexyfootclips.com
 0.0.0.0 sexyfootfantasies.com
@@ -883383,6 +883483,7 @@
 0.0.0.0 sexygame-666.org
 0.0.0.0 sexygame-ch.org
 ||sexygame.best^
+0.0.0.0 sexygame.dpdns.org
 0.0.0.0 sexygame.nl
 0.0.0.0 sexygame.online
 0.0.0.0 sexygame1.com
@@ -883618,6 +883719,7 @@
 0.0.0.0 sexygetmebodied.tumblr.com
 0.0.0.0 sexygf.com
 0.0.0.0 sexygfasses.com
+||sexygfasses.wasnior.com^
 ||sexygfgallery.al^
 0.0.0.0 sexygfporn.com
 ||sexygfs.blogspot.com^
@@ -884317,6 +884419,7 @@
 ||sexyhippies.com^
 0.0.0.0 sexyhipsters.tumblr.com
 0.0.0.0 sexyhit.ru
+||sexyhits.com^
 ||sexyhive.com^
 ||sexyhkj.com^
 0.0.0.0 sexyhoe.net
@@ -888900,7 +889003,7 @@
 0.0.0.0 sexyteens.org
 0.0.0.0 sexyteens.over-blog.com
 ||sexyteens.pics^
-||sexyteens.pro^
+0.0.0.0 sexyteens.pro
 ||sexyteens.top^
 ||sexyteens2002.free.fr^
 ||sexyteens3.free.fr^
@@ -889235,6 +889338,7 @@
 0.0.0.0 sexytrade.webcindario.com
 ||sexytrades.net^
 0.0.0.0 sexytraf.com
+||sexytraffic.com^
 0.0.0.0 sexytraffic.de
 ||sexytraffic.net^
 ||sexytrailer.blogspot.com^
@@ -890111,6 +890215,7 @@
 0.0.0.0 sexzal.ru
 0.0.0.0 sexzam.com
 ||sexzam.ru^
+||sexzambia.com^
 0.0.0.0 sexzaporozhe.online
 ||sexzarada.com^
 ||sexzarja.eu^
@@ -890157,6 +890262,7 @@
 ||sexzindian.com^
 0.0.0.0 sexzine.nl
 0.0.0.0 sexzine.tsx.org
+||sexzip.com^
 0.0.0.0 sexzip.tumblr.com
 ||sexzip2.free.fr^
 0.0.0.0 sexzipper.com
@@ -890183,6 +890289,7 @@
 0.0.0.0 sexznac.com
 ||sexznak.ru^
 0.0.0.0 sexznakom.com
+0.0.0.0 sexznakomstva.in.net
 0.0.0.0 sexznakomstva.site
 0.0.0.0 sexznakomstvabesplatno.com
 0.0.0.0 sexznakomstvaukraine.online
@@ -892014,7 +892121,6 @@
 0.0.0.0 shamrockstud.blogspot.com
 0.0.0.0 shamrox.com
 0.0.0.0 shamsdetarbiz.tumblr.com
-||shamsscamsandscammers.com^
 0.0.0.0 shamxaa.tumblr.com
 0.0.0.0 shan-shan.info
 ||shan01.top^
@@ -892362,6 +892468,7 @@
 ||shaojiesha.com^
 0.0.0.0 shaolaoda.net
 0.0.0.0 shaolapeixun0755.com
+||shaolinedu.org^
 0.0.0.0 shaolinsiapp.com
 ||shaolinstrength.com^
 0.0.0.0 shaolynne.com
@@ -892384,6 +892491,7 @@
 ||shaoyanban.com^
 ||shaoyifutijian.com^
 ||shaoyuanbai.cn^
+||shaozhiming.com.cn^
 0.0.0.0 shapcash.com
 ||shape-fetish.com^
 ||shape-fetish.pages.dev^
@@ -892476,6 +892584,7 @@
 ||shareasian.com^
 ||sharebabe.com^
 0.0.0.0 sharebdsm.tumblr.com
+||sharechain.com.cn^
 0.0.0.0 sharechan.org
 0.0.0.0 sharecutegirls.tumblr.com
 0.0.0.0 shared-girls.tumblr.com
@@ -893685,6 +893794,7 @@
 ||shellandhuzzsex.pages.dev^
 0.0.0.0 shellbelle70.tumblr.com
 ||shellbook.cc^
+||shelldoc.com^
 0.0.0.0 shelle-owns.me
 ||shellerivershypnotica.com^
 0.0.0.0 shellerkalmanovich.tumblr.com
@@ -893867,6 +893977,7 @@
 ||shemale-escort.nl^
 ||shemale-escortehard.blogspot.com^
 0.0.0.0 shemale-escorts-southampton.com
+||shemale-escorts.com^
 ||shemale-escorts.nl^
 0.0.0.0 shemale-exciting.tumblr.com
 0.0.0.0 shemale-express.com
@@ -893943,6 +894054,7 @@
 0.0.0.0 shemale-keihard-geneukt.xprv.com
 ||shemale-kim.co.za^
 0.0.0.0 shemale-kontakte.com
+||shemale-kontakte.net^
 ||shemale-ladies.com^
 0.0.0.0 shemale-ladyboy.tumblr.com
 0.0.0.0 shemale-lesbian-2013.blogspot.com
@@ -895505,7 +895617,7 @@
 0.0.0.0 shemalepicsfree.com
 ||shemalepicsporn.com^
 ||shemalepicstranny.com^
-0.0.0.0 shemalepicture.net
+||shemalepicture.net^
 ||shemalepictures.blogspot.com^
 0.0.0.0 shemalepictures.in
 ||shemalepictures.net^
@@ -897064,6 +897176,7 @@
 0.0.0.0 sherlyn-chopra-hot-porn.pages.dev
 0.0.0.0 sherlynchopra.com
 0.0.0.0 sherman-chaos2.tumblr.com
+||shermanhinesphotographymuseum.com^
 0.0.0.0 sherocks.org
 0.0.0.0 sherockshard.tumblr.com
 0.0.0.0 sheroes.in
@@ -898191,6 +898304,7 @@
 ||shkkk.cc^
 ||shkokka.com^
 0.0.0.0 shkola-onlajn-21.ru
+||shkrlgs.cn^
 0.0.0.0 shktws.com
 0.0.0.0 shkuaijie.com.cn
 ||shkw85.com^
@@ -898242,6 +898356,7 @@
 0.0.0.0 shmanarchy.blogspot.com
 ||shmara.icu^
 0.0.0.0 shmashmortion.tumblr.com
+||shmbznkj.com^
 0.0.0.0 shmegal87.tumblr.com
 0.0.0.0 shmengting.com
 ||shmhui.com^
@@ -898471,6 +898586,7 @@
 ||shootingstephn.blogspot.com^
 ||shootinshopsouth.com^
 0.0.0.0 shootlive.online
+||shootlr.com^
 0.0.0.0 shootmeadub.tumblr.com
 0.0.0.0 shootmefuckindead.tumblr.com
 0.0.0.0 shootmorecum.com
@@ -898537,7 +898653,7 @@
 0.0.0.0 shop.skaterboy.de
 ||shop.snvonline.com^
 0.0.0.0 shop.testnet.nl
-0.0.0.0 shop.thesexy.cn
+||shop.thesexy.cn^
 0.0.0.0 shop.vforvadge.com
 ||shop0025.cn^
 0.0.0.0 shop0527.com
@@ -899035,6 +899151,7 @@
 ||show-846.com^
 0.0.0.0 show-851.com
 ||show-861.com^
+||show-886.com^
 0.0.0.0 show-937.com
 ||show-946.com^
 0.0.0.0 show-act.de
@@ -899102,6 +899219,7 @@
 0.0.0.0 show24.de
 ||show2cam.com^
 ||show520.net^
+||show98a.com^
 ||show98b.com^
 ||show99a.com^
 ||showa-era.info^
@@ -899271,6 +899389,7 @@
 ||showlivechat.eu^
 ||showlivechat.sk^
 0.0.0.0 showlivesexy.com
+||showliveut.com^
 ||showlovecn.com^
 ||showlovely.com^
 0.0.0.0 showmasters.hu
@@ -899538,6 +899657,7 @@
 ||shpilivili.cc^
 ||shpilivili.org^
 ||shpinyun.com^
+||shpiqkj.cn^
 ||shpme.com^
 ||shpok.best^
 ||shpok.cam^
@@ -899788,7 +899908,6 @@
 ||shubao2w.com^
 ||shuben123.cc^
 ||shubh.club^
-||shubhaarambamcelebrationsilks.com^
 ||shubiaodian1.com^
 ||shubinarseniy8441.blogspot.com^
 ||shubosoft.com^
@@ -900031,6 +900150,7 @@
 0.0.0.0 shuwei123.com
 ||shuws.com^
 ||shuwu2025.com^
+||shuwuxian.cc^
 ||shux.top^
 0.0.0.0 shuxi4.net.cn
 ||shuxiangmendi.net.cn^
@@ -901210,6 +901330,7 @@
 ||sikipedya.blogspot.com^
 0.0.0.0 sikis-izle.tk
 ||sikis.doctor^
+||sikis.icu^
 ||sikis.mom^
 ||sikis.pics^
 ||sikisadulthikaye.com^
@@ -901430,6 +901551,7 @@
 ||silivriescortgo.xyz^
 0.0.0.0 silivriescortlar.xyz
 ||silivriescortnude.site^
+||silivriescorton.xyz^
 0.0.0.0 silivrihavalandirma.net
 ||silk-dildo.blogspot.com^
 0.0.0.0 silk-dolltoy.tumblr.com
@@ -901896,6 +902018,7 @@
 0.0.0.0 simmonsexperiences.com
 ||simmyleone.com^
 ||simmypatel.com^
+||simmyt.ac.cn^
 0.0.0.0 simo8.com
 ||simoescannon2.blogspot.com^
 ||simofon.ru^
@@ -902380,6 +902503,7 @@
 0.0.0.0 sinasoftx8.com
 0.0.0.0 sinatrabar.nl
 ||sinaubokep.blogspot.com^
+||sinbawa.com.cn^
 0.0.0.0 sinbox.com
 ||sinbuntech.com^
 ||sincam.net^
@@ -902407,7 +902531,7 @@
 ||sinceretherapeuticmassage.com^
 0.0.0.0 sincerly-me-97.tumblr.com
 0.0.0.0 sincerre-lemore-pornstar.tumblr.com
-0.0.0.0 sincest.com
+||sincest.com^
 0.0.0.0 sincestfilth.tumblr.com
 0.0.0.0 sincestkid.tumblr.com
 0.0.0.0 sinceyouwereout.tumblr.com
@@ -902449,7 +902573,7 @@
 ||sinclub.nl^
 ||sinclubxl.nl^
 0.0.0.0 sincondon.com
-0.0.0.0 sincondon.es
+||sincondon.es^
 0.0.0.0 sincycle.com
 ||sincyhotwifegroup.com^
 ||sindangayaaja.pages.dev^
@@ -903929,6 +904053,7 @@
 ||sisli-escort13.lol^
 ||sisli-escort21.lol^
 0.0.0.0 sisli.one
+||sisli.shop^
 ||sisli.top^
 ||sislibayan11.uno^
 ||sislibayanescort.com^
@@ -907175,6 +907300,7 @@
 ||sksfilmi.top^
 0.0.0.0 sksk.app
 ||sksky.cn^
+||sksmso.cn^
 0.0.0.0 skssnrn.tumblr.com
 0.0.0.0 skstroysnab.ru
 ||skswh.cn^
@@ -907309,7 +907435,7 @@
 ||skyescort.net^
 0.0.0.0 skyescorts.co.uk
 ||skyescorts.com^
-0.0.0.0 skyesharp.com
+||skyesharp.com^
 0.0.0.0 skyesissyslut.tumblr.com
 0.0.0.0 skyfallred007.tumblr.com
 0.0.0.0 skyfiregirl.tumblr.com
@@ -907501,6 +907627,7 @@
 ||skywingvr.com^
 ||skywirecash.com^
 0.0.0.0 skywisetxbrunettes.tumblr.com
+||skywor.com.cn^
 0.0.0.0 skywriters.freewebsitehosting.com
 ||skywrth.com^
 ||skyxporn.com^
@@ -908749,6 +908876,7 @@
 ||sliploos.be^
 0.0.0.0 sliploos.nl
 0.0.0.0 slipmodel.com
+||slipofthelip.com^
 0.0.0.0 slipondick.com
 0.0.0.0 slipoo.com
 0.0.0.0 sliporama.com
@@ -909076,6 +909204,7 @@
 ||slpornstarconfidential.blogspot.com^
 ||slqbcxu.com.cn^
 ||slqifu.com^
+||slqkl.com.cn^
 ||slqo4.cn^
 ||slqygl.com^
 0.0.0.0 slr2198.tumblr.com
@@ -915947,6 +916076,7 @@
 0.0.0.0 softfeetonmycock56.tumblr.com
 ||softfetich.free.fr^
 0.0.0.0 softfetish.tumblr.com
+||softfetishgalleries.com^
 0.0.0.0 softfingers.com
 ||softfitnessmodels.blogspot.com^
 0.0.0.0 softfocusproductions.com
@@ -916380,6 +916510,7 @@
 0.0.0.0 sokolstary.gay
 ||sokoosoko.com^
 0.0.0.0 sokot.su
+||sokotoys.com^
 ||sokpiski.ru^
 0.0.0.0 sokpuppet.blogspot.com
 ||sokratburov1626.blogspot.com^
@@ -916639,6 +916770,7 @@
 0.0.0.0 solo-ladyboys.com
 0.0.0.0 solo-masturbation.com
 ||solo-porn.com^
+||solo-porn.ru^
 0.0.0.0 solo-postres.com
 0.0.0.0 solo-site.com
 0.0.0.0 solo-teenies.com
@@ -917442,6 +917574,7 @@
 0.0.0.0 sonamyh.com
 ||sonandmature.com^
 0.0.0.0 sonandmother.com
+||sonandpark.com.cn^
 ||sonaputada.blogspot.com^
 ||sonarfestival.co.uk^
 0.0.0.0 sonas.lsaweb.net
@@ -918409,6 +918542,7 @@
 ||sosouibaebae.buzz^
 ||sosowu.com^
 0.0.0.0 sosoxiu.net
+||sosp123.com^
 0.0.0.0 sospermata.com
 0.0.0.0 sospermisdeconstruire.com
 0.0.0.0 sospetasse.com
@@ -918778,7 +918912,7 @@
 0.0.0.0 soundsofpleasure.tumblr.com
 ||soundsofyu.com^
 0.0.0.0 soundsommelier.itch.io
-0.0.0.0 soundspeedmovie.com
+||soundspeedmovie.com^
 0.0.0.0 soundumum.blogspot.com
 0.0.0.0 soundwavesexcellence.shop
 0.0.0.0 soundxxx.com
@@ -920243,7 +920377,7 @@
 0.0.0.0 spankinghotvideos.com
 ||spankingimages.com^
 ||spankinginmovies.com^
-0.0.0.0 spankinginternet.com
+||spankinginternet.com^
 ||spankinginterviews.com^
 ||spankingireland.net^
 0.0.0.0 spankingjane.tumblr.com
@@ -920361,7 +920495,7 @@
 0.0.0.0 spankingseattle.blogspot.com
 ||spankingserver-ai.com^
 ||spankingserver.com^
-0.0.0.0 spankingserver.net
+||spankingserver.net^
 0.0.0.0 spankingservices.com
 0.0.0.0 spankingservices.net
 ||spankingsex.com^
@@ -922698,6 +922832,7 @@
 ||spore-tech.com^
 ||sporehallsters.blogspot.com^
 0.0.0.0 sporever.be
+||sporevo.ru^
 0.0.0.0 sporide.gay
 0.0.0.0 spork.tumblr.com
 ||sporn.info^
@@ -922756,6 +922891,7 @@
 0.0.0.0 sporterotica.com
 0.0.0.0 sportfeak.tumblr.com
 0.0.0.0 sportficken.ch
+||sportficken.com^
 0.0.0.0 sportficken.net
 0.0.0.0 sportficken.org
 0.0.0.0 sportfuck.tumblr.com
@@ -923705,6 +923841,7 @@
 0.0.0.0 sqpcqg.com
 0.0.0.0 sqpinc.com
 0.0.0.0 sqqiche.cn
+||sqquq.com^
 ||sqrcjx.com^
 0.0.0.0 sqrtlvr.tumblr.com
 0.0.0.0 sqruihua.com
@@ -924414,6 +924551,7 @@
 ||srviporno.com^
 0.0.0.0 srviral.com
 0.0.0.0 srvspics.tumblr.com
+||srww1.icu^
 ||srwww.top^
 ||srxcloud.com^
 ||srxing.lol^
@@ -924994,6 +925132,7 @@
 0.0.0.0 ssstw.com
 ||sssv001.icu^
 ||ssswhg.com^
+||ssswl.com.cn^
 ||sst823.sbs^
 ||sstarnet.org^
 0.0.0.0 sstasak.tumblr.com
@@ -925016,6 +925155,7 @@
 ||ssuu.uk^
 ||ssvabls.com.cn^
 0.0.0.0 ssvansexecutivas.com.br
+||ssvip.net.cn^
 0.0.0.0 ssvipsextou.com
 0.0.0.0 ssvvsextou.com
 0.0.0.0 sswallowww.tumblr.com
@@ -925124,6 +925264,7 @@
 ||staceyfuxxghettogaggers.com^
 0.0.0.0 staceyherrera.com
 0.0.0.0 staceylacey.com
+||staceylaceyxxx.com^
 0.0.0.0 staceylee.com
 0.0.0.0 staceyostuff.tumblr.com
 0.0.0.0 staceypappreciation.tumblr.com
@@ -925600,6 +925741,7 @@
 0.0.0.0 starbase.xxx
 0.0.0.0 starbasek.tumblr.com
 0.0.0.0 starbeauty.co.kr
+||starbeijing.com.cn^
 ||starbenews.blogspot.com^
 0.0.0.0 starbgc.tk
 ||starbirminghamescorts.co.uk^
@@ -926506,7 +926648,6 @@
 ||staygay.de^
 0.0.0.0 staygayhard.com
 0.0.0.0 staygold808.tumblr.com
-||staygoldenbeauty.com^
 0.0.0.0 staygoldlovexxx.tumblr.com
 0.0.0.0 stayhard89.tumblr.com
 0.0.0.0 stayhardandcumhappy.tumblr.com
@@ -926571,6 +926712,7 @@
 ||stdadultfriendfinder.com^
 0.0.0.0 stdesire.com
 ||stdjj.com^
+||stdjm.com.cn^
 0.0.0.0 stdmt.icu
 ||stdpersonals.net^
 0.0.0.0 stds-teen-smoking1015.blogspot.com
@@ -927526,6 +927668,7 @@
 ||stgryy.com^
 ||stgshow.com^
 ||stgzky.com^
+||sthdo.com.cn^
 ||sthdysp.cc^
 0.0.0.0 sthelenanattrust.org
 0.0.0.0 sthelensselfshots.tumblr.com
@@ -929011,7 +929154,7 @@
 0.0.0.0 str8toblk.tumblr.com
 ||str8togay.com^
 0.0.0.0 str8togaytube.tumblr.com
-||str8tops.com^
+0.0.0.0 str8tops.com
 0.0.0.0 str8tsex.com
 0.0.0.0 str8ukguys.tumblr.com
 0.0.0.0 str8up.de
@@ -931237,7 +931380,6 @@
 ||striperstlv.com^
 ||striperxxx1.blogspot.com^
 ||stripes-lab.com^
-||stripesacademy.com^
 0.0.0.0 stripeys.tumblr.com
 ||stripfactory.at^
 ||stripfap.com^
@@ -931280,7 +931422,6 @@
 ||striping.ca^
 0.0.0.0 stripinsel.de
 0.0.0.0 stripireland.com
-||stripisucks.com^
 0.0.0.0 stripix.com
 ||stripjasmin.com^
 ||stripjasmin.de^
@@ -931950,7 +932091,6 @@
 0.0.0.0 struckdevil.tumblr.com
 0.0.0.0 structor.tumblr.com
 0.0.0.0 structure.xxx
-||structureanalytic.com^
 ||structureanalytics.info^
 ||structureanalytics.tech^
 0.0.0.0 structurednotesexpert.com
@@ -932973,6 +933113,7 @@
 0.0.0.0 suangangwang.com
 ||suanpan.net.cn^
 ||suanpo.cn^
+||suanz.cn^
 0.0.0.0 suapepperblend.com.br
 0.0.0.0 suaputa.com
 ||suaramanja.shop^
@@ -934628,7 +934769,7 @@
 0.0.0.0 suessezicke.com
 ||suetabdingco.gq^
 0.0.0.0 suetheirass.com
-0.0.0.0 sufaweiye.com
+||sufaweiye.com^
 0.0.0.0 sufbb.tumblr.com
 0.0.0.0 suffer-and-sex.tumblr.com
 0.0.0.0 suffer4me20.tumblr.com
@@ -934791,6 +934932,7 @@
 ||sugardaddynorge.net^
 ||sugardaddyoslo.com^
 0.0.0.0 sugardaddypayperview.com
+||sugardaddypersonals.net^
 0.0.0.0 sugardaddyphonesex.com
 ||sugardaddyplanet.com^
 ||sugardaddyporn.com^
@@ -935619,6 +935761,7 @@
 0.0.0.0 sundaysport.co.uk
 0.0.0.0 sundaysport.com
 0.0.0.0 sundayswingers.co.uk
+||sundayvillas.com.cn^
 0.0.0.0 sundelicatering.com
 ||sundeter.lol^
 0.0.0.0 sundevil.co.uk
@@ -936079,6 +936222,7 @@
 ||sunspotanimations.newgrounds.com^
 0.0.0.0 sunsraes.tumblr.com
 ||sunstar99.com^
+||sunstep.org^
 0.0.0.0 sunstroke77.tumblr.com
 ||sunsumbakingisiss.blogspot.com^
 0.0.0.0 suntanningbedhiddencam.com
@@ -936942,7 +937086,7 @@
 0.0.0.0 supergirlprime.tumblr.com
 0.0.0.0 supergirls.co.vu
 0.0.0.0 supergirls.tsx.org
-0.0.0.0 supergirls24.com
+||supergirls24.com^
 0.0.0.0 supergirltosavethegay.tumblr.com
 ||superglam.com^
 ||superglambabes.com^
@@ -938062,7 +938206,6 @@
 0.0.0.0 supplies-hub.com
 0.0.0.0 supplies.xxx
 0.0.0.0 suppliesguys.com
-||supply-beauty.com^
 ||supplyanddemand.porn^
 ||suppo-cha.com^
 0.0.0.0 suppornet.net
@@ -938149,6 +938292,7 @@
 ||supremexxx.com^
 ||supritiyxktfuwhc.blogspot.com^
 0.0.0.0 supriyadas.com
+||suprize.com.cn^
 0.0.0.0 suprizeyouarewetlove.tumblr.com
 ||supsathaporn.online^
 ||supsexylatinasgalleries.blogspot.com^
@@ -938879,6 +939023,7 @@
 0.0.0.0 suvimodel.lu
 ||suvporn.com^
 ||suvtube.com^
+||suvweb.com.cn^
 ||suwaneeortho.com^
 ||suwaruneko.com^
 ||suwenmo.com^
@@ -938901,6 +939046,7 @@
 ||suxx1.com^
 ||suya529.com^
 0.0.0.0 suya8.com.cn
+||suyanshuang.com^
 0.0.0.0 suyedu.com
 ||suyhuy.com^
 ||suyicha.com.cn^
@@ -939168,6 +939314,7 @@
 0.0.0.0 svetporna.cz
 ||svf385.sbs^
 0.0.0.0 svfg1.tumblr.com
+||svfly1.xyz^
 0.0.0.0 svfmcrdz.top
 ||svfz.cn^
 ||svg232.com^
@@ -940058,7 +940205,6 @@
 0.0.0.0 sweetang.com
 ||sweetangel.tv^
 0.0.0.0 sweetangel30.tumblr.com
-||sweetangelmuffin.com^
 ||sweetangelsmiles.com^
 0.0.0.0 sweetanime.vze.com
 0.0.0.0 sweetankesa.tumblr.com
@@ -940741,7 +940887,6 @@
 ||sweetmaturexxx.shop^
 ||sweetmaxing.com^
 ||sweetme.me^
-||sweetmeadowwhiskey.com^
 0.0.0.0 sweetmeagan.com
 0.0.0.0 sweetmeats69.tumblr.com
 0.0.0.0 sweetmeatspress.com
@@ -941564,7 +941709,7 @@
 0.0.0.0 swinger-couple.tumblr.com
 0.0.0.0 swinger-dating-sites.com
 0.0.0.0 swinger-dating.net
-0.0.0.0 swinger-deluxe.com
+||swinger-deluxe.com^
 ||swinger-erding-feuchte-muschi-geschichten.pages.dev^
 0.0.0.0 swinger-fans.de
 0.0.0.0 swinger-finder.com
@@ -942108,7 +942253,7 @@
 0.0.0.0 swingers.klikwijzer.nl
 0.0.0.0 swingers.linkoverzicht.be
 0.0.0.0 swingers.net
-0.0.0.0 swingers.net.au
+||swingers.net.au^
 ||swingers.nl^
 0.0.0.0 swingers.nl.nu
 ||swingers.nu^
@@ -942844,6 +942989,7 @@
 0.0.0.0 swisssexy.com
 0.0.0.0 swissteenmasturbate.tumblr.com
 ||swisstgp.com^
+||swisstour.com.cn^
 ||swisstransdating.ch^
 0.0.0.0 swisstransslut.tumblr.com
 0.0.0.0 swisstubegp.com
@@ -942994,6 +943140,7 @@
 ||swy69.com^
 ||swy883.com^
 0.0.0.0 swy99.com
+||swyc.com.cn^
 0.0.0.0 swymincest.tumblr.com
 0.0.0.0 swys4.quest
 0.0.0.0 swysmodel.com
@@ -943003,6 +943150,7 @@
 ||swzdn.com^
 ||swzfk.cc^
 ||swzj26.buzz^
+||swzlmmr.xyz^
 0.0.0.0 swzp8.lat
 ||swzxin.com^
 ||sx-03.blogspot.com^
@@ -943304,6 +943452,7 @@
 ||sxrongxintai.cn^
 ||sxrrl.com^
 0.0.0.0 sxrtjc.com
+||sxrxw.net^
 0.0.0.0 sxrzcs.com
 ||sxsbmy.com^
 0.0.0.0 sxsdkbg.com
@@ -943344,6 +943493,7 @@
 0.0.0.0 sxsutai.com
 0.0.0.0 sxsxsbhls.com
 ||sxsxvid.blogspot.com^
+||sxsy45.com^
 ||sxt416.sbs^
 0.0.0.0 sxt7.top
 ||sxtcyjax.com^
@@ -943934,7 +944084,7 @@
 0.0.0.0 sylvester-calzone.tumblr.com
 0.0.0.0 sylvia-online.com
 0.0.0.0 sylvia-roze-kutje.startspot.nl
-0.0.0.0 sylvia-saint.com
+||sylvia-saint.com^
 ||sylvia-saint.name^
 0.0.0.0 sylvia-xxx.tumblr.com
 0.0.0.0 sylvia.saint.free.fr
@@ -943982,6 +944132,7 @@
 0.0.0.0 sylyjj.com
 ||sylzqc.com^
 ||symarbags.ru^
+||symbelle.com.cn^
 ||symbian-sex-toy-sextreffen-bottrop.pages.dev^
 0.0.0.0 symbianes.com
 0.0.0.0 symbioticperversions.tumblr.com
@@ -944204,6 +944355,7 @@
 0.0.0.0 syswebcorp.com
 ||syswu.com^
 0.0.0.0 sysxin.com
+||sysysy1.cc^
 0.0.0.0 sysysys.com
 ||syszbw.com^
 0.0.0.0 syszcl.com
@@ -944468,6 +944620,7 @@
 0.0.0.0 szcxmm.com
 ||szcxx.com^
 0.0.0.0 szcychina.com
+||szcyhx.com.cn^
 ||szcywl888.com^
 ||szczc.com^
 0.0.0.0 szczp.com
@@ -944489,6 +944642,7 @@
 0.0.0.0 szdm11.com
 ||szdmding.com^
 0.0.0.0 szdms.org.cn
+||szdod.cn^
 ||szdonghu.com^
 0.0.0.0 szdooch.com
 ||szdoyq.cn^
@@ -944920,6 +945074,7 @@
 0.0.0.0 szjsk.com
 0.0.0.0 szjsyjh.com
 0.0.0.0 szjtx168.com.cn
+||szjx.top^
 0.0.0.0 szjxbzcl.com
 0.0.0.0 szjxcl.com
 ||szjxlx.com^
@@ -944944,6 +945099,7 @@
 ||szklspjx.com^
 ||szklxin.com^
 ||szkmtzs.com^
+||szknled.com^
 ||szkobjk.cn^
 0.0.0.0 szkolabdsm.iq24.pl
 0.0.0.0 szkolasexu.pl
@@ -945179,7 +945335,9 @@
 ||szw996.sbs^
 0.0.0.0 szwami88.com
 ||szwanshida.com^
+||szwc.net.cn^
 0.0.0.0 szwed.gay
+||szwedm.com^
 0.0.0.0 szweij.com
 ||szweimob.com.cn^
 ||szwellbond.com^
@@ -945190,6 +945348,7 @@
 ||szwjrdz.com^
 ||szwl8888.com^
 ||szwmm.com^
+||szwrgjs.com.cn^
 0.0.0.0 szwstys.com
 0.0.0.0 szwu.net
 ||szwujie.com^
@@ -945225,6 +945384,7 @@
 ||szxlxmgl.com^
 ||szxnygdz.cn^
 ||szxqwl.cn^
+||szxrszdh.com^
 ||szxs.org^
 ||szxsd888.com^
 ||szxshlw.com^
@@ -945294,6 +945454,7 @@
 ||szzatd.com^
 ||szzc118.com^
 ||szzd56.cn^
+||szzggs.com^
 0.0.0.0 szzhan.com
 0.0.0.0 szzhangxing.com
 0.0.0.0 szzhengda.com
@@ -946790,6 +946951,7 @@
 ||tajikporno.net^
 ||tajikporno.top^
 ||tajiksex.club^
+||tajiksex.com^
 ||tajiksex.link^
 ||tajiksexvideo.com^
 ||tajiksexvideo.top^
@@ -947986,7 +948148,7 @@
 ||tangledxxx.cam^
 0.0.0.0 tanglewood-jones.tumblr.com
 0.0.0.0 tangmello.tumblr.com
-0.0.0.0 tangmenad.com
+||tangmenad.com^
 0.0.0.0 tangmencj.com
 0.0.0.0 tangmochina.com
 ||tangmucinema.com^
@@ -948605,6 +948767,7 @@
 0.0.0.0 taofunet.com
 ||taogo5.com^
 0.0.0.0 taogouba.com
+||taoguan.net.cn^
 0.0.0.0 taoh.com
 ||taohnoyaoi.blogspot.com^
 ||taohong.site^
@@ -948675,6 +948838,8 @@
 0.0.0.0 taopaipai-shinbashi.com
 0.0.0.0 taopao8.com
 ||taopeitong.com^
+||taopuwang.cc^
+||taoq.net.cn^
 ||taoqiq.com^
 ||taoqiuye.shop^
 0.0.0.0 taoquanmofang.com
@@ -948964,6 +949129,7 @@
 0.0.0.0 tarheelbull.tumblr.com
 0.0.0.0 tarheelsmokinstrokinfuckin.tumblr.com
 ||tarheelwriter.com^
+||tarhpishe.com^
 ||tari-eksot.blogspot.com^
 0.0.0.0 tarian.host.sk
 ||taribada.sbs^
@@ -949063,7 +949229,7 @@
 ||taschengeldladies-baden-wrttemberg-sexkino-stuttgart.pages.dev^
 0.0.0.0 taschengeldladies.de
 ||taschengeldladies.eu^
-0.0.0.0 taschengeldladies.info
+||taschengeldladies.info^
 ||taschengeldsex.at^
 ||taschengeldsex.ch^
 ||taschengeldsex.com^
@@ -949097,6 +949263,7 @@
 0.0.0.0 tashinami-omiya.com
 ||tashmicatorok.com^
 ||tashu-tm.blogspot.com^
+||tasiaspaidlinks.com^
 ||tasiporn.info^
 0.0.0.0 tasjzjsxh.com
 0.0.0.0 task6.com
@@ -949626,6 +949793,7 @@
 0.0.0.0 tatunosin.tumblr.com
 0.0.0.0 tatusialove.tumblr.com
 ||tatvan-ankara-rail-vacation-packages.today^
+||tatvc.com^
 0.0.0.0 tatvgay.com
 ||tatyana-ali.blogspot.com^
 0.0.0.0 tatyana75escortgirl.site.voila.fr
@@ -950127,6 +950295,7 @@
 ||tcgj009.com^
 0.0.0.0 tcglegendsexpo.com
 0.0.0.0 tcgongsi.com
+||tcgscas.cn^
 ||tch162.com^
 ||tch780.sbs^
 ||tch781.sbs^
@@ -951070,7 +951239,6 @@
 0.0.0.0 tecabalis.com
 ||tecambiomicuerpo.blogspot.com^
 ||tecaow.com^
-||tecarbeauty.com^
 0.0.0.0 tecavuz.net
 0.0.0.0 tecavuzpornolari.net
 ||tecavuzpornom.blogspot.com^
@@ -951177,6 +951345,7 @@
 0.0.0.0 techsex.com
 0.0.0.0 techsexanddrugs.com
 ||techsexxx.com^
+||techshon.com^
 ||techshopnow.xyz^
 ||techsnix.com^
 0.0.0.0 techsoft365.com
@@ -954187,7 +954356,6 @@
 0.0.0.0 teenmaedchen.de
 0.0.0.0 teenmag.com
 ||teenmagazine.online^
-||teenmagdiary.com^
 ||teenmagvault.com^
 0.0.0.0 teenmaidens.com
 0.0.0.0 teenmail.de
@@ -955277,6 +955445,7 @@
 0.0.0.0 teens-salopes.over-blog.com
 0.0.0.0 teens-sex-cash.blogspot.com
 0.0.0.0 teens-sex-movs.com
+||teens-sex.com^
 0.0.0.0 teens-sex.de
 ||teens-sex.lol^
 ||teens-sex.net^
@@ -956917,7 +957086,6 @@
 ||teenwebcam.be^
 0.0.0.0 teenwebcam.net
 ||teenwebcam.org^
-||teenwebcam.shop^
 ||teenwebcam.us^
 0.0.0.0 teenwebcambabes.com
 0.0.0.0 teenwebcamchat.startspot.nl
@@ -957440,6 +957608,7 @@
 0.0.0.0 tegw.top
 0.0.0.0 teh-bear80.tumblr.com
 0.0.0.0 teh-eclipse.tumblr.com
+||teh025.top^
 ||teh476.sbs^
 ||tehazinemu.icu^
 ||tehbestporn.com^
@@ -958274,7 +958443,7 @@
 0.0.0.0 telefonsex-girl.de
 0.0.0.0 telefonsex-girls-deluxe.de
 0.0.0.0 telefonsex-girls.biz
-0.0.0.0 telefonsex-girls.com
+||telefonsex-girls.com^
 0.0.0.0 telefonsex-girls.de
 0.0.0.0 telefonsex-girls.eu
 ||telefonsex-girls.info^
@@ -958976,7 +959145,7 @@
 0.0.0.0 telefonsexdeutschland.de
 0.0.0.0 telefonsexdiscount.de
 0.0.0.0 telefonsexdomina.com
-0.0.0.0 telefonsexdomina.net
+||telefonsexdomina.net^
 0.0.0.0 telefonsexdominans.dk
 0.0.0.0 telefonsexdominas.de
 ||telefonsexdominas.net^
@@ -959135,6 +959304,7 @@
 ||telefonsexspiele.com^
 ||telefonsexstories.com^
 ||telefonsexstories.se^
+||telefonsexstute.de^
 0.0.0.0 telefonsexsuche.com
 0.0.0.0 telefonsexsuche.net
 ||telefonsexswitzerland.ch^
@@ -959157,7 +959327,7 @@
 ||telefonsexwebcam.net^
 ||telefonsexwebcam.org^
 ||telefonsexwebcams.com^
-0.0.0.0 telefonsexwebcams.net
+||telefonsexwebcams.net^
 0.0.0.0 telefonsexweiber.de
 0.0.0.0 telefonsexx.de
 0.0.0.0 telefonsexxx.com
@@ -959689,7 +959859,7 @@
 ||telude.com^
 ||telugu-chat-dengulata.blogspot.com^
 ||telugu-sex.com^
-0.0.0.0 telugu-xxx.com
+||telugu-xxx.com^
 ||telugu.cyou^
 ||telugu.icu^
 0.0.0.0 teluguactressescorts.com
@@ -960817,6 +960987,7 @@
 ||testotab.com^
 0.0.0.0 testovanikurvicek.cz
 0.0.0.0 testplast.tumblr.com
+||testray.com.cn^
 ||testsause.com^
 ||testsender.me^
 ||testserver.zoosnet.net^
@@ -961216,6 +961387,7 @@
 0.0.0.0 texsatx.tumblr.com
 0.0.0.0 texsex222.vip
 ||text-chat.co.uk^
+||text-logo.com^
 ||text-stati.ru^
 0.0.0.0 text4adultchat.com
 0.0.0.0 text4sexuk.com
@@ -961871,6 +962043,7 @@
 ||tgkangjia.com^
 ||tgkdbxg.com.cn^
 ||tgkidcaptions.blogspot.com^
+||tgkpah.com^
 ||tgl.social^
 ||tgladies.net^
 0.0.0.0 tgleason.com
@@ -962004,7 +962177,7 @@
 ||tgphunters.com^
 ||tgpin.com^
 0.0.0.0 tgpit.com
-||tgpixel.com^
+0.0.0.0 tgpixel.com
 0.0.0.0 tgpjunction.com
 ||tgpkingdom.com^
 0.0.0.0 tgplace.com
@@ -963629,7 +963802,7 @@
 0.0.0.0 the-erotic-directory.com
 0.0.0.0 the-erotic-movie-review.tumblr.com
 0.0.0.0 the-erotic-multiverse.tumblr.com
-0.0.0.0 the-erotic-review.com
+||the-erotic-review.com^
 0.0.0.0 the-erotic-review.tumblr.com
 0.0.0.0 the-erotic-woman.tumblr.com
 0.0.0.0 the-erotophobia.tumblr.com
@@ -964695,7 +964868,6 @@
 0.0.0.0 theanalist.tumblr.com
 0.0.0.0 theanallady.tumblr.com
 0.0.0.0 theanallickfest.net
-||theanalogrenaissancesociety.com^
 0.0.0.0 theanalpenetration.com
 ||theanalpics.com^
 0.0.0.0 theanalpleasure.tumblr.com
@@ -964912,7 +965084,6 @@
 0.0.0.0 theb00typage.tumblr.com
 0.0.0.0 theb3rryb0y.tumblr.com
 0.0.0.0 theb3stshemale.tumblr.com
-||thebabebloom.com^
 0.0.0.0 thebabecams.com
 0.0.0.0 thebabecollection.com
 0.0.0.0 thebabefinder.tumblr.com
@@ -965084,7 +965255,6 @@
 ||thebeautysalonwomen.com^
 ||thebeautyshopofpatterson.com^
 ||thebeautythebeast-porn.pages.dev^
-||thebeautywolrd.com^
 ||thebeautyworkbench.com^
 0.0.0.0 thebeaverscout.com
 0.0.0.0 thebeaversden.com
@@ -966760,7 +966930,7 @@
 0.0.0.0 thedysfunctionalgirl.tumblr.com
 0.0.0.0 thee-sexual-deviant.tumblr.com
 0.0.0.0 thee-slet.startspot.nl
-0.0.0.0 theeagle.cn
+||theeagle.cn^
 0.0.0.0 theeagle68.tumblr.com
 0.0.0.0 theearlyyearsexperts.co.uk
 0.0.0.0 theeasyandthehardway.tumblr.com
@@ -966843,6 +967013,7 @@
 0.0.0.0 theerinandrewsfansite.blogspot.com
 0.0.0.0 theerkn.tumblr.com
 ||theerocorner.blogspot.com^
+||theerogueone.itch.io^
 0.0.0.0 theerosblog.tumblr.com
 0.0.0.0 theeroshimeros.tumblr.com
 0.0.0.0 theerotic.org
@@ -967043,7 +967214,7 @@
 0.0.0.0 thefapblog.tumblr.com
 0.0.0.0 thefapbook.tumblr.com
 ||thefapfap.com^
-0.0.0.0 thefapfappy.com
+||thefapfappy.com^
 ||thefapfolder.blogspot.com^
 ||thefapfolder.com^
 ||thefapguide.com^
@@ -967102,6 +967273,7 @@
 0.0.0.0 thefapxxx.info
 0.0.0.0 thefarm.ru
 0.0.0.0 thefartcloset.com
+||thefartgirls.com^
 0.0.0.0 thefascinatingworldofsex.tumblr.com
 0.0.0.0 thefashionfest.com
 ||thefashionstirfry.com^
@@ -967124,7 +967296,6 @@
 0.0.0.0 thefatxxx1.com
 0.0.0.0 thefaultinoursexuality.tumblr.com
 ||thefavo.blogspot.com^
-||thefeathergoddess.com^
 0.0.0.0 thefeatherguy.tumblr.com
 0.0.0.0 thefeatherinthewind.tumblr.com
 0.0.0.0 thefedeligroup.xxx
@@ -967748,7 +967919,6 @@
 0.0.0.0 thegayppenguin.tumblr.com
 ||thegaypriest.com^
 0.0.0.0 thegayrabbi.com
-||thegayrealestateagent.com^
 0.0.0.0 thegayreich.tumblr.com
 0.0.0.0 thegayrub.com
 0.0.0.0 thegays.com
@@ -968244,7 +968414,6 @@
 ||theheartishotterthansun.blogspot.com^
 0.0.0.0 theheartofpleasureproject.com
 0.0.0.0 thehegre.com
-||theheiressofbeauty.com^
 0.0.0.0 thehell.tsx.org
 0.0.0.0 thehellacioushound.tumblr.com
 ||thehellbilly.com^
@@ -968550,7 +968719,6 @@
 0.0.0.0 theillustratedgirl.com
 ||theiloveproject.com^
 0.0.0.0 theimagemaster.com
-||theimaginarygirlstrip.com^
 ||theimmortalslut.com^
 0.0.0.0 theimperialorgy.com
 0.0.0.0 theimpossiblequiz.info
@@ -970394,7 +970562,6 @@
 0.0.0.0 thepiratebays.best
 ||thepiratebaysex.blogspot.com^
 ||thepirateporn.world^
-||thepirlo.com^
 0.0.0.0 thepissedkittycometh.blogspot.com
 0.0.0.0 thepissingcock.tumblr.com
 ||thepissinginaction.com^
@@ -971560,7 +971727,6 @@
 0.0.0.0 thesecretsecretgarden.tumblr.com
 0.0.0.0 thesecretseductress.com
 0.0.0.0 thesecretsexy.tumblr.com
-||thesecretsocietyofchildfreelatinas.com^
 0.0.0.0 thesecretsoflingerie.tumblr.com
 0.0.0.0 thesecretstretcher.tumblr.com
 0.0.0.0 thesecuritiesexperts.help
@@ -972068,6 +972234,7 @@
 ||thesimshandbook.blogspot.com^
 0.0.0.0 thesimsnude.com
 ||thesin-ibiza.com^
+||thesindoll.com^
 0.0.0.0 thesinfulgentleman.tumblr.com
 0.0.0.0 thesinfullmouth.tumblr.com
 0.0.0.0 thesingaporegirl.tumblr.com
@@ -973261,7 +973428,7 @@
 ||thexxxsex.com^
 0.0.0.0 thexxxsites.com
 ||thexxxstop.bhb8.net^
-0.0.0.0 thexxxstop.com
+||thexxxstop.com^
 ||thexxxstore.com^
 ||thexxxteam.com^
 ||thexxxtherapist.com^
@@ -973977,7 +974144,6 @@
 0.0.0.0 thirteen-reasons-why-not.tumblr.com
 0.0.0.0 thirteena-graves.tumblr.com
 0.0.0.0 thirteeneighteenfive.tumblr.com
-||thirteengates.com^
 0.0.0.0 thirteenlegohouses.tumblr.com
 0.0.0.0 thirteennewromantics.tumblr.com
 ||thirteentechnologies.com^
@@ -973991,7 +974157,6 @@
 0.0.0.0 thirteenzombies.tumblr.com
 0.0.0.0 thirty.xxx
 0.0.0.0 thirtysevengaming.itch.io
-||thirukochicapitalinvestments.com^
 0.0.0.0 thiruttumasala.com
 0.0.0.0 this---guy9423.tumblr.com
 0.0.0.0 this-blessed-void.tumblr.com
@@ -974357,6 +974522,7 @@
 ||thjdz.com^
 0.0.0.0 thjgame11.com
 0.0.0.0 thji52.top
+||thjnj.com.cn^
 ||thjpg15.vip^
 ||thjpg16.vip^
 ||thjsch.com^
@@ -975005,7 +975171,6 @@
 0.0.0.0 threestacks.tumblr.com
 ||threestarhotelsinistanbul815956.life^
 ||threestripedaily.com^
-||threestripessailing.com^
 ||threetakeaway.top^
 0.0.0.0 threetimesinarow.tumblr.com
 0.0.0.0 threeway.wtf
@@ -975633,6 +975798,7 @@
 0.0.0.0 thxxxfanficxxxth.skyblog.com
 0.0.0.0 thxxxsextoy.com
 ||thxygl.com^
+||thxyyy.com^
 0.0.0.0 thy-kingdom-cum.tumblr.com
 ||thy323.com^
 ||thy451.com^
@@ -975812,6 +975978,7 @@
 ||tianlangyingyuankt.hl.cn^
 0.0.0.0 tianliansj.com
 0.0.0.0 tianljun.com
+||tianlongbabu.org^
 ||tianlongcinema.com^
 ||tianlongcinema.net^
 0.0.0.0 tianlongupe.com
@@ -975894,6 +976061,7 @@
 ||tiantangyingshi99.baby^
 ||tiantangyingyuan123.baby^
 ||tiantangziyuan8.cn^
+||tiantian.cfd^
 0.0.0.0 tiantian06.com
 0.0.0.0 tiantiancaomei.com
 ||tiantiancinema.com^
@@ -977788,6 +977956,7 @@
 ||timeadult.com^
 0.0.0.0 timeamus.tumblr.com
 ||timebackporn.com^
+||timecrown.com.cn^
 0.0.0.0 timedoesnotexisthere.tumblr.com
 0.0.0.0 timedudeporn.xyz
 0.0.0.0 timedumpafterdark.tumblr.com
@@ -978126,6 +978295,7 @@
 ||tindlik.com^
 0.0.0.0 tindonudistclub.com.au
 0.0.0.0 tindot.com
+||tindrel.xyz^
 ||tindrsexcontacten.be^
 0.0.0.0 tinekessnoepjes.nl
 ||ting13.cc^
@@ -978154,6 +978324,7 @@
 ||tingtai.net.cn^
 ||tingtianming.com^
 ||tingtuohr.com^
+||tingwow.com^
 ||tingyou.fm^
 0.0.0.0 tingyuewenxue.com
 0.0.0.0 tingyunguan.com
@@ -979391,7 +979562,7 @@
 ||titsex.blogspot.com^
 ||titsexpert.com^
 0.0.0.0 titsexpert.cyou
-0.0.0.0 titsexpo.com
+||titsexpo.com^
 0.0.0.0 titsexy.com
 ||titsfan.com^
 ||titsfarm.com^
@@ -979500,7 +979671,6 @@
 0.0.0.0 titsoup.com
 0.0.0.0 titsout.com
 0.0.0.0 titsoutagain.tumblr.com
-||titsoutbebe.com^
 0.0.0.0 titsoutbecausewecan.tumblr.com
 ||titsoutfag.com^
 ||titsoutfortheboys.com^
@@ -979569,7 +979739,6 @@
 0.0.0.0 titsthumbnails.com
 ||titstitsanmotits.blogspot.com^
 0.0.0.0 titstitstitstitstitstitstits.tumblr.com
-||titstobar.com^
 0.0.0.0 titstobellybutton.tumblr.com
 0.0.0.0 titstok.me
 0.0.0.0 titstok.org
@@ -979847,7 +980016,7 @@
 ||tittybar.info^
 0.0.0.0 tittybare.com
 0.0.0.0 tittybattle.com
-||tittybetty.com^
+0.0.0.0 tittybetty.com
 ||tittybiddy.com^
 0.0.0.0 tittybitch.com
 ||tittyblog.com^
@@ -980201,6 +980370,7 @@
 ||tjhylz.com^
 0.0.0.0 tjhzxy.com
 ||tjiel.com^
+||tjindustrial.com.cn^
 ||tjipo.net.cn^
 ||tjixsm.com^
 ||tjjctrade.com^
@@ -980231,6 +980401,7 @@
 ||tjlagbf.cn^
 0.0.0.0 tjlau.com
 ||tjldwy.com^
+||tjlinli.cn^
 ||tjlnbwx.cn^
 ||tjlocker.blogspot.com^
 ||tjltzl.com^
@@ -980364,6 +980535,7 @@
 ||tjxslt.com^
 ||tjxxbj.com^
 ||tjxy99.com^
+||tjyakuo.cn^
 ||tjydjdt.com^
 ||tjydsm.com^
 ||tjydxy.com^
@@ -980513,6 +980685,7 @@
 ||tktubexxx.com^
 ||tktzg.com^
 ||tkunic.me^
+||tkusv.cn^
 ||tkuyx.com^
 ||tkv566.sbs^
 ||tkvids.com^
@@ -980882,6 +981055,7 @@
 0.0.0.0 tmporn.com
 0.0.0.0 tmpwvideopost.tumblr.com
 ||tmq135.sbs^
+||tmqdadt.cn^
 ||tmqfxd.asia^
 0.0.0.0 tmqyswl.top
 ||tmriu.cn^
@@ -980906,6 +981080,7 @@
 ||tmtool.com.cn^
 0.0.0.0 tmtours.eu
 ||tmtread.com^
+||tmtyn.cn^
 ||tmupst.asia^
 0.0.0.0 tmurrayart.com
 ||tmv022.sbs^
@@ -981816,6 +981991,7 @@
 0.0.0.0 tokyo-harem.com
 0.0.0.0 tokyo-history.net
 ||tokyo-hot.com^
+||tokyo-hot.pink^
 ||tokyo-hotel.blogspot.com^
 ||tokyo-idols.com^
 ||tokyo-jyoi.com^
@@ -981825,6 +982001,7 @@
 ||tokyo-m.jp^
 ||tokyo-mistress.jp^
 ||tokyo-motion.net^
+||tokyo-porn-tube.com^
 0.0.0.0 tokyo-saisyuusyou.com
 0.0.0.0 tokyo-shangrila.com
 ||tokyo-shemale.club^
@@ -981996,7 +982173,7 @@
 0.0.0.0 tokyoteengirls.com
 ||tokyoteenies.com^
 ||tokyotempo96.blogspot.com^
-0.0.0.0 tokyothumbs.com
+||tokyothumbs.com^
 0.0.0.0 tokyotoes.com
 ||tokyotopless.com^
 ||tokyotoplesseroticphotofreepictu.blogspot.com^
@@ -982899,6 +983076,7 @@
 0.0.0.0 toomtam-manga.com
 0.0.0.0 toomuch-blackdick.tumblr.com
 0.0.0.0 toomuchcock.com
+||toomuchcum.com^
 0.0.0.0 toomuchfetishes.tumblr.com
 0.0.0.0 toomuchgayforyou.tumblr.com
 0.0.0.0 toomuchgayhem.co.vu
@@ -983048,7 +983226,7 @@
 ||toonpornmovies.com^
 ||toonpornnow.com^
 ||toonporno.com^
-0.0.0.0 toonpornpalace.com
+||toonpornpalace.com^
 0.0.0.0 toonpornpic.com
 ||toonpornpics.club^
 ||toonpornpics.com^
@@ -984193,6 +984371,7 @@
 0.0.0.0 topcutegirlies.com
 ||topcutepornstars.blogspot.com^
 0.0.0.0 topczechescort.com
+||topczzy.com^
 0.0.0.0 topdaddyforbottomboys.tumblr.com
 0.0.0.0 topdailymoviz.site
 ||topdailymoviz.xyz^
@@ -985297,7 +985476,6 @@
 ||topporngirls.com^
 ||toppornguide.com^
 ||toppornguide.top^
-||toppornhub.com^
 ||topporni.com^
 ||toppornindex.top^
 ||toppornkabsst.blogspot.com^
@@ -985719,6 +985897,7 @@
 0.0.0.0 topshemalestravestis.tumblr.com
 0.0.0.0 topshemaletube.com
 ||topshemalewebcams.com^
+||topsheng.com^
 0.0.0.0 topshotta22.tumblr.com
 0.0.0.0 topshowlive.com
 ||topsi.in^
@@ -986509,7 +986688,6 @@
 ||tosainudrenthe.com^
 0.0.0.0 tosatisfymyowngaytastebuds.tumblr.com
 0.0.0.0 tosatsu.club
-||tosca-lingerie.com^
 ||toscaeros.com^
 ||toscanaeros.com^
 ||toscanaeros.it^
@@ -986851,6 +987029,7 @@
 0.0.0.0 totalsexiness.tumblr.com
 ||totalsexjpk.sbs^
 0.0.0.0 totalsexjpk.xyz
+||totalsexstore.com^
 0.0.0.0 totalsextube.com
 ||totalsexualchastity.blogspot.com^
 0.0.0.0 totalsexweb.com
@@ -987187,6 +987366,7 @@
 ||tourismdaily.ru^
 ||tourisme-valleedechevreuse91.com^
 0.0.0.0 tourismegay.com
+||tourismwang.com^
 ||touristanbul.me^
 0.0.0.0 touristby.com
 ||touristmans.blogspot.com^
@@ -987340,6 +987520,7 @@
 0.0.0.0 touzet-nue.ze.cx
 ||touzi360.blog^
 ||touziys.cn^
+||touziyun.com.cn^
 0.0.0.0 tov.co.il
 0.0.0.0 tovasensex.click
 ||tovbxlu.cn^
@@ -987480,9 +987661,11 @@
 0.0.0.0 toy-sexspiele.com
 0.0.0.0 toy-versand.com
 ||toy-versand.de^
+||toy18tw.com^
 0.0.0.0 toy2love.com
 0.0.0.0 toy4lust.tumblr.com
 0.0.0.0 toy4pleasure.com
+||toy4sex.com^
 0.0.0.0 toyaadams18.tumblr.com
 ||toyadult.blogspot.com^
 ||toyama-ikisugi.com^
@@ -988194,7 +988377,6 @@
 ||trackmyporn.media^
 0.0.0.0 tracknumber6.tumblr.com
 0.0.0.0 trackstarcalculator.com
-||trackstardynasty.com^
 0.0.0.0 trackyourstats.com
 0.0.0.0 tracot.com
 ||tracpancgahigh.itgo.com^
@@ -989601,7 +989783,7 @@
 ||trannysexclub.co.uk^
 ||trannysexdate.com^
 ||trannysexdates.nl^
-0.0.0.0 trannysexdating.nl
+||trannysexdating.nl^
 0.0.0.0 trannysexfiles.com
 ||trannysexfilms.nl^
 0.0.0.0 trannysexgame.com
@@ -990147,7 +990329,7 @@
 0.0.0.0 transdomme.tumblr.com
 0.0.0.0 transdtp.com
 0.0.0.0 transe-telefonsex.com
-0.0.0.0 transe.at
+||transe.at^
 0.0.0.0 transe.ch
 0.0.0.0 transe.info
 ||transe.org^
@@ -990453,6 +990635,7 @@
 ||transexitaliane.com^
 ||transexitaliane.it^
 ||transexjapan.com^
+||transexjapanapp.com^
 ||transexjoinville.com^
 ||transexlaquila.it^
 ||transexletizia.blogspot.com^
@@ -992601,6 +992784,7 @@
 0.0.0.0 treebear12.tumblr.com
 0.0.0.0 treebeardsfriend.tumblr.com
 0.0.0.0 treedeeerotica.com
+||treeface.com.cn^
 0.0.0.0 treehopper1.tumblr.com
 0.0.0.0 treehousecollective.net
 ||treehousekabak.com^
@@ -995731,6 +995915,7 @@
 0.0.0.0 tsyfzp.com
 0.0.0.0 tsyh18.top
 0.0.0.0 tsykorina-valeriyap8x1.tumblr.com
+||tsyloveyou.com^
 ||tsyndicate.com^
 0.0.0.0 tsypkin.tumblr.com
 ||tsysdk.com^
@@ -995861,11 +996046,15 @@
 ||ttdjmatch.com^
 ||ttdm0.me^
 ||ttdm00.me^
+||ttdm10.me^
+||ttdm11.me^
 ||ttdm13.me^
 ||ttdm15.me^
 ||ttdm16.me^
 ||ttdm2.me^
+||ttdm3.me^
 ||ttdm6.me^
+||ttdm7.me^
 ||ttdm8.me^
 ||ttdmjd.cc^
 0.0.0.0 ttdnwx.com.cn
@@ -996048,6 +996237,7 @@
 ||ttwxw.com^
 0.0.0.0 ttx24.tumblr.com
 ||ttxscy.com^
+||ttxuangu.com^
 0.0.0.0 ttxwmfs.com
 0.0.0.0 ttxx.one
 0.0.0.0 ttxx365.com
@@ -996959,6 +997149,7 @@
 ||tubehb.com^
 0.0.0.0 tubehd.biz
 ||tubehd.xxx^
+||tubehdd.com^
 0.0.0.0 tubehdporn.com
 ||tubehdporn.pages.dev^
 0.0.0.0 tubehdporno.com
@@ -998177,7 +998368,7 @@
 ||tucpl.com^
 0.0.0.0 tucson-cd-sissy-needs-cock.tumblr.com
 0.0.0.0 tucsongaymuseum.org
-0.0.0.0 tucsonmodelgroup.com
+||tucsonmodelgroup.com^
 ||tucsonrealestateappraiser.com^
 ||tucsonsexbook.com^
 0.0.0.0 tucsonsexchat.com
@@ -998459,6 +998650,7 @@
 ||tulutv.cc^
 ||tum-summer.com^
 0.0.0.0 tum813rsux.tumblr.com
+||tuma.jp^
 ||tumacho.com^
 0.0.0.0 tumafu.g-serve.net
 0.0.0.0 tumagiri.com
@@ -999697,7 +999889,6 @@
 0.0.0.0 turnkeyadultwebsite.com
 ||turnkeybeautygala.com^
 0.0.0.0 turnkeypornsites.com
-||turnloveintohate.com^
 0.0.0.0 turnmegay.tumblr.com
 0.0.0.0 turnmeon.co.nz
 0.0.0.0 turnmeon.co.uk
@@ -1000016,6 +1000207,7 @@
 ||tuwamov.cc^
 0.0.0.0 tuwebcamamateur.com
 0.0.0.0 tuwebporno.com
+||tuwhgb.cn^
 0.0.0.0 tuwindowsmundo.com
 0.0.0.0 tuwz.cn
 0.0.0.0 tux-scans.blogspot.com
@@ -1001910,6 +1002102,7 @@
 0.0.0.0 twitterziwei.com
 ||twittjer.com^
 0.0.0.0 twittravesti.blogspot.com
+||twittroomoon.com^
 ||twittxxx.pages.dev^
 0.0.0.0 twitvideos.com
 ||twivids.com^
@@ -1002946,7 +1003139,6 @@
 ||type2future.com^
 0.0.0.0 typealexander.tumblr.com
 0.0.0.0 typeaonmyknees.tumblr.com
-||typebbeauty.com^
 0.0.0.0 typefetish.com
 0.0.0.0 typeflake.com
 0.0.0.0 typelettersfast.gq
@@ -1003115,6 +1003307,7 @@
 ||tyyszy.com^
 ||tyyuteng.cn^
 ||tyyuzu.com^
+||tyyyh.top^
 0.0.0.0 tyzhcs.com
 ||tyziqiang.com^
 ||tyzvc.cn^
@@ -1003258,9 +1003451,11 @@
 ||tzvideos.com^
 ||tzw3.com^
 ||tzwanao.com^
+||tzwangluo.cn^
 0.0.0.0 tzwshop.com
 ||tzwslapp.com^
 ||tzxbq.com^
+||tzxds.cn^
 ||tzxhtm.com^
 ||tzxiongdi.com^
 ||tzxywz.com^
@@ -1003737,6 +1003932,7 @@
 ||ubgirl.com^
 0.0.0.0 ubgjzb.com
 ||ubgk837.com^
+||ubhbyda.com.cn^
 ||ubi682.sbs^
 ||ubilefilms.com^
 ||ubilegirlshd.com^
@@ -1004354,11 +1004550,11 @@
 0.0.0.0 ugcockcumsucker.tumblr.com
 ||ugd476.com^
 0.0.0.0 uge-brutal-dildos.tumblr.com
+||uge-pu.com^
 0.0.0.0 ugecehuzonu.tk
 ||ugedecehyfaakup.blogspot.com^
 ||ugg995.sbs^
 0.0.0.0 uggoshatebabes.tumblr.com
-||uggsingapore.com^
 0.0.0.0 uggurus.com
 0.0.0.0 ugh-fuckoff.tumblr.com
 0.0.0.0 ugh-gay.tumblr.com
@@ -1005051,6 +1005247,7 @@
 0.0.0.0 ukamateurwives.com
 0.0.0.0 ukamateurxxx.com
 ||ukashbayi.com^
+||ukaycare.com^
 0.0.0.0 ukazsex.cz
 ||ukb166.sbs^
 ||ukbabecams.co.uk^
@@ -1005731,6 +1005928,7 @@
 ||ulluuncut2.com^
 ||ulluvideo.com^
 ||ulluviral.com^
+||ulluwebseries.in.net^
 0.0.0.0 ulluxxx.com
 ||ulluxxx.net^
 ||ulluxxx.tv^
@@ -1007000,7 +1007198,6 @@
 0.0.0.0 uncle-kevin.tumblr.com
 0.0.0.0 uncle-love.de
 0.0.0.0 uncle32.tumblr.com
-||unclebobsroadkillbeefjerky.info^
 0.0.0.0 uncleboob.de
 0.0.0.0 unclebuck.unblog.fr
 ||unclechigo.com^
@@ -1009075,6 +1009272,7 @@
 0.0.0.0 uonapussychat.tumblr.com
 0.0.0.0 uontnnc.top
 ||uoobit.com.cn^
+||uoodo.cn^
 ||uorvun.asia^
 ||uos.ac.uk^
 0.0.0.0 uosex.xyz
@@ -1010771,6 +1010969,7 @@
 0.0.0.0 usbbetsextou.com
 0.0.0.0 usbdongle.tumblr.com
 0.0.0.0 usbdsm.com
+||usbid.cn^
 0.0.0.0 usbikerparties.com
 ||usblhx.com^
 ||usbninja.com^
@@ -1011635,6 +1011834,7 @@
 ||uu156.com^
 ||uu164.com^
 ||uu171.com^
+||uu1b.com^
 ||uu219.com^
 ||uu262.com^
 ||uu279.sbs^
@@ -1011833,6 +1012033,7 @@
 0.0.0.0 uusexdoll.com
 0.0.0.0 uusexdoll.top
 0.0.0.0 uusextoy.com
+||uusity.cn^
 ||uuspy.com^
 ||uuss.uk^
 ||uusspp.com^
@@ -1013431,7 +1013632,6 @@
 ||valley-walk.com^
 0.0.0.0 valleybabes.com
 0.0.0.0 valleyboy1977.tumblr.com
-||valleybusinessexpo.org^
 0.0.0.0 valleyfucker.tumblr.com
 0.0.0.0 valleygirlzz.tumblr.com
 0.0.0.0 valleyhentai.com
@@ -1019116,7 +1019316,7 @@
 0.0.0.0 videogamesmut.tumblr.com
 0.0.0.0 videogamesxxx.com
 0.0.0.0 videogasmic.com
-||videogatas.com^
+0.0.0.0 videogatas.com
 ||videogay-gratuites.blogspot.com^
 0.0.0.0 videogay-x.com
 0.0.0.0 videogay.3000.it
@@ -1022569,6 +1022769,7 @@
 ||viet69.help^
 ||viet69.hot^
 ||viet69.icu^
+||viet69.in.net^
 ||viet69.ink^
 ||viet69.io^
 0.0.0.0 viet69.it
@@ -1024757,6 +1024958,7 @@
 0.0.0.0 vipmoods.com
 ||vipmoscowescort.org^
 0.0.0.0 vipmountabuescorts.in
+||vipmov.cc^
 0.0.0.0 vipmovieworld.com
 0.0.0.0 vipmpegs.com
 ||vipmumbaiescort.info^
@@ -1024786,7 +1024988,7 @@
 0.0.0.0 vipp-agency.com
 ||vippakistaniescort.biz^
 ||vippalmas.com.br^
-||vippantiesescorts.com^
+0.0.0.0 vippantiesescorts.com
 ||vippartners.net^
 ||vipparty.nl^
 ||vipperkizoku.com^
@@ -1027509,6 +1027711,7 @@
 ||vkradnicki.com^
 0.0.0.0 vkrj.top
 ||vkrovatku.vip^
+||vks.cc^
 ||vks.name^
 ||vksex.ru^
 0.0.0.0 vkthai.com
@@ -1029082,6 +1029285,7 @@
 ||vomivideoscato.blogspot.com^
 0.0.0.0 vomngyv.cc
 0.0.0.0 vomodel.com
+||vomow.com^
 0.0.0.0 von-h.tumblr.com
 0.0.0.0 von-hard.tumblr.com
 0.0.0.0 von-hinten-ficken-sexkontakte-am-bodensee.pages.dev
@@ -1029181,6 +1029385,7 @@
 ||vored.com^
 0.0.0.0 voreda.live
 0.0.0.0 voreguys.tumblr.com
+||vorelim.cc^
 ||vorelixvideoai.com^
 ||vorelux.com^
 0.0.0.0 voremistress.com
@@ -1030840,6 +1031045,7 @@
 ||vrlatina.com^
 ||vrlivecam.sex^
 ||vrlivecams.org^
+||vrlivesex.de^
 0.0.0.0 vrloftx.tumblr.com
 ||vrlovethegame.com^
 ||vrm551.sbs^
@@ -1031120,6 +1031326,7 @@
 ||vrpornnn.com^
 ||vrpornnow.com^
 ||vrporno.com^
+||vrporno.de^
 0.0.0.0 vrporno.net
 0.0.0.0 vrporno.xyz
 0.0.0.0 vrpornocam.com
@@ -1033183,7 +1033390,7 @@
 ||wallpapersexy.net^
 0.0.0.0 wallpapersexy.site.voila.fr
 0.0.0.0 wallpapersforfun.nl
-||wallpapershq.com^
+0.0.0.0 wallpapershq.com
 0.0.0.0 wallpapersking.com
 0.0.0.0 wallpapersland.com
 0.0.0.0 wallpaperslot.com
@@ -1034690,6 +1034897,7 @@
 0.0.0.0 wasilisa12.tumblr.com
 ||wasilk.com^
 0.0.0.0 wasitviewed.com
+||wask.com.cn^
 0.0.0.0 wask.org
 0.0.0.0 waskanudeposts.tumblr.com
 ||waskucity.com^
@@ -1034708,7 +1034916,7 @@
 ||wasmr5.shop^
 ||wasmr6.shop^
 ||wasmr9.shop^
-||wasnior.com^
+0.0.0.0 wasnior.com
 0.0.0.0 wasnotbornthisway.tumblr.com
 0.0.0.0 wasp68.tumblr.com
 0.0.0.0 waspsnesteastsussex.co.uk
@@ -1036009,6 +1036217,7 @@
 0.0.0.0 wctoiletspy.com
 0.0.0.0 wctoiletspy.tumblr.com
 0.0.0.0 wctop.com
+||wctrade.cn^
 0.0.0.0 wctseozi.info
 ||wcvhc.cn^
 ||wcvmo.cn^
@@ -1036300,7 +1036509,6 @@
 0.0.0.0 wear-dresses-doesnt-make-you-gay.tumblr.com
 0.0.0.0 wearasyoulike.nl
 ||weardeloven.com^
-||weardirtywhale.com^
 0.0.0.0 weare18.com
 0.0.0.0 weareadirtycouple.tumblr.com
 ||weareadult.pages.dev^
@@ -1036530,6 +1036738,7 @@
 ||web-huangdoutongrenduanju.com^
 ||web-huangdouzizhiduanju.com^
 ||web-huangguoaiduanju.com^
+||web-huangguojuchang.com^
 ||web-huangguojuchangduanju.com^
 ||web-huangguomanju.com^
 ||web-huangguozizhiduanju.com^
@@ -1039397,6 +1039606,7 @@
 ||webcamshows.live^
 ||webcamshows.org^
 0.0.0.0 webcamshows.se
+||webcamshows.to^
 ||webcamshows.tv^
 ||webcamshows3x.com^
 ||webcamshowsex.blogspot.com^
@@ -1041689,6 +1041899,7 @@
 0.0.0.0 weloveyoufeet.tumblr.com
 0.0.0.0 weloveyourpussy.tumblr.com
 0.0.0.0 welovxxx.tumblr.com
+||weloyy.com.cn^
 ||welqum.com^
 0.0.0.0 welsex.com
 0.0.0.0 welsh-daddy-dom.tumblr.com
@@ -1042121,6 +1042332,7 @@
 0.0.0.0 wesoloveporn.tumblr.com
 0.0.0.0 wespaceman.tumblr.com
 0.0.0.0 wess.info
+||wess.mom^
 ||wesseling-sex-mnner-sexspielzeuge.pages.dev^
 0.0.0.0 wessex-wellbeing.co.uk
 0.0.0.0 wessex-wellbeing.com
@@ -1042276,6 +1042488,7 @@
 ||westmoe.com^
 ||westns.com^
 ||westofmoorabbin.com^
+||westonknives.com^
 0.0.0.0 westonpriory.org
 0.0.0.0 westphalsculpture.com
 ||westporn.net^
@@ -1042321,7 +1042534,6 @@
 ||westvirginiachatcity.com^
 ||westvirginiaflirt.com^
 ||westvirginiahospitalcyber.com^
-||westvirginiainjured.com^
 ||westvirginiaprivatehealth.com^
 ||westvirginiasexchat.com^
 ||westvirginiasexdating.com^
@@ -1043439,11 +1043651,13 @@
 ||wfich.com.cn^
 0.0.0.0 wfilm.de
 ||wfiyvlp.cn^
+||wfjb.cn^
 ||wfjgcp.com^
 ||wfjhd.cn^
 0.0.0.0 wfjiazhuang.com
 0.0.0.0 wfjinming.com
 ||wfjinshengyuan.com^
+||wfjxxx.com^
 ||wfk264.sbs^
 ||wfk715.sbs^
 ||wfkaiwo.com^
@@ -1043469,6 +1043683,7 @@
 ||wfoosee.cn^
 ||wfpkj.cn^
 0.0.0.0 wfporn.com
+||wfpwru.cn^
 ||wfq460.com^
 ||wfqhhg.com^
 ||wfqkl.com.cn^
@@ -1043491,6 +1043706,7 @@
 ||wfwdt.com^
 ||wfweimin.com^
 0.0.0.0 wfwushuichulishebei.com
+||wfxhpx.com^
 ||wfyanxin.com^
 ||wfyb0v8wp.com^
 ||wfycjyc.com^
@@ -1043579,6 +1043795,7 @@
 0.0.0.0 wgzdamantou.com
 ||wgziukn.com.cn^
 ||wgzmqt.com^
+||wh-haier.com^
 0.0.0.0 wh-jc.cn
 ||wh-pzw.com^
 ||wh-yuhua.com^
@@ -1043980,7 +1044197,7 @@
 ||whatssexcontacten.nl^
 0.0.0.0 whatssexdate.net
 ||whatssexdates.com^
-0.0.0.0 whatssexdating.net
+||whatssexdating.net^
 ||whatssexdating.nl^
 ||whatssexflirt.nl^
 ||whatssexflirt.pm^
@@ -1045021,6 +1045238,7 @@
 ||whjyqh.com.cn^
 ||whjyty.com^
 0.0.0.0 whk1835.tumblr.com
+||whkaik.cn^
 ||whkaixin.cn^
 0.0.0.0 whkdzw88.com
 0.0.0.0 whkesen.cn
@@ -1045057,6 +1045275,7 @@
 ||whmumu.com^
 ||whn183.com^
 0.0.0.0 whnanren100.com
+||whnfx.com^
 ||whnhrt.com^
 0.0.0.0 whnweicnpio.sbs
 ||who-are-these-babes.blogspot.com^
@@ -1045621,6 +1045840,7 @@
 0.0.0.0 whshangye.com
 ||whshjdwl.com^
 0.0.0.0 whshsunedu.com
+||whshuoer2.cn^
 0.0.0.0 whskcy.com
 0.0.0.0 whskq.cfd
 0.0.0.0 whslichem.com
@@ -1047139,7 +1047359,7 @@
 ||wildbbwporn.com^
 0.0.0.0 wildbbwporno.com
 ||wildbbwsex.com^
-||wildbbwtube.com^
+0.0.0.0 wildbbwtube.com
 0.0.0.0 wildbbwvideos.com
 0.0.0.0 wildbdsm.com
 ||wildbdsmart.com^
@@ -1048176,6 +1048396,7 @@
 ||windowsxpserial10.blogspot.com^
 0.0.0.0 windowtowatchus.tumblr.com
 ||windporn.com^
+||windryero.com^
 0.0.0.0 winds.blue
 ||windsad.com^
 ||windseekers.ru^
@@ -1048477,6 +1048698,7 @@
 ||wiremesh-guizhou.com^
 ||wiremesh-hunan.com^
 ||wiremesh-jiangxi.com^
+||wiremesh-sichuan.com^
 ||wiremesh-xinjiang.com^
 ||wiremesh-yunnan.com^
 ||wiremesh-zhejiang.com^
@@ -1049087,6 +1049309,7 @@
 ||wkhhbio.com^
 ||wkhtvlh.com.cn^
 0.0.0.0 wkioptnet.com
+||wkj0.com^
 0.0.0.0 wkjzx.com
 ||wkk777.com^
 ||wkkhemm.com.cn^
@@ -1049101,6 +1049324,7 @@
 0.0.0.0 wkoxzy.cn
 ||wkpabnp.cn^
 ||wkpark.com^
+||wkpos.cn^
 ||wkppw.com^
 ||wkq997.sbs^
 ||wkqkl.com.cn^
@@ -1049121,6 +1049345,7 @@
 ||wku558.sbs^
 0.0.0.0 wkuplayboi.tumblr.com
 0.0.0.0 wkuxtoz.xyz
+||wkvip.net^
 ||wkvuhgw.com.cn^
 ||wkvxhtn.cn^
 ||wkw618.sbs^
@@ -1051692,7 +1051917,7 @@
 ||worshipglittergoddess.com^
 ||worshipgoddessviolet.com^
 0.0.0.0 worshipgodsgirls.tumblr.com
-0.0.0.0 worshipherfeet.com
+||worshipherfeet.com^
 0.0.0.0 worshipherfeet.tumblr.com
 0.0.0.0 worshipisexpensive.com
 ||worshipjasmine.com^
@@ -1051776,6 +1052001,7 @@
 ||worthyxxxover.com^
 ||wortone.com^
 ||worucz.com^
+||worvolp.com.cn^
 0.0.0.0 worxbettawet.tumblr.com
 0.0.0.0 wos.ch
 0.0.0.0 wos.de
@@ -1052260,8 +1052486,10 @@
 ||wphejcz.cn^
 ||wphll.com^
 ||wpi469.sbs^
+||wpjdg.asia^
 ||wpk842.top^
 0.0.0.0 wplead.ru
+||wpliqzy.com^
 0.0.0.0 wplrnfx.cc
 ||wpltp.com^
 0.0.0.0 wplxwge.xyz
@@ -1052306,6 +1052534,7 @@
 0.0.0.0 wpsexc.com
 0.0.0.0 wpsexp.com
 0.0.0.0 wpsite.net
+||wpsmedia.com^
 ||wpstrippenkaart.org^
 0.0.0.0 wpstudio.com
 ||wpsupercache.org^
@@ -1052705,6 +1052934,7 @@
 ||wshdia-q.lol^
 0.0.0.0 wshdnf.com
 ||wshkdaz.cn^
+||wsho.cn^
 ||wshp7986.com^
 ||wshsg.com^
 ||wshtu.cn^
@@ -1052933,6 +1053163,7 @@
 ||wtspdp.com^
 ||wtsph.com^
 ||wtsubbie.blogspot.com^
+||wtsyv.cn^
 0.0.0.0 wttransportesexpress.com
 ||wttzc.com^
 ||wtu123.com^
@@ -1053075,6 +1053306,7 @@
 0.0.0.0 wuhcnkb.net.cn
 0.0.0.0 wuheel.com
 0.0.0.0 wuhentai.hpg.ig.com.br
+||wuhongbao.cn^
 ||wuhuapp.com^
 ||wuhudiyun.com^
 0.0.0.0 wuhujr.com
@@ -1055071,7 +1055303,6 @@
 ||www.kuki.jp^
 ||www.lady2.net^
 ||www.ladyanja.live^
-||www.lapixbox.com^
 ||www.laracumkitten.com^
 ||www.laraporn.com^
 ||www.latinapornjunky.com^
@@ -1056565,6 +1056796,7 @@
 ||wxhailiang.com^
 ||wxhaoyue.com^
 ||wxhbhp.com^
+||wxhdjg.com^
 ||wxhitech.com^
 0.0.0.0 wxhktk.com
 0.0.0.0 wxhluyp.tumblr.com
@@ -1056604,6 +1056836,7 @@
 ||wxkmshb.com^
 ||wxkocjqqr.com^
 ||wxkwdq.com^
+||wxl.best^
 0.0.0.0 wxl830227.com.cn
 0.0.0.0 wxlalwy.xyz
 0.0.0.0 wxlcb.com
@@ -1056820,6 +1057053,7 @@
 ||wxzqvcuj.cn^
 ||wxzskj.cn^
 ||wxzwhbkj.com^
+||wxzwxs.net^
 ||wxzxcy.com^
 0.0.0.0 wxzxgs.com.cn
 ||wxzysh.com^
@@ -1056933,6 +1057167,7 @@
 0.0.0.0 wyclh.cn
 0.0.0.0 wycofood.com
 ||wyd.now^
+||wyd100.com^
 ||wyderhg.com^
 ||wydesyde.com^
 ||wydh.cc^
@@ -1057282,6 +1057517,7 @@
 ||wzhjab.com^
 ||wzhmzn.com^
 ||wzhongwei.com^
+||wzhpjx.com^
 ||wzhs18.com^
 0.0.0.0 wzhtsl.com
 ||wzhuading.com^
@@ -1057319,6 +1057555,7 @@
 ||wzlyco.com^
 0.0.0.0 wzmhklm.com
 ||wzmjjddj.com^
+||wzmryq.com^
 0.0.0.0 wzmywl.com
 ||wznanhua.com^
 0.0.0.0 wznwz.com
@@ -1057378,6 +1057615,7 @@
 ||wzyyun.xyz^
 ||wzyzhs.cn^
 0.0.0.0 wzyzsdh.tumblr.com
+||wzzgg.com^
 ||wzzs168.com^
 0.0.0.0 wzzyns.com
 0.0.0.0 x---i-s-a-b-e-l-l-e---x.tumblr.com
@@ -1058066,7 +1058304,7 @@
 0.0.0.0 x-visit.ch
 ||x-visit.com^
 ||x-visit.de^
-0.0.0.0 x-visit.net
+||x-visit.net^
 0.0.0.0 x-vista.com
 0.0.0.0 x-vod-x.fr
 0.0.0.0 x-wallpapers.com
@@ -1059619,6 +1059857,7 @@
 ||xatjdjt.cn^
 0.0.0.0 xatosex.com
 0.0.0.0 xatosgalleries.com
+||xatruss.com^
 ||xattract.com^
 0.0.0.0 xattractive.com
 0.0.0.0 xatw029.com
@@ -1061264,6 +1061503,7 @@
 0.0.0.0 xbdsm.uk
 0.0.0.0 xbdsmporn.com
 0.0.0.0 xbdsmx.pro
+||xbdtj.cn^
 ||xbe859.com^
 0.0.0.0 xbeachbabesx.tumblr.com
 ||xbears.com^
@@ -1061292,8 +1061532,10 @@
 0.0.0.0 xbestporno.com
 0.0.0.0 xbesuch.de
 ||xbet96.com^
+||xbetxtgw.com.cn^
 0.0.0.0 xbeurette.net
 ||xbffs.net^
+||xbfn.cn^
 ||xbg084.sbs^
 ||xbgav.com^
 ||xbgayeu.lol^
@@ -1061551,6 +1061793,7 @@
 ||xbp261018.top^
 ||xbp261028.top^
 ||xbp261111.top^
+||xbp855.com^
 ||xbpfb.pro^
 ||xbpi2608.top^
 ||xbpic261012.top^
@@ -1061627,6 +1061870,7 @@
 ||xbxx.lat^
 ||xbxx.link^
 ||xbxx.me^
+||xbxx.mobi^
 ||xbxx.my^
 ||xbxx.tube^
 0.0.0.0 xbxx.us
@@ -1061735,6 +1061979,7 @@
 ||xcams-desexe.fr^
 ||xcams-live.fr^
 ||xcams-models.com^
+||xcams-partners.com^
 ||xcams-power.com^
 ||xcams-sexe.fr^
 ||xcams-voyeur.fr^
@@ -1061857,6 +1062102,7 @@
 ||xccmuj.com^
 ||xccoating.com^
 ||xccx2.com^
+||xccy888.cn^
 0.0.0.0 xccyyl.com
 ||xcdcw.com^
 ||xcddlqj.com^
@@ -1062043,6 +1062289,7 @@
 0.0.0.0 xclaudia.com
 0.0.0.0 xclaudia.net
 0.0.0.0 xclbgm.com
+||xclcbj.cn^
 0.0.0.0 xcleox.atw.hu
 ||xclickers.com^
 ||xclicks.net^
@@ -1063184,6 +1063431,7 @@
 0.0.0.0 xfetishfetishx.blog.excite.it
 0.0.0.0 xfetishfreak.com
 ||xfetishtube.com^
+||xffeoss.cn^
 ||xffjg.lol^
 0.0.0.0 xffuck.co.vu
 0.0.0.0 xffuck.tumblr.com
@@ -1063947,6 +1064195,7 @@
 ||xhamster.cl^
 0.0.0.0 xhamster.click
 ||xhamster.co^
+||xhamster.co.cz^
 ||xhamster.co.hu^
 ||xhamster.co.im^
 ||xhamster.codes^
@@ -1064581,6 +1064830,7 @@
 ||xhhome.top^
 0.0.0.0 xhhtdd.com
 ||xhhut.site^
+||xhhwtrg.com.cn^
 ||xhhyss.com^
 ||xhhyss.cyou^
 ||xhhyss.lol^
@@ -1065206,6 +1065456,7 @@
 ||xianjiutai.com^
 ||xianjo91.cc^
 ||xiankazhijia.com^
+||xiankeji.com^
 0.0.0.0 xianliangpi.com
 ||xianlijx.com^
 ||xianlita.com^
@@ -1065343,6 +1065594,7 @@
 ||xiaohuangrendianyingto.com.cn^
 ||xiaohuangshu.me^
 ||xiaohuangshuxiazai.com.cn^
+||xiaohuangtong.cn^
 ||xiaohuangwen2.cc^
 0.0.0.0 xiaohuangya2020.com
 ||xiaohuangya824.xyz^
@@ -1066007,6 +1066259,7 @@
 ||xingmancm.com^
 ||xingmeiyaolan.com^
 ||xingmikj.cn^
+||xingnanwang.cn^
 ||xingnongwenhua.com^
 ||xingporn.com^
 0.0.0.0 xingporno.com
@@ -1066051,6 +1066304,7 @@
 ||xingshihub.com^
 ||xingshihub.net^
 ||xingshipin.lol^
+||xingsi.net.cn^
 ||xingspa.com^
 0.0.0.0 xingster.com
 ||xingsuankj.cn^
@@ -1066116,6 +1066370,7 @@
 0.0.0.0 xinhaihu.com
 0.0.0.0 xinhao1.com.cn
 ||xinhaojd.com^
+||xinhaotongda.com^
 ||xinhaoweld.com^
 0.0.0.0 xinhchip.tk
 ||xinhehui.com^
@@ -1066219,6 +1066474,7 @@
 0.0.0.0 xinpingren.com
 ||xinpitong.com^
 ||xinqiaosen.cn^
+||xinrankeji.com.cn^
 ||xinren.name^
 ||xinren.us^
 ||xinrenyy.cn^
@@ -1068415,6 +1068671,7 @@
 ||xmsourcing.com^
 ||xmsp.gay^
 ||xmswqxh.com^
+||xmsydw.com^
 ||xmsywh.com^
 0.0.0.0 xmsyzs.com
 ||xmszzn.com^
@@ -1068785,7 +1069042,6 @@
 ||xn--247-1klyfn2a6a8d1c6b0j7d.com^
 ||xn--247-1klyfn3i1b2j7c.com^
 ||xn--247-pkl2evb4db7c2e1b.com^
-||xn--25-op7d99b.srww1.icu^
 0.0.0.0 xn--2q1bj3ff3ox1bdv2a.com
 0.0.0.0 xn--2q1bu8vtjaj8ns2b.com
 ||xn--3-2xf5bza7abw1ml.com^
@@ -1068940,7 +1069196,7 @@
 ||xn--42cga5el0d1b7bd5ood.com^
 ||xn--42ci5cga2dzfl8ipd.com^
 ||xn--49-6qi5pjd.com^
-0.0.0.0 xn--4gq44hy9esxfrz8b09bk6ky5f.com
+||xn--4gq44hy9esxfrz8b09bk6ky5f.com^
 ||xn--4gqr1j05tbpbf8wc4fd96ca.com^
 ||xn--4gqr1jk0vmin235a.net^
 ||xn--4gqr9be6bs90a6ukg0z.com^
@@ -1069124,7 +1069380,7 @@
 ||xn--7ckd1f0a9az003cum9a.xyz^
 ||xn--7ess2i1r5b.com^
 0.0.0.0 xn--7rs439gy9h.xyz
-0.0.0.0 xn--7rsa707ykgf3zr.com
+||xn--7rsa707ykgf3zr.com^
 0.0.0.0 xn--7wy419d.dm210.xyz
 0.0.0.0 xn--8-4lb.com
 ||xn--8-5n2c894ddtl.caomeixiong.cc^
@@ -1069334,7 +1069590,7 @@
 ||xn--feuy7irr3a8tt.com^
 ||xn--feuy7irr3a8tt.top^
 0.0.0.0 xn--fickvergngen-llb.de
-0.0.0.0 xn--fiqy0hdzah33i.com
+||xn--fiqy0hdzah33i.com^
 ||xn--fjqq8s.com^
 0.0.0.0 xn--fkqs0i310a7ti.com
 0.0.0.0 xn--fl-fka.de
@@ -1069357,7 +1069613,7 @@
 ||xn--gmq348bvrjn1f.net^
 ||xn--gmq92kd2rm1kx34a.com^
 0.0.0.0 xn--gmq92kmxes03f.com
-0.0.0.0 xn--gmq96fgt8b0yd.com
+||xn--gmq96fgt8b0yd.com^
 ||xn--gmqt26h5gs.com^
 ||xn--gnqq89a.taohuadian3.top^
 ||xn--gnsp26-9m7ii496a.tianlai3d.lat^
@@ -1069416,11 +1069672,12 @@
 ||xn--kadkyescort-ufb97e.com^
 0.0.0.0 xn--kck4cd0rr81nve5b.xyz
 0.0.0.0 xn--kcr02qfw2a.top
-0.0.0.0 xn--kcr33bez7e1cbd68f.com
+||xn--kcr33bez7e1cbd68f.com^
+||xn--kcr53u99oy6k.com^
 ||xn--kcr62v5yy9qes2ens4b.com^
 ||xn--kcr62vqrru2h18kkz3a.com^
-0.0.0.0 xn--kcrq03fn7d.com
-0.0.0.0 xn--kcrq40e1sh.com
+||xn--kcrq03fn7d.com^
+||xn--kcrq40e1sh.com^
 ||xn--kcrv3utim32hx9f6qe.com^
 ||xn--kcrx49b0jelsq.com^
 0.0.0.0 xn--kcrx7j1r9ar2e.xyz
@@ -1069635,7 +1069892,7 @@
 0.0.0.0 xn--r8jwklh769hk43amcfoyl3z3a.com
 ||xn--r8vn8zwqj4pg91t.com^
 ||xn--r8vz4pdzo.com^
-0.0.0.0 xn--rbu55ku8pvwr.com
+||xn--rbu55ku8pvwr.com^
 ||xn--redtubeespaol-skb.com^
 0.0.0.0 xn--reifefrchtchen-msb.de
 0.0.0.0 xn--rgbo0d.chat
@@ -1069792,6 +1070049,7 @@
 ||xn--y3caaa0cao6d.com^
 ||xn--y3ctbg6b.com^
 ||xn--y3cue2ah5i.com^
+||xn--y5qq4d96k0p6a.com^
 0.0.0.0 xn--y8jc0a6p.jp
 ||xn--yerliiki-rwbd.blogspot.com^
 ||xn--yet892e80c68d.com^
@@ -1070558,6 +1070816,7 @@
 ||xnxx.cm^
 ||xnxx.cn.com^
 ||xnxx.co^
+||xnxx.co.cz^
 ||xnxx.co.hu^
 ||xnxx.co.il^
 ||xnxx.co.im^
@@ -1072717,6 +1072976,7 @@
 ||xoxochick.com^
 ||xoxodh.com^
 0.0.0.0 xoxodingusgirl.tumblr.com
+||xoxofantasy.com^
 ||xoxofuck.com^
 ||xoxogisele.com^
 ||xoxohardcoreporn.com^
@@ -1073690,6 +1073950,7 @@
 ||xql174.sbs^
 ||xql881.sbs^
 ||xqldiy.com^
+||xqn1999.com^
 ||xqnjypx.com^
 ||xqo.info^
 ||xqo154.sbs^
@@ -1074012,6 +1074273,7 @@
 0.0.0.0 xrmsjhg.com
 ||xrmxx.com^
 ||xrnf.cn^
+||xrnj.cn^
 ||xrobotdoll.shop^
 0.0.0.0 xrock.webpark.sk
 ||xrolatakizawauncensored.blogspot.com^
@@ -1074541,6 +1074803,7 @@
 ||xspicyworld.net^
 0.0.0.0 xspider.de
 ||xspiel.com^
+||xspiral.cn^
 0.0.0.0 xsplasher.com
 ||xspm.cc^
 ||xsporn.tv^
@@ -1075912,6 +1076175,7 @@
 ||xvideo.cab^
 ||xvideo.cc^
 ||xvideo.center^
+||xvideo.cfd^
 ||xvideo.chat^
 ||xvideo.click^
 ||xvideo.com^
@@ -1076325,6 +1076589,7 @@
 ||xvideos.cm^
 ||xvideos.cn^
 ||xvideos.co^
+0.0.0.0 xvideos.co.cz
 ||xvideos.co.hu^
 ||xvideos.co.il^
 ||xvideos.co.uk^
@@ -1076405,6 +1076670,7 @@
 ||xvideos.im^
 ||xvideos.immo^
 ||xvideos.in^
+0.0.0.0 xvideos.in.net
 ||xvideos.industries^
 ||xvideos.institute^
 ||xvideos.irish^
@@ -1077202,7 +1077468,6 @@
 ||xvidgay.click^
 ||xvidgay.com^
 ||xvidgay.xyz^
-||xvidia.org^
 ||xvidico.com^
 ||xvidieo.vip^
 ||xvidio.blog^
@@ -1081269,6 +1081534,7 @@
 0.0.0.0 xxx.chaudes.online.fr
 0.0.0.0 xxx.club509.com
 0.0.0.0 xxx.cmon.biz
+0.0.0.0 xxx.co.cz
 ||xxx.co.hu^
 ||xxx.co.it^
 0.0.0.0 xxx.co.jp
@@ -1081335,6 +1081601,7 @@
 0.0.0.0 xxx.makeup
 ||xxx.mania.free.fr^
 0.0.0.0 xxx.men.online.fr
+||xxx.mex.com^
 0.0.0.0 xxx.mobi
 ||xxx.mom^
 0.0.0.0 xxx.motorcycles
@@ -1085374,6 +1085641,7 @@
 ||xxxhindi2.site^
 ||xxxhindibf.com^
 ||xxxhindifilm.com^
+||xxxhindihd.com^
 ||xxxhindilove.com^
 ||xxxhindimove.com^
 ||xxxhindimovies.icu^
@@ -1093304,6 +1093572,7 @@
 ||y1118.homes^
 ||y111888.com^
 ||y113.top^
+||y11599.com^
 0.0.0.0 y124.top
 ||y136.top^
 ||y141.tw^
@@ -1093692,6 +1093961,7 @@
 ||yahlyslutzky.com^
 0.0.0.0 yahongcn.com
 ||yahoo-erotik-flatrate-club-saarbrcken.pages.dev^
+||yahoo94.com^
 ||yahooadultcamchats.blogspot.com^
 ||yahoobeauty.com^
 0.0.0.0 yahoogays.com
@@ -1094217,6 +1094487,7 @@
 0.0.0.0 yaochenhb.com
 ||yaochuan.net.cn^
 ||yaodaolin.cn^
+||yaodaxue.com^
 ||yaodemai.net.cn^
 ||yaodianbao.com^
 ||yaodk.com^
@@ -1094224,6 +1094495,7 @@
 0.0.0.0 yaoduofan.com
 0.0.0.0 yaofajixie.com
 ||yaofibio.net^
+||yaoguiart.com^
 ||yaoguokc.com^
 ||yaohaohuo.cn^
 ||yaoheisi.com^
@@ -1094375,6 +1094647,7 @@
 0.0.0.0 yaoqq66.com
 0.0.0.0 yaoqq99.com
 0.0.0.0 yaorao.com
+||yaoruyi.com.cn^
 0.0.0.0 yaoshannonglin.com
 ||yaoshe69.com^
 0.0.0.0 yaoshidaochang.com
@@ -1094900,6 +1095173,7 @@
 ||ybmhyz.com^
 ||ybmzy.com^
 ||ybncgf.asia^
+||ybnnbnl.com.cn^
 0.0.0.0 ybnorml180.tumblr.com
 ||ybook.net^
 0.0.0.0 yborean.com
@@ -1095062,6 +1095336,7 @@
 0.0.0.0 ycjjhs.com
 0.0.0.0 ycjlhy.com
 ||ycjlvalve.com^
+||ycjoty.cn^
 ||ycjymcwx.com^
 0.0.0.0 ycjzgcgl.com
 0.0.0.0 yckjmret.com
@@ -1095709,6 +1095984,7 @@
 0.0.0.0 yenbaovy.com
 ||yenear.com^
 0.0.0.0 yengem.com
+||yenghee.com^
 ||yeni-porn.com^
 0.0.0.0 yeniakit.com
 ||yeniantalyaescort.com^
@@ -1096376,6 +1096652,7 @@
 ||yetiskinturkceporno.shop^
 ||yetiskinturkceseks.shop^
 0.0.0.0 yetispass.com
+||yetitc.com^
 ||yetjs.com^
 0.0.0.0 yetkinporno.com
 0.0.0.0 yetmorehentai.tumblr.com
@@ -1096601,6 +1096878,7 @@
 ||ygl644.sbs^
 ||ygly7.com^
 0.0.0.0 yglzh.com
+||ygnl.cn^
 ||ygopque.com.cn^
 ||ygp232.sbs^
 0.0.0.0 ygpornatu1.top
@@ -1096662,6 +1096940,7 @@
 ||yha6qdq3.cn^
 ||yhacg.cc^
 ||yhaivn.com^
+||yhalink.com^
 0.0.0.0 yhama-f.net
 0.0.0.0 yhanamarie19.tumblr.com
 0.0.0.0 yhaoo.com
@@ -1096733,6 +1097012,7 @@
 ||yhq007.sbs^
 ||yhq630.cn^
 ||yhqtd.com^
+||yhqtt.cn^
 ||yhqyyz.cn^
 ||yhqzp.cn^
 ||yhqzqwl.com^
@@ -1097342,6 +1097622,7 @@
 0.0.0.0 yinsexi.com
 ||yinshancapital.com^
 0.0.0.0 yinshi.es
+||yinshiming.com^
 ||yinshu.me^
 0.0.0.0 yinshu2.com.cn
 ||yinshuangquanporn.mcdwj.workers.dev^
@@ -1097559,6 +1097840,7 @@
 0.0.0.0 yirtik.net
 ||yirtik.org^
 ||yiruisc.cn^
+||yirw.com.cn^
 ||yisan66.top^
 ||yisanfs.com^
 ||yisbd.com^
@@ -1097803,6 +1098085,7 @@
 0.0.0.0 yjlsexdoll.com
 ||yjlszs.com^
 ||yjlvyou.com^
+||yjmchu.cn^
 ||yjmfo.com^
 ||yjmlspry.com^
 ||yjmojiang.com^
@@ -1097861,6 +1098144,7 @@
 ||yjv582.sbs^
 ||yjvci.com^
 0.0.0.0 yjvdmf.com
+||yjwaihui.com^
 ||yjwjk.cn^
 ||yjwmyf.com^
 ||yjwz59.com^
@@ -1097912,6 +1098196,7 @@
 ||ykard.com^
 0.0.0.0 ykatc.com
 ||ykaw339.com^
+||ykbdbxi.com.cn^
 ||ykbqloq.cn^
 ||ykc065.sbs^
 ||ykcedu.com^
@@ -1098103,6 +1098388,7 @@
 ||yltys.com^
 ||ylu5.cn^
 0.0.0.0 ylubochka.ru
+||yluxkqo.com.cn^
 ||ylv424.sbs^
 0.0.0.0 ylvdhypc.com
 0.0.0.0 ylvg.top
@@ -1098357,6 +1098643,7 @@
 ||ynhjhj.xyz^
 0.0.0.0 ynhjjiji.xyz
 ||ynhjkaro.forum^
+||ynhlt.cn^
 ||ynhq888.com^
 0.0.0.0 ynhttm.com
 ||ynhuiq.com^
@@ -1098523,6 +1098810,7 @@
 0.0.0.0 yo99.com
 0.0.0.0 yoaiporn.tumblr.com
 ||yoakumstorage.com^
+||yoancha.com^
 0.0.0.0 yoangames.com
 0.0.0.0 yoante93.tumblr.com
 0.0.0.0 yoare.com
@@ -1099508,6 +1099796,7 @@
 ||youjimiao.com^
 0.0.0.0 youjindui.com
 0.0.0.0 youjiss.org
+||youjiuwang.cn^
 ||youjiuyingyuan.hl.cn^
 0.0.0.0 youjixz.com
 ||youjiz.buzz^
@@ -1099694,6 +1099983,7 @@
 0.0.0.0 youliketeens.tumblr.com
 0.0.0.0 youlikethisho.tumblr.com
 0.0.0.0 youlikeymywifey.tumblr.com
+||youling3d.com^
 0.0.0.0 youlittleslutlol.tumblr.com
 ||youlivesex.com^
 0.0.0.0 youll-never-find-me-out.tumblr.com
@@ -1101617,6 +1101907,7 @@
 0.0.0.0 youporn.ch
 ||youporn.channel^
 ||youporn.click^
+||youporn.co.cz^
 ||youporn.co.hu^
 ||youporn.co.il^
 ||youporn.co.uk^
@@ -1101642,6 +1101933,7 @@
 ||youporn.hdasianporntube.wtf^
 ||youporn.hu^
 ||youporn.icu^
+||youporn.in.net^
 0.0.0.0 youporn.info
 ||youporn.ink^
 ||youporn.it^
@@ -1102466,7 +1102758,7 @@
 0.0.0.0 yourcupcakecock.tumblr.com
 0.0.0.0 yourcustomsextoy.com
 0.0.0.0 yourcuteonlinegirlfriend.tumblr.com
-0.0.0.0 yourcybertoy.com
+||yourcybertoy.com^
 0.0.0.0 yourdaddy.dk
 0.0.0.0 yourdaddyclutz.tumblr.com
 0.0.0.0 yourdaddydommaster.tumblr.com
@@ -1103487,6 +1103779,7 @@
 ||yousuyuan.com.cn^
 0.0.0.0 youswinger.tumblr.com
 0.0.0.0 youtachain.com.cn
+||youtaihang.com^
 0.0.0.0 youtastemyaura.tumblr.com
 0.0.0.0 youtastesofuckingood.tumblr.com
 0.0.0.0 youteen.pw
@@ -1104684,6 +1104977,7 @@
 ||yuanri.net.cn^
 0.0.0.0 yuanruibearing.com
 0.0.0.0 yuanseng.com
+||yuanshenbenzi.cc^
 0.0.0.0 yuanshengna.com
 0.0.0.0 yuanshengshidai.com
 ||yuanshinilu.com^
@@ -1104919,6 +1105213,7 @@
 ||yuhuangsz.com^
 ||yuhuarmf.com^
 ||yuhuating.net^
+||yuhuijj.com^
 ||yuhuiling.com^
 0.0.0.0 yuhuiyiqi.com
 ||yuhuoshipin3.cn^
@@ -1104954,7 +1105249,7 @@
 ||yujuntc.com^
 ||yuk25.com^
 ||yuk26.com^
-||yuk776.com^
+0.0.0.0 yuk776.com
 ||yukai-life.jp^
 ||yukaichemical.cn^
 ||yukaigj.com^
@@ -1105469,7 +1105764,7 @@
 ||yunyie.com^
 ||yunyingtianshi.cc^
 ||yunyuesoft.com^
-0.0.0.0 yunyunhr.com
+||yunyunhr.com^
 ||yunyunjiaoyu.com^
 ||yunyuntv.site^
 ||yunyuswang.top^
@@ -1105599,7 +1105894,7 @@
 ||yuruigb.com^
 0.0.0.0 yuruque.cn
 ||yus-net.com^
-||yus092.com^
+0.0.0.0 yus092.com
 0.0.0.0 yus096.com
 0.0.0.0 yusahayvancilik.com
 0.0.0.0 yusaku03xxx.net
@@ -1105717,6 +1106012,8 @@
 ||yuwangd.com^
 ||yuwangd.cyou^
 ||yuwangd.shop^
+||yuwangdushi.cyou^
+||yuwangdushi.top^
 ||yuwangdushia.cyou^
 ||yuwei-cn.com^
 ||yuwenchao.cn^
@@ -1106814,6 +1107111,7 @@
 0.0.0.0 yzst99.com
 ||yzstbj.com^
 ||yzstny.com^
+||yzstrq.cn^
 ||yzswjt.cn^
 ||yzsywy.com^
 ||yzt28.com^
@@ -1106895,6 +1107193,7 @@
 ||yzzxkl.cc^
 0.0.0.0 yzzxm.com
 ||yzzyqh.com^
+||yzzyxs.cc^
 ||yzzzpp.com^
 ||yzzzzz.com^
 0.0.0.0 z-ankor.com
@@ -1108107,6 +1108406,7 @@
 ||zdcrwnxv.cc^
 0.0.0.0 zdd520.com
 ||zddhz.com^
+||zddnpx.com^
 ||zddrptf.cn^
 ||zddsw.cn^
 ||zde440.sbs^
@@ -1108171,6 +1108471,7 @@
 ||zdxjep.cn^
 ||zdxnysd.com^
 0.0.0.0 zdxseo.com
+||zdxt88.com^
 0.0.0.0 zdxwy.cn
 ||zdxxx.com^
 0.0.0.0 zdxxxplusboobs.tumblr.com
@@ -1108898,6 +1109199,7 @@
 ||zfp333.cc^
 0.0.0.0 zfp70.buzz
 0.0.0.0 zfp81.buzz
+||zfpxn.cn^
 ||zfqq16.buzz^
 ||zfqtsc.com^
 0.0.0.0 zfreeporn.com
@@ -1108955,6 +1109257,7 @@
 0.0.0.0 zgayt330fp8kfj-o55e.com
 0.0.0.0 zgaytube.com
 0.0.0.0 zgayz.com
+||zgbfjy.com^
 ||zgbjcg.com^
 0.0.0.0 zgbjphy.com
 0.0.0.0 zgblqy.com
@@ -1110501,7 +1110804,7 @@
 0.0.0.0 zhushanliushi.com
 ||zhushicd.com^
 ||zhushouxiaojie.com.cn^
-0.0.0.0 zhusu6.com
+||zhusu6.com^
 0.0.0.0 zhusuji888.com
 0.0.0.0 zhuxian.info
 0.0.0.0 zhuxiao001.com
@@ -1111219,6 +1111522,7 @@
 ||zjlyst.com^
 ||zjm700.sbs^
 0.0.0.0 zjmai.com.cn
+||zjmaite.com^
 0.0.0.0 zjmawei.com
 0.0.0.0 zjmcdq.com
 ||zjmczx.com^
@@ -1111398,6 +1111702,7 @@
 ||zk783.sbs^
 ||zk897.com^
 ||zk920.sbs^
+||zkade.com^
 0.0.0.0 zkaebmv.top
 0.0.0.0 zkagrochem.com
 ||zkaoyan.com^
@@ -1111908,6 +1112213,7 @@
 0.0.0.0 zoccolifetish.com
 ||zocfqdzx.cn^
 0.0.0.0 zocnyfl.xyz
+||zocrpdm.com.cn^
 0.0.0.0 zodcztlp.xyz
 0.0.0.0 zodee.com
 0.0.0.0 zodiakking.tumblr.com
@@ -1113333,6 +1113639,7 @@
 ||zqw806.sbs^
 ||zqw808.com^
 ||zqwl03.com^
+||zqwlm.com^
 ||zqxdlwv.com.cn^
 ||zqxinhui.com^
 ||zqxmz.com^
@@ -1113513,6 +1113820,7 @@
 0.0.0.0 zsclosetofgrabassery.blogspot.com
 ||zscontainer.com^
 ||zscoop.com^
+||zscqdy.org.cn^
 ||zscxm.com^
 ||zsdacheng.com^
 ||zsdbw.com^
@@ -1113629,6 +1113937,7 @@
 ||zsvmekg.cc^
 0.0.0.0 zsvwnbq.org
 0.0.0.0 zswcfc.com
+||zswcn.com^
 ||zswistech.com^
 0.0.0.0 zswuwjdb.cc
 ||zswx-design.com^
@@ -1113636,6 +1113945,7 @@
 ||zsxinkai.com^
 ||zsxinlonghg.com^
 ||zsxjcm.com^
+||zsxlsl.asia^
 0.0.0.0 zsxudg.cyou
 0.0.0.0 zsxycc.com
 ||zsy268.sbs^
@@ -1113839,6 +1114149,7 @@
 ||zuhulu.com^
 ||zui1.net^
 0.0.0.0 zuid-amerikaans-webcam.nl
+||zuidazy.co^
 ||zuidhollandsex.nl^
 0.0.0.0 zuig-mn-lul.startspot.nl
 0.0.0.0 zuigbeest.nl
@@ -1113853,6 +1114164,7 @@
 ||zuihouswu-s.shop^
 ||zuijule.com^
 ||zuikuaiyouxi.com^
+||zuilun.com^
 0.0.0.0 zuimuss.tumblr.com
 0.0.0.0 zuipsite.nl
 0.0.0.0 zuipsnol.nl
@@ -1114226,6 +1114538,7 @@
 0.0.0.0 zwatcha.canalblog.com
 0.0.0.0 zwaytogo.com
 0.0.0.0 zwaytogo.net
+||zwb5.com^
 ||zwbcw.cn^
 ||zwcis.cn^
 ||zwcnnrbq.cc^
@@ -1114584,6 +1114897,7 @@
 ||zybrdr.com^
 0.0.0.0 zycalbio.com
 ||zycjkj.com^
+||zyclj.com^
 ||zycn536.com^
 0.0.0.0 zycpa.org
 ||zycte.com^
@@ -1114620,6 +1114934,7 @@
 0.0.0.0 zygomatticus.tumblr.com
 0.0.0.0 zygomatticuss.tumblr.com
 0.0.0.0 zygomax.canalblog.com
+||zygosound.com^
 ||zygxcc.cn^
 ||zygzwh.com^
 ||zyh188.com^
@@ -1114727,6 +1115042,7 @@
 0.0.0.0 zyw673.top
 ||zywdc.com^
 0.0.0.0 zywhgs.com
+||zywhhl.com^
 ||zywlgt.com^
 ||zywln8.cn^
 ||zywoseks.pl^
